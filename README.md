@@ -12,7 +12,7 @@
 
 📷 **完整介绍、分平台文案与截图请看网页版：** [https://zhongaiyemaozi.github.io/app-sum/](https://zhongaiyemaozi.github.io/app-sum/)
 
-当前公开 **49** 款 · iOS 49 · 鸿蒙 8 · 双端 8 · App Store 中国大陆可下载 43  
+当前公开 **48** 款 · iOS 48 · 鸿蒙 8 · 双端 8 · App Store 中国大陆可下载 43  
 目录更新：2026-12-31
 
 > 备注：网页版 iOS 截图打开时从 App Store 实时拉取；鸿蒙截图缓存到本站。双端两边素材可能不同。
@@ -69,7 +69,6 @@
 | 奇趣启蒙岛 | iOS | 可下载 | [App Store](https://apps.apple.com/cn/app/%E5%A5%87%E8%B6%A3%E5%90%AF%E8%92%99%E5%B2%9B/id6779910685?uo=4) |
 | 四叶草绘画 | iOS | 可下载 | [App Store](https://apps.apple.com/cn/app/%E5%9B%9B%E5%8F%B6%E8%8D%89%E7%BB%98%E7%94%BB/id6770052423?uo=4) |
 | Clover Blocks | iOS | 暂不可下载 | [App Store](https://apps.apple.com/us/app/clover-blocks/id6762731116?uo=4) |
-| VPNova `未上架 · 提供 TestFlight` | iOS / TestFlight | — | [TestFlight](https://testflight.apple.com/join/xgwEPtp2) |
 
 开源仓库：[app-sum](https://github.com/zhongaiyemaozi/app-sum) · [app-resources](https://github.com/zhongaiyemaozi/app-resources)
 
