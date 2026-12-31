@@ -2,6 +2,7 @@ const state = {
   filter: "all",
   query: "",
   catalog: null,
+  detailPlat: "",
 };
 
 const $ = (sel) => document.querySelector(sel);
@@ -35,7 +36,6 @@ function textMatch(app, query) {
   const hay = [
     app.name,
     app.summary,
-    app.description,
     listings.ios?.description,
     listings.ios?.name,
     listings.harmony?.description,
@@ -47,119 +47,6 @@ function textMatch(app, query) {
   return hay.includes(q);
 }
 
-function iconHtml(app) {
-  if (app.icon) {
-    return `<div class="icon" aria-hidden="true"><img src="${app.icon}" alt="" loading="lazy" width="64" height="64" referrerpolicy="no-referrer" /></div>`;
-  }
-  const ch = (app.name || "?").trim().charAt(0) || "?";
-  return `<div class="icon" aria-hidden="true">${ch}</div>`;
-}
-
-function shotsHtml(urls) {
-  const shots = (urls || []).filter(Boolean).slice(0, 4);
-  if (!shots.length) return "";
-  return `<div class="shots">${shots
-    .map(
-      (u) =>
-        `<a href="${u}" target="_blank" rel="noopener noreferrer"><img src="${u}" alt="" loading="lazy" height="140" referrerpolicy="no-referrer" /></a>`
-    )
-    .join("")}</div>`;
-}
-
-function listingBlock(plat, listing) {
-  if (!listing) return "";
-  const note =
-    listing.sourceNote ||
-    (plat === "ios"
-      ? "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-      : "以下文案与截图来自华为应用市场");
-  const desc = listing.description || "";
-  return `
-    <div class="listing ${plat}">
-      <p class="source-note">${escapeHtml(note)}</p>
-      ${
-        desc
-          ? `<p class="listing-desc">${escapeHtml(desc)}</p>`
-          : `<p class="listing-desc muted">暂无商店简介</p>`
-      }
-      ${shotsHtml(listing.screenshots)}
-    </div>`;
-}
-
-function listingsHtml(app) {
-  const L = app.listings || {};
-  const hasIos = !!L.ios;
-  const hasHarmony = !!L.harmony;
-  if (!hasIos && !hasHarmony) {
-    // TestFlight-only / override without store listing
-    const desc = app.summary || app.description || "";
-    return desc
-      ? `<p class="listing-desc">${escapeHtml(desc)}</p>`
-      : "";
-  }
-  if (hasIos && hasHarmony) {
-    return `<div class="listings dual">${listingBlock(
-      "ios",
-      L.ios
-    )}${listingBlock("harmony", L.harmony)}</div>`;
-  }
-  return `<div class="listings">${listingBlock(
-    hasIos ? "ios" : "harmony",
-    hasIos ? L.ios : L.harmony
-  )}</div>`;
-}
-
-function badges(app) {
-  const p = app.platforms || [];
-  const bits = [];
-  if (app.status === "unpublished" || app.statusLabel) {
-    bits.push(
-      `<span class="badge warn">${escapeHtml(
-        app.statusLabel || "未上架 · 提供 TestFlight"
-      )}</span>`
-    );
-  }
-  if (p.includes("ios") && app.downloads?.ios) {
-    bits.push(`<span class="badge ios">App Store</span>`);
-  }
-  const china = app.chinaMainland;
-  if (china?.label) {
-    bits.push(
-      `<span class="badge ${china.available ? "cn-yes" : "cn-no"}">${escapeHtml(
-        china.label
-      )}</span>`
-    );
-  }
-  if (app.downloads?.testflight) {
-    bits.push(`<span class="badge ios">TestFlight</span>`);
-  }
-  if (p.includes("harmony") && app.downloads?.harmony) {
-    bits.push(`<span class="badge harmony">华为应用市场</span>`);
-  }
-  return bits.join("");
-}
-
-function links(app) {
-  const d = app.downloads || {};
-  const items = [];
-  if (d.testflight) {
-    items.push(
-      `<a class="primary" href="${d.testflight}" target="_blank" rel="noopener noreferrer">TestFlight 下载</a>`
-    );
-  }
-  if (d.ios) {
-    items.push(
-      `<a class="${d.testflight ? "" : "primary"}" href="${d.ios}" target="_blank" rel="noopener noreferrer">App Store 下载</a>`
-    );
-  }
-  if (d.harmony) {
-    items.push(
-      `<a href="${d.harmony}" target="_blank" rel="noopener noreferrer">华为应用市场</a>`
-    );
-  }
-  return items.join("");
-}
-
 function escapeHtml(s) {
   return String(s)
     .replaceAll("&", "&amp;")
@@ -168,36 +55,171 @@ function escapeHtml(s) {
     .replaceAll('"', "&quot;");
 }
 
-function render() {
-  const list = $("#list");
-  const apps = (state.catalog?.apps || []).filter(
+function iconHtml(app, size) {
+  const src = app.icon || app.listings?.ios?.icon || app.listings?.harmony?.icon;
+  if (src) {
+    return `<div class="icon" aria-hidden="true"><img src="${escapeHtml(src)}" alt="" width="${size}" height="${size}" referrerpolicy="no-referrer" /></div>`;
+  }
+  const ch = (app.name || "?").trim().charAt(0) || "?";
+  return `<div class="icon" aria-hidden="true">${escapeHtml(ch)}</div>`;
+}
+
+function badges(app) {
+  const p = app.platforms || [];
+  const bits = [];
+  if (app.status === "unpublished" || app.statusLabel) {
+    bits.push(`<span class="badge warn">${escapeHtml(app.statusLabel || "未上架 · 提供 TestFlight")}</span>`);
+  }
+  if (p.includes("ios") && app.downloads?.ios) bits.push(`<span class="badge">iOS</span>`);
+  if (p.includes("harmony") && app.downloads?.harmony) bits.push(`<span class="badge harmony">鸿蒙</span>`);
+  if (app.downloads?.testflight) bits.push(`<span class="badge">TestFlight</span>`);
+  const china = app.chinaMainland;
+  if (china?.label) {
+    bits.push(
+      `<span class="badge ${china.available ? "cn-yes" : "cn-no"}">${escapeHtml(china.label)}</span>`
+    );
+  }
+  return bits.join("");
+}
+
+function links(app) {
+  const d = app.downloads || {};
+  const items = [];
+  if (d.testflight) {
+    items.push(`<a class="primary" href="${escapeHtml(d.testflight)}" target="_blank" rel="noopener noreferrer">TestFlight 下载</a>`);
+  }
+  if (d.ios) {
+    items.push(`<a class="${d.testflight ? "" : "primary"}" href="${escapeHtml(d.ios)}" target="_blank" rel="noopener noreferrer">App Store 下载</a>`);
+  }
+  if (d.harmony) {
+    items.push(`<a href="${escapeHtml(d.harmony)}" target="_blank" rel="noopener noreferrer">华为应用市场</a>`);
+  }
+  return items.join("");
+}
+
+function shotsHtml(urls, name) {
+  const shots = (urls || []).filter(Boolean);
+  if (!shots.length) return "";
+  return `<div class="shots">${shots
+    .map(
+      (u, i) =>
+        `<a href="${escapeHtml(u)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(name)} 截图 ${i + 1}"><img src="${escapeHtml(u)}" alt="${escapeHtml(name)} 截图 ${i + 1}" loading="lazy" height="280" referrerpolicy="no-referrer" /></a>`
+    )
+    .join("")}</div>`;
+}
+
+function currentRoute() {
+  const hash = (location.hash || "#/").replace(/^#/, "");
+  const m = hash.match(/^\/app\/([^/?#]+)/);
+  return m ? { view: "detail", id: decodeURIComponent(m[1]) } : { view: "list" };
+}
+
+function visibleApps() {
+  return (state.catalog?.apps || []).filter(
     (a) => platformMatch(a, state.filter) && textMatch(a, state.query)
   );
+}
 
+function renderList() {
+  const list = $("#list");
+  const apps = visibleApps();
   if (!apps.length) {
-    list.innerHTML = `<div class="empty">没有匹配的应用</div>`;
+    list.innerHTML = `<div class="empty">没有匹配的应用。试试清空搜索，或换一个平台筛选。</div>`;
     return;
   }
-
   list.innerHTML = apps
-    .map((app, index) => {
-      const delay = Math.min(index * 0.03, 0.35);
-      return `
-      <article class="row" style="animation-delay:${delay}s">
-        ${iconHtml(app)}
-        <div class="body">
-          <h2 class="name">${escapeHtml(app.name || "未命名应用")}</h2>
+    .map(
+      (app) => `
+      <a class="card" href="#/app/${encodeURIComponent(app.id)}">
+        ${iconHtml(app, 76)}
+        <div class="card-body">
+          <h2>${escapeHtml(app.name || "未命名应用")}</h2>
           <p class="summary">${escapeHtml(app.summary || "暂无简介")}</p>
           <div class="badges">${badges(app)}</div>
-          ${listingsHtml(app)}
         </div>
-        <div class="side">
-          <div class="updated">更新 ${formatTime(app.updatedAt)}</div>
-          <div class="links">${links(app)}</div>
-        </div>
-      </article>`;
-    })
+      </a>`
+    )
     .join("");
+}
+
+function listingFor(app, plat) {
+  const listings = app.listings || {};
+  if (plat && listings[plat]) return listings[plat];
+  return listings.ios || listings.harmony || null;
+}
+
+function renderDetail(app) {
+  const detail = $("#detail");
+  const plats = ["ios", "harmony"].filter((p) => app.listings?.[p]);
+  if (!state.detailPlat || !plats.includes(state.detailPlat)) {
+    state.detailPlat = plats[0] || "";
+  }
+  const listing = listingFor(app, state.detailPlat);
+  const desc =
+    listing?.description || app.summary || "暂无商店简介。可通过下方商店页面查看最新介绍。";
+  const tabs =
+    plats.length > 1
+      ? `<div class="tabs" role="tablist" aria-label="商店平台">${plats
+          .map(
+            (p) =>
+              `<button type="button" role="tab" data-plat="${p}" aria-pressed="${String(p === state.detailPlat)}">${p === "ios" ? "App Store" : "华为应用市场"}</button>`
+          )
+          .join("")}</div>`
+      : "";
+  detail.innerHTML = `
+    <a class="back" href="#/">返回全部应用</a>
+    <div class="detail-hero">
+      ${iconHtml(app, 96)}
+      <div class="detail-copy">
+        <h1>${escapeHtml(app.name || "未命名应用")}</h1>
+        <p class="updated">更新 ${formatTime(app.updatedAt)}</p>
+        <div class="badges">${badges(app)}</div>
+        <div class="actions">${links(app)}</div>
+      </div>
+    </div>
+    ${tabs}
+    <div class="panel">
+      <p class="source-note">${escapeHtml(listing?.sourceNote || "介绍来自应用商店公开页面")}</p>
+      <p class="listing-desc">${escapeHtml(desc)}</p>
+      ${shotsHtml(listing?.screenshots, app.name || "应用")}
+    </div>`;
+  detail.querySelectorAll("[data-plat]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.detailPlat = btn.getAttribute("data-plat");
+      renderDetail(app);
+    });
+  });
+}
+
+function render() {
+  if (!state.catalog) return;
+  const route = currentRoute();
+  const intro = $("#intro");
+  const toolbar = $("#toolbar");
+  const list = $("#list");
+  const detail = $("#detail");
+  if (route.view === "detail") {
+    const app = (state.catalog.apps || []).find((a) => a.id === route.id);
+    intro.hidden = true;
+    toolbar.hidden = true;
+    list.hidden = true;
+    detail.hidden = false;
+    if (!app) {
+      detail.innerHTML = `<a class="back" href="#/">返回全部应用</a><div class="empty">没有找到这款应用。</div>`;
+      document.title = "未找到应用 · AppTool";
+      return;
+    }
+    renderDetail(app);
+    document.title = `${app.name || "应用"} · AppTool`;
+    return;
+  }
+  intro.hidden = false;
+  toolbar.hidden = false;
+  list.hidden = false;
+  detail.hidden = true;
+  detail.innerHTML = "";
+  document.title = `${state.catalog.brand?.name || "AppTool"} · 全栈工程师作品集`;
+  renderList();
 }
 
 function bindToolbar() {
@@ -213,6 +235,11 @@ function bindToolbar() {
   $("#search").addEventListener("input", (e) => {
     state.query = e.target.value.trim();
     render();
+  });
+  window.addEventListener("hashchange", () => {
+    state.detailPlat = "";
+    render();
+    window.scrollTo(0, 0);
   });
 }
 
@@ -286,8 +313,10 @@ function applyItunesResult(app, result) {
   const shots = result.screenshotUrls?.length
     ? result.screenshotUrls
     : result.ipadScreenshotUrls;
-  if (shots?.length) {
-    listing.screenshots = shots.slice(0, 4);
+  if (shots?.length) listing.screenshots = shots;
+  if (result.description) {
+    listing.description = result.description;
+    if (!app.summary) app.summary = result.description;
   }
 }
 
@@ -310,14 +339,12 @@ async function enrichIosFromAppStore(catalog) {
         itunesLookup(
           chunk.map((x) => x.id),
           country
-        ).then((results) => {
-          const byId = new Map(
-            results.map((r) => [String(r.trackId), r])
-          );
-          for (const item of chunk) {
-            applyItunesResult(item.app, byId.get(item.id));
-          }
-        }).catch(() => {})
+        )
+          .then((results) => {
+            const byId = new Map(results.map((r) => [String(r.trackId), r]));
+            for (const item of chunk) applyItunesResult(item.app, byId.get(item.id));
+          })
+          .catch(() => {})
       );
     }
   }
@@ -331,33 +358,23 @@ async function boot() {
   state.catalog = await res.json();
   const brand = state.catalog.brand || {};
   const stats = state.catalog.stats || {};
-  const notes = state.catalog.notes || {};
   $("#brand").textContent = brand.name || "AppTool";
   $("#tagline").textContent =
-    brand.tagline || "独立应用作品集 · 欢迎商务合作";
+    "独立完成多款 iOS / 鸿蒙应用上架与迭代。点开任意一款，查看介绍、截图和下载入口。";
   $("#stat-products").textContent = String(stats.products ?? "—");
   $("#stat-ios").textContent = String(stats.ios ?? "—");
   $("#stat-harmony").textContent = String(stats.harmony ?? "—");
   $("#stat-ios-cn").textContent = String(stats.iosChinaMainland ?? "—");
   $("#generated-at").textContent = formatTime(state.catalog.updatedAt);
-  const noteEl = $("#asset-note");
-  if (noteEl) {
-    noteEl.textContent =
-      notes.assets ||
-      "iOS 截图打开页面时从 App Store 实时拉取；鸿蒙商店链接会过期，截图已缓存到本站。";
-  }
-  document.title = `${brand.name || "AppTool"} · 全栈工程师作品集`;
   render();
   try {
     await enrichIosFromAppStore(state.catalog);
     render();
   } catch {
-    // Keep catalog fallback images (Apple CDN URLs from last scan).
+    // Keep catalog fallback images.
   }
 }
 
 boot().catch((err) => {
-  $("#list").innerHTML = `<div class="empty">加载失败：${escapeHtml(
-    err.message
-  )}</div>`;
+  $("#list").innerHTML = `<div class="empty">加载失败：${escapeHtml(err.message)}。请刷新页面重试。</div>`;
 });

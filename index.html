@@ -9,65 +9,65 @@
     />
     <title>AppTool · 全栈工程师作品集</title>
     <link rel="preconnect" href="https://is1-ssl.mzstatic.com" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;1,9..40,400&family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="./assets/styles.css" />
   </head>
   <body>
-    <main class="wrap">
-      <section class="coop" aria-label="商务合作">
-        <p class="coop-kicker">寻求合作 · 老板请看这里</p>
-        <h1 class="brand" id="brand">AppTool</h1>
-        <p class="coop-title">全栈工程师 · 独立完成多款应用上架</p>
-        <p class="tagline" id="tagline">
-          App 定制 / 联名代理 / 技术合伙 / 外包落地 — 欢迎直接联系
-        </p>
-        <p class="coop-mail">
-          联系邮箱：
-          <a href="mailto:yemaozi2026@outlook.com"><strong>yemaozi2026@outlook.com</strong></a>
+    <a class="skip" href="#main">跳到应用列表</a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand-lockup" href="#/">
+          <span class="brand" id="brand">AppTool</span>
+          <span class="brand-sub">全栈工程师作品集</span>
+        </a>
+        <a class="mail" href="mailto:yemaozi2026@outlook.com">yemaozi2026@outlook.com</a>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <section class="intro" id="intro" aria-label="作品集概览">
+        <p class="kicker">寻求合作 · 老板请看这里</p>
+        <h1>已上架应用</h1>
+        <p class="lede" id="tagline">
+          独立完成多款 iOS / 鸿蒙应用上架与迭代。点开任意一款，查看介绍、截图和下载入口。
         </p>
         <div class="meta-bar" aria-label="统计">
-          <span class="pill">应用 <strong id="stat-products">—</strong></span>
-          <span class="pill">iOS <strong id="stat-ios">—</strong></span>
-          <span class="pill">鸿蒙 <strong id="stat-harmony">—</strong></span>
-          <span class="pill"
-            >App Store 中国大陆可下载 <strong id="stat-ios-cn">—</strong></span
-          >
-          <span class="pill"
-            >最近更新 <strong id="generated-at">—</strong></span
-          >
+          <span>应用 <strong id="stat-products">—</strong></span>
+          <span>iOS <strong id="stat-ios">—</strong></span>
+          <span>鸿蒙 <strong id="stat-harmony">—</strong></span>
+          <span>中国大陆可下载 <strong id="stat-ios-cn">—</strong></span>
+          <span>更新 <strong id="generated-at">—</strong></span>
         </div>
-        <p class="asset-note" id="asset-note">
-          iOS 截图打开页面时从 App Store 实时拉取；鸿蒙商店链接会过期，截图已缓存到本站。双端应用两边素材可能不同。
-        </p>
       </section>
 
-      <section class="toolbar" aria-label="筛选">
-        <button type="button" data-filter="all" aria-pressed="true">全部</button>
-        <button type="button" data-filter="ios" aria-pressed="false">iOS</button>
-        <button type="button" data-filter="harmony" aria-pressed="false">
-          鸿蒙
-        </button>
-        <button type="button" data-filter="both" aria-pressed="false">
-          双端
-        </button>
-        <input
-          id="search"
-          type="search"
-          placeholder="搜索应用名称"
-          autocomplete="off"
-        />
+      <section class="toolbar" id="toolbar" aria-label="筛选">
+        <div class="filters" role="group" aria-label="平台">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="ios" aria-pressed="false">iOS</button>
+          <button type="button" data-filter="harmony" aria-pressed="false">鸿蒙</button>
+          <button type="button" data-filter="both" aria-pressed="false">双端</button>
+        </div>
+        <label class="search">
+          <span class="sr-only">搜索应用</span>
+          <input
+            id="search"
+            type="search"
+            name="q"
+            placeholder="搜索应用名称…"
+            autocomplete="off"
+          />
+        </label>
       </section>
 
-      <section id="list" class="list" aria-live="polite"></section>
+      <section id="list" class="shelf" aria-live="polite"></section>
+      <article id="detail" class="detail" hidden></article>
 
       <footer class="footer">
-        <span>README 为速览 · 本页为完整介绍与分平台素材</span>
-        <a href="mailto:yemaozi2026@outlook.com">商务合作：yemaozi2026@outlook.com</a>
+        <p>完整介绍与截图见本页。GitHub README 为速览。</p>
+        <p class="footer-links">
+          <a href="mailto:yemaozi2026@outlook.com">商务合作</a>
+          <a href="https://github.com/zhongaiyemaozi/app-sum">app-sum</a>
+          <a href="https://github.com/zhongaiyemaozi/app-resources">app-resources</a>
+        </p>
       </footer>
     </main>
     <script src="./assets/app.js" type="module"></script>

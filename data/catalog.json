@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-10T01:40:16Z",
+  "updatedAt": "2026-12-31T00:57:39Z",
   "brand": {
     "name": "AppTool",
     "title": "全栈工程师",
@@ -13,71 +13,37 @@
     "detail": "完整介绍与截图见 GitHub Pages。"
   },
   "stats": {
-    "products": 45,
-    "ios": 45,
+    "products": 49,
+    "ios": 49,
     "harmony": 8,
     "both": 8,
-    "iosChinaMainland": 30
+    "iosChinaMainland": 43
   },
   "apps": [
     {
-      "id": "com-sycjizhangben-app",
-      "name": "极简记账本-记账理财预算",
-      "summary": "极简记账本是一款界面极简、上手即用的个人记账本。无需注册、无需登录，打开就能 3 秒记一笔，自动带出你最近用过的分类和账户，把每天的收入支出快速记清楚。 为什么选极简记账本？…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/ce/3c/a2ce3cbf-dfe8-8cca-9a0e-1d0c55f2e119/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-09T19:46:03Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/%E6%9E%81%E7%AE%80%E8%AE%B0%E8%B4%A6%E6%9C%AC-%E8%AE%B0%E8%B4%A6%E7%90%86%E8%B4%A2%E9%A2%84%E7%AE%97/id6762165253?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "极简记账本-记账理财预算",
-          "description": "极简记账本是一款界面极简、上手即用的个人记账本。无需注册、无需登录，打开就能 3 秒记一笔，自动带出你最近用过的分类和账户，把每天的收入支出快速记清楚。 为什么选极简记账本？ · 截图记账：导入支付宝/微信账单截图，自动识别金额、时间与备注，确认即入账（文字识别在本机完成，不上传图片）。 · 极速记账：首页一键记支出/记收入，常用金额一键填入，金额、分类、账户一屏完成。 · 看得懂的统计：本月结余、收支趋势、分类占比环形图、消费洞察，一眼看清钱花在哪。 · 月度预算：给本月支出设上限，首页实时显示已用与剩余；按当前消费速度预测月末支出，会超支提前告诉你。 · 账单管理：按日期自动分组，支持搜索备注与金额，左滑即可编辑或删除。 · 每日提醒：自定义提醒时间，养成天天记账的习惯，提醒由系统本地通知发送。 · 账户与分类：现金、银行卡、支付宝、微信、信用卡随心管理，账户可选图标或照片、设置各自币种，信用卡可记结账日与还款；分类可自定义。 · 共享账本（专业版）：通过 iCloud 把选定账本共享给家人，可设只读或可编辑。 · 主题与货币：多套主题配色可",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/ce/3c/a2ce3cbf-dfe8-8cca-9a0e-1d0c55f2e119/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/21/2f/a5212f3c-1dd1-f3d3-318d-66c1ea351f58/01.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/0e/3f/0f0e3fac-aac3-ba9f-516f-1a9cbd690022/02.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/d8/a6/fbd8a6c5-7af6-de71-62fd-6a17b9eeb1aa/03.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/c8/ab/7bc8ab8b-471e-bf72-8633-114dd6c222ac/04.png/320x480bb.jpg"
-          ],
-          "appleId": "6762165253",
-          "storeCountry": "cn",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": true,
-        "label": "App Store 中国大陆可下载"
-      }
-    },
-    {
       "id": "com-draftcode-editor",
-      "name": "DraftCode：离线代码文本与Markdown专业编辑器",
-      "summary": "DraftCode 是适用于 Mac、iPhone 和 iPad 的本地代码、文本与 Markdown 编辑器。一次购买，无需账号，没有广告、跟踪、订阅或内购，文件始终使用标…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/71/27/e871275d-f786-0566-c74b-7c9167f3cada/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-09T17:40:24Z",
+      "name": "DraftCode代码编辑器：TXT文本与Markdown",
+      "summary": "在 iPhone、iPad 和 Mac 上写代码、改配置、记 Markdown 笔记，用同一个本地编辑器。DraftCode 一次购买，没有广告、账号、订阅和内购，文件始终用…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/8a/99/218a9968-cc19-e9f3-aa5e-2ec6952ee11d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-30T14:13:42Z",
       "platforms": [
         "ios",
         "harmony"
       ],
       "downloads": {
-        "ios": "https://apps.apple.com/cn/app/draftcode-%E7%A6%BB%E7%BA%BF%E4%BB%A3%E7%A0%81%E6%96%87%E6%9C%AC%E4%B8%8Emarkdown%E4%B8%93%E4%B8%9A%E7%BC%96%E8%BE%91%E5%99%A8/id6770432142?uo=4",
+        "ios": "https://apps.apple.com/cn/app/draftcode%E4%BB%A3%E7%A0%81%E7%BC%96%E8%BE%91%E5%99%A8-txt%E6%96%87%E6%9C%AC%E4%B8%8Emarkdown/id6770432142?uo=4",
         "harmony": "https://appgallery.huawei.com/app/C6917612118140510302"
       },
       "listings": {
         "ios": {
-          "name": "DraftCode：离线代码文本与Markdown专业编辑器",
-          "description": "DraftCode 是适用于 Mac、iPhone 和 iPad 的本地代码、文本与 Markdown 编辑器。一次购买，无需账号，没有广告、跟踪、订阅或内购，文件始终使用标准格式保存在你选择的位置。 代码与文本编辑 • 支持 57 种语言的语法高亮与自动识别 • 标签页、分栏、行号、Minimap、书签和代码片段 • 多光标编辑，以及选择下一个或全部相同内容 • 自动缩进、括号配对、注释和可横向滚动的代码快捷栏 • 代码折叠，以及括号与 HTML/XML 标签配对高亮 • 通过 Apple 系统文件选择器打开文件与项目文件夹 语言与主题 • 内置 Swift、Python、JavaScript、TypeScript、Go、Rust 等引擎 • 可导入 TextMate grammar、语言配置、语法主题和文件图标主题 • 支持启用、停用、替换、删除，并可恢复内置默认 搜索与导航 • 普通、转义和正则表达式查找替换 • 在选定项目文件夹中跨文件搜索替换 • 命令面板、快速打开、Outline 与 TODO 导航 本地格式化 • JSON、JSON",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/71/27/e871275d-f786-0566-c74b-7c9167f3cada/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "name": "DraftCode代码编辑器：TXT文本与Markdown",
+          "description": "在 iPhone、iPad 和 Mac 上写代码、改配置、记 Markdown 笔记，用同一个本地编辑器。DraftCode 一次购买，没有广告、账号、订阅和内购，文件始终用标准格式保存在你选的位置。离线可用，还能用 SSH 连自己的服务器、用 Git 管理项目。\n\n【代码与文本编辑】\n• 57 种语言的语法高亮与自动识别\n• 标签页、分栏、行号、Minimap、书签和代码片段\n• 多光标编辑，可选择下一个或全部相同内容\n• 自动缩进、括号配对、注释，以及可横向滚动的代码快捷栏\n• 代码折叠，括号与 HTML/XML 标签配对高亮\n• 通过 Apple 系统文件选择器打开文件与项目文件夹\n• 开始页与文件模板，新建文件更快；可切换文件编码与换行符\n\n【语言与主题】\n• 内置 Swift、Python、JavaScript、TypeScript、Go、Rust 等引擎\n• 可导入 TextMate grammar、语言配置、语法主题和文件图标主题\n• 支持启用、停用、替换、删除，并可恢复内置默认\n\n【搜索与导航】\n• 普通、转义和正则表达式查找替换\n• 在选定项目文件夹中跨文件搜索替换\n• 命令面板、快速打开、Outline 与 TODO 导航\n\n【本地格式化】\n• JSON、JSON5、HTML、CSS、SVG、SQL、YAML、TOML 与 plist\n• JavaScript、TypeScript、JSX、TSX 可在设备上格式化与压缩\n• 支持全文或选区、撤销、错误定位和大文件保护\n\n【Markdown 与 HTML 预览】\n• 本地预览表格、任务列表、代码、Mermaid 与数学公式，HTML 可实时预览\n• 宽屏布局支持编辑与预览并排显示\n• Apple 平台支持 HTML 导出，Mac 另支持 PDF\n\n【远程工作区与 SSH 终端】\n• 连接 FTP、显式 FTPS 与 SFTP 服务器，浏览目录、按需下载文本文件并上传保存的更改\n• 从开始页或菜单直接打开 SSH 终端，不必先使用 SFTP；支持密码或 Ed25519 认证、主机密钥验证、组合键与窗口尺寸同步\n• 密码保存在钥匙串，支持服务端冲突检测和自动重连\n• 命令只在远程服务器执行；进入后台会断开会话，重连启动新的 Shell，不重放命令\n\n【源代码管理】\n• 通过 HTTPS 或 SSH 将 Git 仓库克隆到你选择的文件夹\n• 在本机暂存、提交、分支、合并、Fetch、Pull 与 Push\n• 密码、令牌和粘贴的 SSH 私钥保存在钥匙串；首次连接需确认主机指纹后再保存。Mac 可授权本机 SSH 文件，其中的私钥不复制进钥匙串\n\n【可选 AI 编辑】\n• 默认关闭。优先本机 Apple 模型；否则仅在你主动调用时，向自备 HTTPS 接口发送当前选区\n• 失败不会改动文档\n\n【隐私】\n本地文档绝不会自动上传；远程传输只会发送到你明确配置的服务器。DraftCode 不收集个人数据。\n\n现在下载，把手边的代码和笔记都放进一个干净的编辑器。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/8a/99/218a9968-cc19-e9f3-aa5e-2ec6952ee11d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/6e/9f/906e9f1f-cdc7-7a58-3c83-09fb6a71c3ec/01_editor.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/15/13/58151330-790c-6d94-8cf7-a80bc42d8084/02_markdown.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/0d/33/8f0d33a2-2cdf-795d-dce5-159b3bf102c4/03_search.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/38/be/cb38be93-fd03-ee85-b3da-61bf6f113f4f/04_remote.png/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/84/b7/8984b71a-ff49-de18-7725-fa7d9cc1d8a4/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/20/70/07207021-bded-b313-146b-7d3895267836/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/b8/d4/0eb8d427-621f-6bd3-fc88-63471879cd54/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/cc/b8/e1ccb8aa-09e6-8a0e-9720-0b86207967c9/04.png/320x480bb.jpg"
           ],
           "appleId": "6770432142",
           "storeCountry": "cn",
@@ -86,7 +52,7 @@
         },
         "harmony": {
           "name": "DraftCode",
-          "description": "DraftCode 是一款完全免费的离线本地代码、纯文本与 Markdown 编辑器。首次阅读并同意用户协议与隐私政策后即可使用；未同意前不读取你的文件、不申请权限。 核心功能： - 多标签编辑；起始菜单新建、打开文件、打开示例 - 系统文件选择器打开 / 另存为；最近文件快速重开 - 查找替换、跳转行号、大纲与 TODO 面板 - Markdown 预览；命令面板与常用文本工具 - 差异对比、代码片段、语言识别（含 ArkTS / ets / JSON5 等） - 只读 Git 分支提示（不提供云同步或远程推送） 完全离线、完全免费：无登录、无内购、无广告。文件仅在你主动选择的本机路径读写；设置与最近记录保存在应用本地。适合在手机、平板与二合一设备上快速改配置、写笔记或预览 Markdown。 联系邮箱：chenxianliang520@foxmail.com QQ：645863335",
+          "description": "DraftCode 是一款完全免费的离线本地代码、纯文本与 Markdown 编辑器。首次阅读并同意用户协议与隐私政策后即可使用；未同意前不读取你的文件、不申请权限。\n\n核心功能：\n- 多标签编辑；起始菜单新建、打开文件、打开示例\n- 系统文件选择器打开 / 另存为；最近文件快速重开\n- 查找替换、跳转行号、大纲与 TODO 面板\n- Markdown 预览；命令面板与常用文本工具\n- 差异对比、代码片段、语言识别（含 ArkTS / ets / JSON5 等）\n- 只读 Git 分支提示（不提供云同步或远程推送）\n\n完全离线、完全免费：无登录、无内购、无广告。文件仅在你主动选择的本机路径读写；设置与最近记录保存在应用本地。适合在手机、平板与二合一设备上快速改配置、写笔记或预览 Markdown。\n\n联系邮箱：chenxianliang520@foxmail.com\nQQ：645863335",
           "icon": "./media/com-draftcode-editor/harmony/icon.jpg?v=bc87a75cf2",
           "screenshots": [
             "./media/com-draftcode-editor/harmony/shot-0.jpg?v=418756cd0a",
@@ -105,28 +71,28 @@
     },
     {
       "id": "com-apptool-leafread",
-      "name": "青页小说阅读器·TXT/EPUB/MD",
-      "summary": "青页小说阅读器是一款专注、纯净的本地阅读器，把你自己的电子书变成舒适的阅读体验。无需注册、没有广告，导入文件即可随时随地阅读。 【支持多种格式】 • TXT 纯文本，自动识别…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/cc/70/95cc709b-9c7f-3bc3-dca4-2b2a2fe9f875/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-09T17:22:26Z",
+      "name": "青页小说阅读器·TXT/EPUB/漫画",
+      "summary": "想把小说、漫画和 PDF 放进同一个书架，还能随时把文字听出来？青页小说阅读器只读你自己导入的 TXT、EPUB、PDF、漫画和各类文档，没有广告，不用注册，阅读不需要联网。…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/c6/81/53c68177-2d9e-2f2f-5b17-eca78c6056bf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-27T01:10:16Z",
       "platforms": [
         "ios",
         "harmony"
       ],
       "downloads": {
-        "ios": "https://apps.apple.com/cn/app/%E9%9D%92%E9%A1%B5%E5%B0%8F%E8%AF%B4%E9%98%85%E8%AF%BB%E5%99%A8-txt-epub-md/id6767811417?uo=4",
+        "ios": "https://apps.apple.com/cn/app/%E9%9D%92%E9%A1%B5%E5%B0%8F%E8%AF%B4%E9%98%85%E8%AF%BB%E5%99%A8-txt-epub-%E6%BC%AB%E7%94%BB/id6767811417?uo=4",
         "harmony": "https://appgallery.huawei.com/app/C6917611665788662118"
       },
       "listings": {
         "ios": {
-          "name": "青页小说阅读器·TXT/EPUB/MD",
-          "description": "青页小说阅读器是一款专注、纯净的本地阅读器，把你自己的电子书变成舒适的阅读体验。无需注册、没有广告，导入文件即可随时随地阅读。 【支持多种格式】 • TXT 纯文本，自动识别编码，几十 MB 的长篇也能快速打开 • EPUB 电子书，保留章节目录、插图与排版 • Markdown（.md）文档，按标题自动分章 • 从文件 App、微信、浏览器分享导入，或用电脑浏览器通过局域网传书 【听书朗读】 • 系统声音即点即听，自动按内容语言选择声音 • 可下载离线 AI 语音模型，在手机本机合成，不上传正文 • 锁屏、后台与画中画继续朗读，当前句同步高亮并自动翻页 • 语速可调，支持定时停止，睡前听书更方便 【沉浸阅读】 • 仿真、卷曲、滑动、上下滚动、淡入等多种翻页（部分为 Pro） • 自动阅读连续滚屏，速度可调 • 日间 / 夜间 / 护眼多主题，可用自己的图片和字体做背景与正文字体（Pro） • 字号、行距、段距、页边距、首行缩进、空行压缩自由调整 • iPad 与 iPhone Duo 双栏阅读（Pro） 【贴心功能】 • 自动记忆阅读进度，随时",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/cc/70/95cc709b-9c7f-3bc3-dca4-2b2a2fe9f875/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "name": "青页小说阅读器·TXT/EPUB/漫画",
+          "description": "想把小说、漫画和 PDF 放进同一个书架，还能随时把文字听出来？青页小说阅读器只读你自己导入的 TXT、EPUB、PDF、漫画和各类文档，没有广告，不用注册，阅读不需要联网。青页不提供任何书籍或漫画来源。\n\n【本地小说】\n• TXT 自动识别编码，几十 MB 的长篇也能快速打开；EPUB 保留目录、插图与排版，支持固定版式、竖排与从右到左，并记住章内位置\n• 还能导入 MOBI / AZW3、DOCX、FB2、HTML、RTF 和 Markdown，可一次选多本，也可在文件 App 里用「打开方式」或系统分享送进来\n• 净化规则：去掉广告行、替换错字，只改显示，不动原文件\n• 每本书可单独设置字号、行距和翻页方式；日间、夜间、护眼多种主题\n• 自动记忆进度，章节目录、全文搜索、书签、高亮与笔记\n\n【漫画】\n• 导入 CBZ / ZIP、图片版 MOBI / AZW3、纯图片 EPUB 或图片文件夹，不占双份空间\n• 左到右、右到左（日漫）和上下条漫三种阅读方式，双击或捏合缩放\n• 页码滑杆与缩略图快速跳页\n• 同系列自动归组，读完一卷自动进入下一卷\n• Pro：横屏双页、自动裁白边、宽页拆成两页、锐化与黑白滤镜\n\n【PDF 与听书】\n• PDF 目录、全文搜索、连续滚动或双页、夜间与护眼（图片保持原色）、裁白边、转成文字版、书签；支持带密码的 PDF，扫描件可在本机识别文字，从右到左也能读；文字划线为 Pro\n• 听书整句朗读，更自然；自动选用你已安装的最佳系统声音\n• iPhone 与 iPad 可下载离线声音，在本机合成，不上传正文，合成过的内容会缓存，还能提前合成整章\n• 发音词典、对白使用第二个声音、渐弱式睡眠定时\n• 锁屏与后台继续朗读，PDF 也能听并用锁屏控制\n\n【书架与阅读习惯】\n• 网格、列表、立体翻阅和实体书架四种书架，支持分组、多选、排序和跨书搜索\n• 可设每日阅读目标与提醒，查看今日阅读时长\n• 导入后的书可单本换封面\n\n【备份与隐私】\n• 书库可备份成一个文件，换设备后恢复\n• 书籍保存在你的设备上，不收集阅读内容，不需要登录\n• iCloud 书库同步与封面补全为 Pro 可选功能，默认关闭\n\n【免费与 Pro】\n小说、漫画的基础阅读、PDF 阅读与听书全部免费。升级青页 Pro（一次买断）可解锁漫画横屏双页、自动裁边、宽页拆分与滤镜，PDF 划线，更多主题与字体、高级翻页、无限书签与分类、自定义背景与字体、iPad 双栏、iCloud 同步等功能。\n\n立即下载青页，给自己一个安静的阅读空间。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/c6/81/53c68177-2d9e-2f2f-5b17-eca78c6056bf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/60/00/8d6000fe-b870-0af7-94aa-3e36c04ce5cc/01_shelf.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/d2/4c/d0d24c03-31b1-2ec7-61a1-baedb002e046/02_reader.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/02/ba/4f02ba35-194a-553d-af5e-777e405a65a8/03_toc.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/08/66/e1086636-db03-b7a8-afad-229f006a067c/04_reading_settings.jpg/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/be/80/0cbe8003-f93a-e4ff-6b8a-2a6dd0fc6e09/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e9/2c/2a/e92c2ae8-9888-f45f-e0b2-20d7ada09892/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/92/b7/0492b790-3464-402c-5270-b4780a04adf2/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/04/8b/e4048bc1-7257-72f4-3977-3b6d51128d24/04.png/320x480bb.jpg"
           ],
           "appleId": "6767811417",
           "storeCountry": "cn",
@@ -135,7 +101,7 @@
         },
         "harmony": {
           "name": "青页",
-          "description": "青页是一款简洁、私密的本机小说与文档阅读器。通过系统文件选择器导入 TXT、EPUB 或 Markdown，阅读进度与统计保存在本机。 主要能力：EPUB 解包并提取 XHTML 正文；书架列表或网格及三种排序；书籍详情、续读和重命名；目录、搜索、书签和进度；系统朗读与自动阅读；9 套主题、上下滚动、左右滑动、直接切换与阅读亮度；阅读统计、无登录备份、文件管理、缓存清理与设置重置。 青页不接入在线书源、下载站或爬虫，不含广告、行为追踪、强制登录、订阅或购买界面。",
+          "description": "青页是一款简洁、私密的本机小说与文档阅读器。通过系统文件选择器导入 TXT、EPUB 或 Markdown，阅读进度与统计保存在本机。\n\n主要能力：EPUB 解包并提取 XHTML 正文；书架列表或网格及三种排序；书籍详情、续读和重命名；目录、搜索、书签和进度；系统朗读与自动阅读；9 套主题、上下滚动、左右滑动、直接切换与阅读亮度；阅读统计、无登录备份、文件管理、缓存清理与设置重置。\n\n青页不接入在线书源、下载站或爬虫，不含广告、行为追踪、强制登录、订阅或购买界面。",
           "icon": "./media/com-apptool-leafread/harmony/icon.jpg?v=9ca03ef5ba",
           "screenshots": [
             "./media/com-apptool-leafread/harmony/shot-0.jpg?v=955fcebb8a",
@@ -153,180 +119,63 @@
       }
     },
     {
-      "id": "com-diesfaustussyc-app",
-      "name": "老黄历万年历·吉日历",
-      "summary": "Plan meaningful days with the traditional Chinese almanac. Explore lunar dates, festiva…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/4e/30/c14e30c5-2d27-a8b6-3276-1b62ae3d2acb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-06T22:20:25Z",
+      "id": "com-sycbuyichengsheng-app",
+      "name": "布衣成圣·科举人生",
+      "summary": "一介布衣，寒窗十年。从柳溪村的破屋出发，抄书还债、拜师读书，从县试一路考到殿试；也可以走出县城，搭船行商、在格子战场上对阵、入山寻灵，看自己最终成为怎样的人。单机离线，没有广…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/04/29/9e042904-586d-71fe-15ef-26309c495f23/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-23T04:16:02Z",
       "platforms": [
         "ios"
       ],
       "downloads": {
-        "ios": "https://apps.apple.com/us/app/lucky-day-chinese-almanac/id6762102654?uo=4"
+        "ios": "https://apps.apple.com/cn/app/%E5%B8%83%E8%A1%A3%E6%88%90%E5%9C%A3-%E7%A7%91%E4%B8%BE%E4%BA%BA%E7%94%9F/id6829677818?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "布衣成圣·科举人生",
+          "description": "一介布衣，寒窗十年。从柳溪村的破屋出发，抄书还债、拜师读书，从县试一路考到殿试；也可以走出县城，搭船行商、在格子战场上对阵、入山寻灵，看自己最终成为怎样的人。单机离线，没有广告，不用注册。\n\n【入世开局】\n• 开新卷先答十二道心性问答，定下本心倾向，问答可以跳过\n• 再从六条先天气运里挑三条\n• 心性只给倾向加成，往后改换行当不受限制\n\n【科举：亲自答卷】\n• 县试、府试、院试、乡试、会试、殿试，六级考试\n• 每一场都要自己答：帖经填空、经义破题、诗赋择句、断案判词、策论分题\n• 报名要盘缠，府试要请廪生作保，号舍里还有风雨与意外\n• 进士之后可以参加朝考\n\n【舆图与行商】\n• 水墨舆图上，山路、渡口、矿点、药田一处处点亮\n• 搭船去近海两座港口，看行情低买高卖\n• 路上会遇到风浪与海寇，也会捡到发现物\n\n【武斗与灵宠】\n• 遇袭或护航时在格子战场上排兵布阵，家将与义兵各有攻守，士气低了会溃散\n• 也可以出口成章，劝对方放下兵刃\n• 名山秘境里寻访灵宠，带上灵果收服；随身一只可以一同上阵，还能炼化进阶\n• 路上遇见的灵伴照旧收进图鉴\n\n【悟道与百业】\n• 到了瓶颈可以静坐悟道、冲关突破，成功后从改命里挑一条\n• 下厨做菜、打铁造器、田里种稻、当铺典当捡漏\n• 告示板上接差事与悬赏，每天还有日课\n\n【古籍与文斗】\n• 《三字经》《论语》《孟子》《诗经》《史记》《古文观止》等 40 部古籍，原文均为公有领域经典\n• 读完一部，学问见长，还能化作一张文斗牌\n• 在诗会、清谈、辩经里，与同窗、夫子、宿敌以文会友\n\n【人生与家业】\n• 掷骰行走县城、府城、省城与京城，经营铺面，结交 30 位性情各异的人物\n• 入仕后治县断案，著书立言，修身立德\n• 每个节气自动写下一行传记，落幕时成卷，可生成分享图；同窗榜只在这台设备上\n• 可以加入书院或帮派，营建讲堂、外派弟子、参加门派大比\n• 一生终了，可以把家业传给子嗣\n\n【免费与完整版】\n从开局到院试放榜（成为秀才）全部免费，新卷的舆图、近海行商、武斗、寻访灵宠和第一次悟道突破都在免费段里。完整版解锁乡试、会试、殿试与授官以后的全部内容、六个存档位、无水印分享图，以及之后所有版本的内容。完整版有三种方式，权益相同：\n• 月卡：按月自动续期订阅\n• 年卡：按年自动续期订阅，首次订阅可免费试用 7 天\n• 终身：一次买断\n订阅会在到期前 24 小时内自动续费，可随时在系统设置中取消，到期后存档全部保留。不出售体力、属性或考试结果。\n\n界面与正文为简体中文。现在下载，从一间破屋开始，走出你自己的一生。\n\n使用条款（Apple 标准 EULA）：\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/04/29/9e042904-586d-71fe-15ef-26309c495f23/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/58/a7/3d58a7b9-0fcd-109f-ca36-16930348e7e7/iphone-01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/30/32/d43032dc-b8a8-4f1c-69bd-98afcde1c789/iphone-02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/a5/6c/d6a56cd6-e7b1-c7de-a3e7-accd4da03560/iphone-03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/c8/75/a2c875c6-0462-ff0e-b36f-9930ac585fd3/iphone-04.png/320x480bb.jpg"
+          ],
+          "appleId": "6829677818",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-diesfaustussyc-app",
+      "name": "老黄历万年历·吉日历",
+      "summary": "想搬家、领证、开业，哪天好？告诉吉日历要办的事，直接给出带理由的参考日期，并说明评分依据。节日与节气倒数、日期计算一并收齐。离线可用，无账号，无广告。 【择吉有理由】 • 按…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/1e/f0/c61ef0b9-8eaf-8ca7-ff34-150256017c40/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-23T01:14:59Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E8%80%81%E9%BB%84%E5%8E%86%E4%B8%87%E5%B9%B4%E5%8E%86-%E5%90%89%E6%97%A5%E5%8E%86/id6762102654?uo=4"
       },
       "listings": {
         "ios": {
           "name": "老黄历万年历·吉日历",
-          "description": "Plan meaningful days with the traditional Chinese almanac. Explore lunar dates, festivals and solar terms, find reference dates for important plans, and remember lunar birthdays. TODAY & THE MONTH AHEAD See Gregorian and lunar dates, stems and branches, zodiac, suitable and avoid guidance, lucky hours and an explained daily score. Browse the month and open any date for full almanac details. FIND A DATE Search activities such as weddings, moving, business openings and travel. ",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/4e/30/c14e30c5-2d27-a8b6-3276-1b62ae3d2acb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "description": "想搬家、领证、开业，哪天好？告诉吉日历要办的事，直接给出带理由的参考日期，并说明评分依据。节日与节气倒数、日期计算一并收齐。离线可用，无账号，无广告。\n\n【择吉有理由】\n• 按搬家、结婚、领证、开业、装修、提车、出行等事项查找参考日期\n• 每个推荐都写明理由与评分依据，不只给一个「吉」字\n• 结果可一键保存提醒、加入系统日历，或生成分享卡片发给家人\n• 基础择吉可查未来 30 天\n\n【节日与节气倒数】\n• 未来一年的节日、二十四节气与法定放假按月列出剩余天数，可筛选、加入我的日子并分享\n• 按界面语言显示对应地区已收录的放假与调休安排，包含 2027 年中国大陆法定放假\n• 节日倒数小组件可放在主屏与锁屏\n\n【今日黄历】\n• 公历、农历、干支、生肖、宜忌与综合评分，当天的结论一眼可见\n• 时辰以横向时间轴呈现；点按传统术语查看说明，二十四节气均有简短释义，只讲含义与传统习俗\n• 吉神方位（喜神、财神、福神、阳贵神、阴贵神）以静态罗盘显示，无需定位权限\n\n【日期计算与我的日子】\n• 推算加减天数后的日期，按界面语言对应地区的放假表计算工作日，查询年龄与生肖\n• 以大数字倒数卡片记录生日、纪念日与待办，支持农历每年重复，可选当天或提前 1、3、7 天提醒\n• 可选择加入系统日历，导出 ICS 或 JSON；导出不含备注\n\n【随处查看】\n• 今日黄历、月历、我的日子、节日倒数小组件与锁屏组件，另有实况活动、Apple Watch、iMessage、Siri 与快捷指令\n\n【本地优先】\n• 黄历离线可查，无需注册，无广告\n• 日历、定位和通知均按需启用；数据可通过自己的 iCloud 同步\n• 支持明暗外观\n\n【免费与 Pro】\n节日倒数、日期计算、吉神方位、我的日子记录、基础提醒与全部小组件无需购买。吉日历 Pro 为可选的一次性买断，无订阅：未来一年择吉、高级筛选与全年分布、完整时辰详批与吉时提醒、无限吉日收藏、自定义简报时间、专属主题、分享卡片模板与民俗参考工具。\n\n现在下载吉日历，办大事前先看一眼带理由的好日子。\n\n黄历与民俗内容仅供传统文化参考，不属于官方通书、现实结果保证或专业建议。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/1e/f0/c61ef0b9-8eaf-8ca7-ff34-150256017c40/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/10/d8/6410d8b4-3429-d6be-e9bf-b403757b9d81/01_today.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/b2/fa/6bb2fa1d-e648-8c89-d006-3d2ca77b3eea/02_calendar.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/3a/a5/3c3aa55e-a1e5-c896-2727-10d487e78783/03_selection.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/a9/b1/6ba9b10a-9990-75aa-c08e-42d1bb5c801e/04_year.png/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/38/c8/6c38c8b2-3201-de58-a124-dca4bdc6fe80/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/df/2d/52df2db1-7fd8-eb49-32bc-20d45928a613/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/90/9d/c1909d75-c303-909f-0fb8-6a0954c0e6ae/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/da/1b/45da1b71-fef4-46e4-30b0-db9a62e09b79/04.png/320x480bb.jpg"
           ],
           "appleId": "6762102654",
-          "storeCountry": "us",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": false,
-        "label": "App Store 中国大陆暂不可下载"
-      }
-    },
-    {
-      "id": "com-sycmarkdown-app",
-      "name": "MDQuill: Markdown编辑器",
-      "summary": "MDQuill 是为 iPhone、iPad 和 Mac 打造的本地 Markdown 写作工具。打开 .md、.markdown 或 .txt 文件后即可查看清爽预览，也可…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/f3/d3/adf3d3a5-6313-ea1b-ac24-cfdf95a2a825/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-06T20:46:49Z",
-      "platforms": [
-        "ios",
-        "harmony"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/mdquill-markdown%E7%BC%96%E8%BE%91%E5%99%A8/id6762508307?uo=4",
-        "harmony": "https://appgallery.huawei.com/app/C6917603630742734228"
-      },
-      "listings": {
-        "ios": {
-          "name": "MDQuill: Markdown编辑器",
-          "description": "MDQuill 是为 iPhone、iPad 和 Mac 打造的本地 Markdown 写作工具。打开 .md、.markdown 或 .txt 文件后即可查看清爽预览，也可以随时切回编辑，继续整理笔记、文档、清单、技术说明和个人知识库。 为什么选择 MDQuill？ • 本地优先：文档保存在你的设备上，不强制注册账号，不把写作内容上传到服务器。 • 打开即预览：从 Files、分享菜单或其他 App 打开 Markdown 文件，先进入预览页面，阅读确认后再切回编辑。 • 原生编辑体验：支持 Markdown 常用语法、工具栏快捷插入、查找替换、大纲导航和最近文档管理。 • 实时预览：标题、列表、引用、代码块、表格、任务列表、链接和图片都能清楚呈现。 • 多设备体验：iPhone 轻量记录，iPad 分栏写作，Mac 使用桌面窗口和文档工作流。 • 导出分享：可导出 Markdown、TXT、HTML 和 PDF，适合归档、打印、邮件发送和跨平台分享。 • 模板与工作流：使用内置模板快速开始，也可以保存自己的常用结构。 • 离线语音 Markd",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/f3/d3/adf3d3a5-6313-ea1b-ac24-cfdf95a2a825/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/cc/93/0dcc9338-918e-8daf-ab75-855f2477a543/01_home.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/f8/b7/72f8b707-baae-64cd-a463-a9eb395cd9ba/02_editor.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/96/b3/d296b34f-2407-c1ec-4c86-b7e3105b1d61/03_preview.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/2d/0c/af2d0c83-c082-6a8a-143d-c7eabfe2f290/04_templates.png/320x480bb.jpg"
-          ],
-          "appleId": "6762508307",
-          "storeCountry": "cn",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        },
-        "harmony": {
-          "name": "MDQuill Studio",
-          "description": "MDQuill Studio 是一款面向写作、笔记、技术文档和 Markdown 学习的本地编辑器。应用支持文档管理、Markdown 编辑、实时预览和多格式导出，适合在手机、平板和二合一设备上整理灵感、草稿、会议纪要和技术笔记。 核心功能： 新建、导入、保存、重命名、删除 Markdown/TXT 文档 Markdown 快捷工具栏、自动配对、列表续行和模板新建 实时预览，支持标题、列表、任务列表、表格、代码块等常用语法 手机/平板/二合一自适应布局，支持编辑、预览和分栏 导出 MD、TXT、HTML、PDF 最近列表、收藏、集合、导出历史和清缓存 无账号体系，文档默认保存在本地",
-          "icon": "./media/com-sycmarkdown-app/harmony/icon.jpg?v=5bf8644dc0",
-          "screenshots": [
-            "./media/com-sycmarkdown-app/harmony/shot-0.jpg?v=6ba7dbb6ef",
-            "./media/com-sycmarkdown-app/harmony/shot-1.jpg?v=d7ba3a098b",
-            "./media/com-sycmarkdown-app/harmony/shot-2.jpg?v=418421a445",
-            "./media/com-sycmarkdown-app/harmony/shot-3.jpg?v=90447ceaaa"
-          ],
-          "source": "华为应用市场",
-          "sourceNote": "以下文案与截图来自华为应用市场"
-        }
-      },
-      "chinaMainland": {
-        "available": true,
-        "label": "App Store 中国大陆可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-sudokuproof",
-      "name": "数独推演：每日逻辑谜题",
-      "summary": "Every move has a reason. Sudoku Proof is a clean, private Sudoku built for uninterrupte…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/b3/cc/97b3cc29-36f0-2f40-faf5-68e4bb3027c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-06T19:18:51Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/us/app/sudoku-proof-daily-logic/id6810521523?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "数独推演：每日逻辑谜题",
-          "description": "Every move has a reason. Sudoku Proof is a clean, private Sudoku built for uninterrupted play and real learning. Start a puzzle instantly, finish it offline, and understand the logic when you want help. There are no ads, no account, no lives, and no subscription. PLAY A COMPLETE SUDOKU - Unlimited Easy, Medium, and Hard puzzles - A shared Daily Challenge, including Expert and Master days - Pencil notes with automatic cleanup - Unlimited undo and redo - Optional error checking",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/b3/cc/97b3cc29-36f0-2f40-faf5-68e4bb3027c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/4a/89/ee4a89fa-7553-9ece-21c5-00f510a1a8a4/01_today.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/03/35/04033541-ad0d-4567-db1a-11c5da748c54/02_game.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/f1/48/84f1481e-5432-9bb2-a98d-010d79289ee1/03_learn.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/fb/c6/6afbc61e-1937-0711-45e6-1a90d3828da2/04_proof.png/320x480bb.jpg"
-          ],
-          "appleId": "6810521523",
-          "storeCountry": "us",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": false,
-        "label": "App Store 中国大陆暂不可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-englishbench",
-      "name": "英语实验台-音标语法时态练习",
-      "summary": "EnglishBench turns English rules into hands-on practice: arrange word chips into senten…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/d4/f6/2ad4f642-cc9d-733f-85e7-47d5c4bb57eb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-06T01:09:13Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/us/app/englishbench-ipa-grammar/id6824338761?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "英语实验台-音标语法时态练习",
-          "description": "EnglishBench turns English rules into hands-on practice: arrange word chips into sentences, turn verbs into the right form, spell the sounds you hear. Every step is checked by a rule engine on the spot, and each level ends with a rule card that explains why, using the sentence you just worked on. THREE PRACTICE BENCHES, 60 LEVELS • Phonics: letter-sound patterns, syllables and stress, the three sounds of -ed and -s, easily confused vowels • Sentences: 16 tenses, active and pa",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/d4/f6/2ad4f642-cc9d-733f-85e7-47d5c4bb57eb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/d0/85/2dd0851e-7213-0a0c-f0ad-ab810d8a262f/01_rule.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/e8/94/f5e8940f-05db-9faa-7382-d34521bf338c/02_sentence.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/3e/ea/df3eea30-dfcf-230d-dee7-3b01cd8acc11/03_tense.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ab/f9/aa/abf9aa4c-8035-de67-207f-d0a232989258/04_double.png/320x480bb.jpg"
-          ],
-          "appleId": "6824338761",
-          "storeCountry": "us",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": false,
-        "label": "App Store 中国大陆暂不可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-biobench",
-      "name": "生物实验台-遗传棋盘法计算器",
-      "summary": "生物实验台把中学生物里「要算的部分」做成可以动手的关卡：轻点等位基因让后代比例对上 9:3:3:1，把 DNA 转录翻译成指定肽链，计算放大倍数与视野细胞数，调整参数观察种群…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/8f/10/688f1038-4204-9a37-53a4-80aae641931e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-05T22:16:53Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/%E7%94%9F%E7%89%A9%E5%AE%9E%E9%AA%8C%E5%8F%B0-%E9%81%97%E4%BC%A0%E6%A3%8B%E7%9B%98%E6%B3%95%E8%AE%A1%E7%AE%97%E5%99%A8/id6824338898?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "生物实验台-遗传棋盘法计算器",
-          "description": "生物实验台把中学生物里「要算的部分」做成可以动手的关卡：轻点等位基因让后代比例对上 9:3:3:1，把 DNA 转录翻译成指定肽链，计算放大倍数与视野细胞数，调整参数观察种群增长曲线。每关通关后的原理卡，用你这一关的真实数值把公式代入一遍。 【四学科，80 关】 遗传：分离与自由组合、不完全显性与共显性、复等位基因、致死基因、伴性遗传、测交反推、卡方检验。 分子：碱基互补、半保留复制、转录与翻译、密码子、同义/错义/无义/移码突变。 细胞与种群：放大倍数与视野、计数板、细胞周期与减数分裂计数、J 型与 S 型增长、标志重捕、能量传递。 植物与能量：总/净光合、光补偿点与饱和点、一昼夜积累、光合作用质量换算、呼吸商、酵母有氧与无氧呼吸。 每学科分入门、进阶、烧脑三档；40 关免费游玩。 【六个速算工具，结果不限次】 • 遗传棋盘：1–3 对基因，基因型/表现型最简比与任一概率 • 哈迪-温伯格：p、q、基因型频率与卡方检验 • 密码子翻译：DNA/mRNA 到氨基酸序列，三个阅读框 • 放大与计数：放大倍数、视野细胞数、计数板密度、稀释计数 • 种",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/8f/10/688f1038-4204-9a37-53a4-80aae641931e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/71/49/9c714972-3862-1fe7-4e8f-6309d35841c4/01_cross.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/b8/7b/59b87bdf-01e0-8855-8356-0542be650cc3/02_principle.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/76/39/d27639c3-8bd5-a63d-4c76-20f101d1f892/03_sequence.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/65/34/eb65349d-8477-0a01-7f71-342b0e210854/04_mutation.png/320x480bb.jpg"
-          ],
-          "appleId": "6824338898",
           "storeCountry": "cn",
           "source": "App Store",
           "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
@@ -335,456 +184,14 @@
       "chinaMainland": {
         "available": true,
         "label": "App Store 中国大陆可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-mathbench",
-      "name": "数学实验台-解方程函数图像",
-      "summary": "数学实验台把数学题做成可以动手的推理关卡：在天平两边做同一件事，直到只剩下 x；拖动参数，让抛物线穿过目标点；只用圆规和直尺，作出角平分线。每一步都由引擎实时检查是否等价。…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/f2/9b/3af29b34-cd76-374e-f0d4-e270f26503d0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-05T21:39:17Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/%E6%95%B0%E5%AD%A6%E5%AE%9E%E9%AA%8C%E5%8F%B0-%E8%A7%A3%E6%96%B9%E7%A8%8B%E5%87%BD%E6%95%B0%E5%9B%BE%E5%83%8F/id6824338641?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "数学实验台-解方程函数图像",
-          "description": "数学实验台把数学题做成可以动手的推理关卡：在天平两边做同一件事，直到只剩下 x；拖动参数，让抛物线穿过目标点；只用圆规和直尺，作出角平分线。每一步都由引擎实时检查是否等价。 【三个学科，75 关】 代数天平：一元一次方程、方程组、一元二次方程、不等式。乘以负数要变号，除以含 x 的式子可能丢根，烧脑关专门考这些陷阱。 函数图像：一次函数、二次函数、反比例函数、绝对值函数，平移与伸缩，用图像解方程和不等式。 尺规作图：中垂线、角平分线、垂线、平行线、正六边形、外心与内心、圆的切线。 每个学科分入门、进阶、烧脑、综合四档；30 关可直接游玩，其余 45 关随 Pro 解锁。首页每日挑战一关，复习列表带你重做用过提示的关卡。 【原理卡】 通关后，原理卡会用你这一关的真实数值讲清为什么成立，例如 x = (3 ± √17)/4，或 3² + 4² = 25。 【五个工具，随手可用】 • 精确分数：约分、通分、带分数，识别循环小数，质因数分解 • 解方程：一元一次与一元二次（精确根式）、不等式区间、二元与三元一次方程组 • 函数作图：最多三条曲线，零点、交",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/f2/9b/3af29b34-cd76-374e-f0d4-e270f26503d0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/8d/0b/408d0bd0-06df-96aa-7073-f8b7737ed263/01_balance.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/9d/aa/f29daa67-2a1c-b927-f5c6-f1f14b772e4c/02_radicals.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/f2/0e/43f20e5c-f4cd-5fa3-a1cc-d9414f76541a/03_graph.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/af/51/1baf51ae-7bb5-2bc3-90d4-f7c5e62163bd/04_construction.png/320x480bb.jpg"
-          ],
-          "appleId": "6824338641",
-          "storeCountry": "cn",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": true,
-        "label": "App Store 中国大陆可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-chembench",
-      "name": "化学实验台-化学方程式配平",
-      "summary": "ChemBench turns chemistry into interactive reasoning. Adjust conditions, build structur…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/9f/03/4e9f0321-6629-d7e5-bfdd-f3904ecb2cdc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-05T19:06:37Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/us/app/chembench-equation-balancer/id6813808389?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "化学实验台-化学方程式配平",
-          "description": "ChemBench turns chemistry into interactive reasoning. Adjust conditions, build structures and enter calculation evidence before checking your conclusion. Compare reagents and calculate yield; predict gas quantities and partial pressures; compose reactions and calculate signed enthalpy changes. Key readings appear after the corresponding calculations pass. EIGHT SUBJECTS, 157 LEVELS Stoichiometry, solutions and acids/bases, gases and thermochemistry, redox and electrochemistry",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/9f/03/4e9f0321-6629-d7e5-bfdd-f3904ecb2cdc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/89/cb/0f89cbb8-accb-617c-8184-a35b11e7092d/01_result.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/43/cc/3b/43cc3be5-40bb-69d2-fa36-9c47d378e28f/02_play.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/3a/5f/a13a5f77-3ecf-312d-a42d-3aaaffb899fd/03_result_numbers.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/2b/ec/922bec0a-252b-c95f-36ae-1f1e7e7d554e/04_solutions.png/320x480bb.jpg"
-          ],
-          "appleId": "6813808389",
-          "storeCountry": "us",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": false,
-        "label": "App Store 中国大陆暂不可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-physicsbench",
-      "name": "物理实验台-电路光学力学",
-      "summary": "Solve real physics, not fake wiring puzzles. PhysicsBench simulates actual circuits, li…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/52/8f/2c528f66-8e31-0459-d8b6-894068f2010c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-05T18:55:44Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/us/app/physicsbench-circuit-puzzle/id6813391010?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "物理实验台-电路光学力学",
-          "description": "Solve real physics, not fake wiring puzzles. PhysicsBench simulates actual circuits, light paths and torque — then shows you the formula behind your solution. Wire a battery, close a switch, watch current flow and a bulb light up. Bounce a beam off mirrors into the target. Balance a lever with the right weights. Every level ends with a Principle Card: the law, the formula, and your level's real numbers substituted in. MAIN FEATURES • 108 levels across seven subjects: Circuits",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/52/8f/2c528f66-8e31-0459-d8b6-894068f2010c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/71/90/a871901c-a590-014f-a4b7-b82e0dff0fd1/01_result.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/53/59/2553595c-9d79-38b8-cdc7-79059af0f17e/02_play.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/f8/21/17f821db-8220-29c1-9035-9e1471d764b7/03_result_numbers.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/8d/be/df8dbeea-3513-c054-b015-8bea024243a5/04_optics.png/320x480bb.jpg"
-          ],
-          "appleId": "6813391010",
-          "storeCountry": "us",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": false,
-        "label": "App Store 中国大陆暂不可下载"
-      }
-    },
-    {
-      "id": "com-falconmenu-app",
-      "name": "右键菜单",
-      "summary": "右键菜单让 Mac 访达的右键真正好用：右键直接新建 Word / Excel / PPT 和常用文件，一键解压 7Z / RAR / ZIP、加密压缩，复制路径、在终端中打…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/b7/98/c8b7980f-54e8-6a7b-6fdb-e42bd1c75cf3/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
-      "updatedAt": "2026-11-05T03:02:00Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/%E5%8F%B3%E9%94%AE%E8%8F%9C%E5%8D%95/id6768915910?mt=12&uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "右键菜单",
-          "description": "右键菜单让 Mac 访达的右键真正好用：右键直接新建 Word / Excel / PPT 和常用文件，一键解压 7Z / RAR / ZIP、加密压缩，复制路径、在终端中打开，还有剪贴板历史、批量重命名、PDF 合并与文字识别。常用操作放在右键第一级，一次点击完成，全部在本机处理，不上传文件。 【解压、加密压缩与剪贴板】 • 解压 7Z、RAR、TAR、TAR.GZ 等常见压缩包，加密压缩包会询问密码 • 加密压缩为 ZIP（AES-256），原文件保持不变 • 剪贴板历史：最近 20 条文本，菜单栏一点即可放回剪贴板（默认关闭，仅保存在本机） • 常用文件夹可按最近使用或使用次数排序 • iCloud Drive、OneDrive 等云盘目录：在右键「服务」中使用拷贝路径、终端、压缩、解压、批量重命名 【一键新建文件】 • 在当前文件夹直接新建 Word、Excel、PPT 文档 • 文本、Markdown、RTF、CSV、JSON、HTML、Swift、Python、Shell、YAML 等常用文件 • 支持自定义模板，可导入与导出 【复制",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/b7/98/c8b7980f-54e8-6a7b-6fdb-e42bd1c75cf3/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/4f/2c/514f2c3b-4c0b-541a-b938-a1f19156611f/01-hero.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/01/e7/0301e7eb-c6c4-28fe-1f60-9aa31b1b5dde/02-new-file.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/cb/62/c1cb625c-e56d-e098-a7a9-a2cdc485b09c/03-copy.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/f1/3d/eff13ddf-8f8e-c5aa-9781-e42c545ca759/04-tools.png/320x480bb.jpg"
-          ],
-          "appleId": "6768915910",
-          "storeCountry": "cn",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": true,
-        "label": "App Store 中国大陆可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-marbleparlor",
-      "name": "WallMark·AR墙面规划",
-      "summary": "WallMark 用于 AR 墙面测量、安装点标记、打孔规划和项目记录。支持墙面照片、RoomPlan 房间扫描、本地规则生成的规划洞察、历史记录与 PDF 报告。 磁场读数…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/77/5b/ab775bc8-42bb-6609-913c-3f7c0cfe0b56/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T21:28:26Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/wallmark-ar%E5%A2%99%E9%9D%A2%E8%A7%84%E5%88%92/id6790336494?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "WallMark·AR墙面规划",
-          "description": "WallMark 用于 AR 墙面测量、安装点标记、打孔规划和项目记录。支持墙面照片、RoomPlan 房间扫描、本地规则生成的规划洞察、历史记录与 PDF 报告。 磁场读数与水管风险仅为规划参考，不能检测龙骨、水管或电线，也不能穿墙查看。打孔前请使用专业工具确认。 无需注册 WallMark 账号，核心处理在设备本地完成。Pro 为一次买断的非消耗型内购，不含订阅。",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/77/5b/ab775bc8-42bb-6609-913c-3f7c0cfe0b56/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/cc/61/d2cc61e8-5b8a-1c78-45fd-f39b3273d858/01_home.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/82/9e/4d829ea4-7d9e-e861-d4d4-695e27105e09/02_measure.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/bb/20/6cbb2092-81b1-c88a-acaa-e47d30781e94/03_marker.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/6b/fa/776bfa5d-350a-a23c-dd7b-d99173350f45/04_scan.png/320x480bb.jpg"
-          ],
-          "appleId": "6790336494",
-          "storeCountry": "cn",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": true,
-        "label": "App Store 中国大陆可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-coverforge",
-      "name": "封面工坊-视频商品图",
-      "summary": "导入图片、选择尺寸、导出成片，三步完成抓眼球的封面、缩略图和干净商品主图。封面工坊面向创作者、社媒运营和电商卖家，专注发布前最后一步，不做复杂修图。 【主要功能】 - 竖版、…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/dd/36/94dd36de-0727-3b3b-d2a8-f1febfc1a716/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T19:50:50Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/%E5%B0%81%E9%9D%A2%E5%B7%A5%E5%9D%8A-%E8%A7%86%E9%A2%91%E5%95%86%E5%93%81%E5%9B%BE/id6782480476?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "封面工坊-视频商品图",
-          "description": "导入图片、选择尺寸、导出成片，三步完成抓眼球的封面、缩略图和干净商品主图。封面工坊面向创作者、社媒运营和电商卖家，专注发布前最后一步，不做复杂修图。 【主要功能】 - 竖版、方图、横版、社媒、电商与自定义尺寸预设 - 裁切、留白、缩放、定位、白底、纯色、渐变与背景虚化 - 标题和副标题的颜色、字重、对齐、描边、阴影与特效 - 设备端主体抠图，快速制作干净商品图 - 保存品牌色、常用文字和 Logo - PNG 无水印导出，并固定移除来源位置与相机元数据 【Pro 一次买断】 - 原始分辨率导出 - 全部高级模板 - 多套品牌套件与私有 iCloud 同步 - 多图批量和一稿多尺寸导出 图片在设备本地处理，不上传服务器；项目历史和品牌套件可通过你的私有 iCloud 同步。无需注册账号，不含订阅。",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/dd/36/94dd36de-0727-3b3b-d2a8-f1febfc1a716/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/ee/c5/45eec55d-029c-365b-7ce7-41e244386b2a/01_main.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/9d/d4/a39dd458-739b-ff40-e6ba-707723a1c41a/02_text.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/de/0c/22de0ccc-3fe1-2393-299c-5fe8d7f9559e/03_background.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/38/a4/1638a463-6415-f1a2-8f43-35d3d668137e/04_templates.png/320x480bb.jpg"
-          ],
-          "appleId": "6782480476",
-          "storeCountry": "cn",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": true,
-        "label": "App Store 中国大陆可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-textbookshelf",
-      "name": "课本书架-电子课本阅读器",
-      "summary": "TextbookShelf turns the Chinese textbooks you already have into comfortable, readable t…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/1b/4e/6d1b4e37-68cf-abb3-b4dd-81abc2409b68/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T19:48:48Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/us/app/textbookshelf-pdf-reader/id6821245633?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "课本书架-电子课本阅读器",
-          "description": "TextbookShelf turns the Chinese textbooks you already have into comfortable, readable text, and keeps them organized by school stage, subject and edition on one shelf. The app interface is in Chinese (Simplified and Traditional). IMPORT AND AUTO-SORT A built-in catalog lists 2,000+ primary, middle and high school textbook titles (titles only, no textbook content). Import a textbook PDF you obtained legally, or scan your own paper book with the camera, and TextbookShelf files ",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/1b/4e/6d1b4e37-68cf-abb3-b4dd-81abc2409b68/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/24/29/18242922-ac2b-c24a-ee6e-a4f12705b567/01_reader.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/51/3d/9b513d2e-d989-f8c3-a59f-ce93b40d55c0/02_import.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/e2/1d/b7e21d84-f268-d84c-d4c5-1400ae3e672a/03_shelf.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/05/4f/4a054ff0-4ab6-e3a1-12d4-fedc01017d62/04_catalog.png/320x480bb.jpg"
-          ],
-          "appleId": "6821245633",
-          "storeCountry": "us",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": false,
-        "label": "App Store 中国大陆暂不可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-pausearcade",
-      "name": "摸鱼游戏厅：离线小游戏",
-      "summary": "Take a real break with twelve polished mini games in one private, offline arcade. Jump…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/f0/ac/06f0ac61-f08c-e259-d7bd-c4b5440c1ab2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T19:48:27Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/us/app/pause-arcade-offline-games/id6800221930?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "摸鱼游戏厅：离线小游戏",
-          "description": "Take a real break with twelve polished mini games in one private, offline arcade. Jump through shifting skies, build a perfect skyline, solve number and gem puzzles, follow original beats, clear bricks, test your focus, and master daily challenges. Every game has its own rules, difficulty, scoring, visual style, and saved progress. PLAY YOUR WAY - 12 handcrafted action, puzzle, rhythm, pattern, and reflex games - Daily challenges with the same seeded conditions for everyone -",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/f0/ac/06f0ac61-f08c-e259-d7bd-c4b5440c1ab2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/4e/19/fb4e199b-daf6-da92-6f29-5dca6015d10e/01_beat_grid.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/37/07/3e3707e8-ea90-f1e7-497e-dd133ad91e87/02_gem_circuit.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/bc/b0/d0bcb0b9-90aa-91dd-8031-79411a9612df/03_lane_hopper.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/43/9b/18439b13-d15f-12ce-9f87-fbd89d375814/04_focus_flip.png/320x480bb.jpg"
-          ],
-          "appleId": "6800221930",
-          "storeCountry": "us",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": false,
-        "label": "App Store 中国大陆暂不可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-webclean",
-      "name": "网页净化-Safari广告拦截暗黑模式",
-      "summary": "Block ads, pop-ups, trackers and cookie banners in Safari on iPhone, iPad and Mac, and…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/cc/f9/40ccf91e-3e3d-9ad0-588a-935084ebe08d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T19:47:27Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/us/app/webclean-ad-blocker-dark/id6782481453?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "网页净化-Safari广告拦截暗黑模式",
-          "description": "Block ads, pop-ups, trackers and cookie banners in Safari on iPhone, iPad and Mac, and turn any website dark. Everything runs on your device: no VPN, no proxy, no account. One-time purchase. No subscription. WHAT YOU GET - Ad blocker for Safari: local content-blocking rules for known ad and tracker domains - Pop-up, cookie banner and \"open in app\" cleanup you can switch on by category - Tap to hide: pick any annoying element on a page and it stays hidden on that site - Pause ",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/cc/f9/40ccf91e-3e3d-9ad0-588a-935084ebe08d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/b7/8c/46b78c9b-70b7-747f-46a7-50c373287966/01_console.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/f4/32/6ff43202-4e40-75eb-b07f-16f956abeca3/02_stats.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/89/40/bd894038-85ca-65a8-282e-bbde037edfb9/03_sites.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/3a/c1/633ac11f-bd05-0d99-4d02-1741e1cc6097/04_paywall.png/320x480bb.jpg"
-          ],
-          "appleId": "6782481453",
-          "storeCountry": "us",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": false,
-        "label": "App Store 中国大陆暂不可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-habitpulse",
-      "name": "习惯周报-自律打卡睡眠",
-      "summary": "用打卡养成习惯，并把睡眠、步数、静息心率和活动能量整理成清晰的每周报告。HabitPulse 帮你记录、回顾趋势，让日常节奏始终可见。数据在你的设备与私有 iCloud 中处…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/9c/f8/8b9cf828-8133-c137-7581-b3b8bbc7ff6f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T19:47:13Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/%E4%B9%A0%E6%83%AF%E5%91%A8%E6%8A%A5-%E8%87%AA%E5%BE%8B%E6%89%93%E5%8D%A1%E7%9D%A1%E7%9C%A0/id6782480930?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "习惯周报-自律打卡睡眠",
-          "description": "用打卡养成习惯，并把睡眠、步数、静息心率和活动能量整理成清晰的每周报告。HabitPulse 帮你记录、回顾趋势，让日常节奏始终可见。数据在你的设备与私有 iCloud 中处理。 一次买断，无月费年费。 【主要功能】 - 灵活频率、计数目标、提醒、分组与连续天数 - 日历热力图、月历、补打卡、心情与笔记 - 只读 Apple 健康中的睡眠、步数、静息心率和活动能量 - 每周/月报告、基线比较与描述性洞察 - 可选健康条件自动打卡 - 主屏与锁屏 Widget - Apple Watch 快速打卡与表盘组件 - 习惯数据私有 iCloud 同步 【Pro 一次买断解锁】 - 无限习惯（免费最多 3 个） - 高级频率与计数目标 - 完整周报/月报、趋势、洞察与 PDF 导出 - 完整历史记录 - 更丰富的 Widget 与 Apple Watch 能力 - 心情、笔记与习惯分组 【隐私】习惯数据本地优先，可通过你的私有 iCloud 同步；健康数据只在授权后读取用于生成报告，不写入习惯数据库，也不上传我们的服务器；无需账号、无广告与跟踪 SDK。 ",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/9c/f8/8b9cf828-8133-c137-7581-b3b8bbc7ff6f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/97/77/9497774c-2527-ed83-efe8-88848bf7cf23/01_today.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/8d/ce/1e8dce62-e559-059c-6f39-9a32b8ba8e1f/02_report.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/66/d6/7f66d6f4-9011-7af7-f3e8-2e35db18774e/03_insight.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/df/6e/39df6e93-00ea-f998-6818-7bd19f472338/04_history.png/320x480bb.jpg"
-          ],
-          "appleId": "6782480930",
-          "storeCountry": "cn",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": true,
-        "label": "App Store 中国大陆可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-scanlite",
-      "name": "轻扫描-文字识别PDF",
-      "summary": "把纸质文档、票据、证件和书页转成清晰 PDF，在设备上识别文字、整理归档并无水印导出。 主要功能 - Apple 系统文档相机连续扫描或从照片选择图片 - 灰度、黑白和省墨增…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/e8/6b/72e86b2a-3495-b634-5ee7-11078df39748/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T19:47:00Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/%E8%BD%BB%E6%89%AB%E6%8F%8F-%E6%96%87%E5%AD%97%E8%AF%86%E5%88%ABpdf/id6782480752?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "轻扫描-文字识别PDF",
-          "description": "把纸质文档、票据、证件和书页转成清晰 PDF，在设备上识别文字、整理归档并无水印导出。 主要功能 - Apple 系统文档相机连续扫描或从照片选择图片 - 灰度、黑白和省墨增强 - 12 种语言端侧 OCR，可导出 PDF、文字和图片 - 标题、文件夹、标签、排序和 OCR 全文搜索 - Pro 提供 PDF 合并、拆分、压缩和标注 免费版 - 所有扫描模式和 OCR 语言 - 每日 3 次扫描、3 次 OCR - PDF、文字和图片导出均无水印 Pro 一次买断 - 无限扫描和 OCR - PDF 合并、拆分、压缩 - 签名、文字、日期和勾选标注 隐私 OCR 和文档处理在设备端完成，不发送到第三方服务器，也不要求注册账号。保存的文档可能通过你的 Apple 账号私有 iCloud 容器同步。 隐私政策与使用条款可在设置中查看。",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/e8/6b/72e86b2a-3495-b634-5ee7-11078df39748/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/b5/f7/67b5f7fb-7836-89dd-9004-649db479f276/01_main.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/d3/bc/b9d3bc68-1f1c-5580-645d-63fc4c0103be/02_ocr.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/77/83/32/77833247-edd2-6935-adc7-23a6abf426e0/03_tools.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/9b/c3/089bc31e-f8c8-ea7a-618b-7c8a546f0bc2/04_history.png/320x480bb.jpg"
-          ],
-          "appleId": "6782480752",
-          "storeCountry": "cn",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": true,
-        "label": "App Store 中国大陆可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-cutoutkit",
-      "name": "抠图换背景-透明底白底图",
-      "summary": "一键移除或更换图片背景，制作干净的商品图。图片在设备端处理，不上传；支持边缘羽化、笔刷精修、透明或自定义背景、商品画布、批量输入、模板与阴影。所有用户都可导出无水印标准 JP…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/be/34/09be34d5-9fc5-b172-99bc-d0b128e818c1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T19:46:39Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/%E6%8A%A0%E5%9B%BE%E6%8D%A2%E8%83%8C%E6%99%AF-%E9%80%8F%E6%98%8E%E5%BA%95%E7%99%BD%E5%BA%95%E5%9B%BE/id6782480874?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "抠图换背景-透明底白底图",
-          "description": "一键移除或更换图片背景，制作干净的商品图。图片在设备端处理，不上传；支持边缘羽化、笔刷精修、透明或自定义背景、商品画布、批量输入、模板与阴影。所有用户都可导出无水印标准 JPEG；Pro 支持原始分辨率透明 PNG、全部背景与商品图规格。可通过系统分享或保存到照片，无需注册 App 账号。",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/be/34/09be34d5-9fc5-b172-99bc-d0b128e818c1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/85/bb/9785bb45-1ba2-8d99-77ab-bcbf6b8379e5/01_main.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/e4/b6/cfe4b640-33f5-6225-01ed-c3b69b476fa6/02_product.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/a4/24/49a42447-f95f-0c35-1093-dae30d9cea40/03_result.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/3e/3f/b63e3fb9-c5a7-188a-de9d-58629f311cad/04_refine.png/320x480bb.jpg"
-          ],
-          "appleId": "6782480874",
-          "storeCountry": "cn",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": true,
-        "label": "App Store 中国大陆可下载"
-      }
-    },
-    {
-      "id": "com-zhongaiyemaozi-uglyavatar",
-      "name": "丑萌头像-随机怪趣头像",
-      "summary": "Ugly Avatar draws odd little faces on your device. Tap Roll and the face, eyes, brows,…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/61/9b/96619b77-67b5-ac0e-a6cd-ad7f0e52bfc5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T19:44:47Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/us/app/ugly-avatar-weird-faces/id6822122050?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "丑萌头像-随机怪趣头像",
-          "description": "Ugly Avatar draws odd little faces on your device. Tap Roll and the face, eyes, brows, mouth, hair, colors, and expression all change. Every face has a seed. Enter that number and the same face comes back. Drag the face proportion, eye size, eye spacing, mouth size, expression, chaos, and color style. Favorite a face, save it to Photos, or share a card with a short persona. The free tier includes a limited number of new rolls each day and the basic features. Pro is a one-time",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/61/9b/96619b77-67b5-ac0e-a6cd-ad7f0e52bfc5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/af/2e/04af2ef5-d8cb-531e-d14f-277c569f76bb/01_studio.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/a4/b8/bda4b8ce-e83d-412f-a392-6ce6f24c9aeb/02_editor.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/c3/2c/1cc32c10-45fd-a40a-1b80-44e51dfcad7b/03_gallery.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/2d/37/552d3771-549d-7e52-4a6c-22fb307439b0/04_seed.png/320x480bb.jpg"
-          ],
-          "appleId": "6822122050",
-          "storeCountry": "us",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": false,
-        "label": "App Store 中国大陆暂不可下载"
       }
     },
     {
       "id": "com-zhongaiyemaozi-imagebatch",
       "name": "图片批量助手-压缩改尺寸",
-      "summary": "一次处理一大堆图片：批量压缩、改尺寸、转格式、裁剪、加文字水印、去除隐私信息、重命名。全程在设备本地完成，不上传服务器。 一次买断，永久使用，没有月费年费。 【主要功能】 -…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/02/a1/d902a130-7a3b-e3f2-d4e9-c0d499816891/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T18:29:52Z",
+      "summary": "论坛、邮件、表单都有大小上限，一张张试着压，太慢，还总是差一点。 图片批量助手一次处理一大批照片：压缩、改尺寸、转格式、去掉位置和拍摄信息、批量改名。导出前先数清这一批的真实…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/05/83/9e0583ea-32f1-f4fe-e184-0e1354ee465c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-21T14:12:14Z",
       "platforms": [
         "ios"
       ],
@@ -794,8 +201,8 @@
       "listings": {
         "ios": {
           "name": "图片批量助手-压缩改尺寸",
-          "description": "一次处理一大堆图片：批量压缩、改尺寸、转格式、裁剪、加文字水印、去除隐私信息、重命名。全程在设备本地完成，不上传服务器。 一次买断，永久使用，没有月费年费。 【主要功能】 - 批量压缩：按质量、目标体积（如 500 KB、1 MB）或最长边像素 - 邮件、网页上传、隐私分享快捷方案 - 批量改尺寸：按像素/百分比/常用尺寸预设，保持比例 - 格式转换：输出 JPEG / PNG / HEIC / GIF / BMP；具备兼容系统编码器的设备还可导出 AVIF - 批量裁剪：1:1 免费可用，更多比例与自定义比例为 Pro - 批量文字水印：位置、透明度、字号可调 - 一键去除 EXIF（含 GPS 位置）保护隐私 - 批量重命名：序号/日期/前后缀 - 保存常用规则为预设，一键复用；预设文件可导入与分享 - 处理完成后可分享结果摘要卡片 - 在其他 App 的分享菜单中直接处理图片 【Pro 一次买断解锁】 - 无限批量数量（免费每批最多 10 张） - 五种输出格式：JPEG / PNG / HEIC / GIF / BMP - 更多裁剪比例、",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/02/a1/d902a130-7a3b-e3f2-d4e9-c0d499816891/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "description": "论坛、邮件、表单都有大小上限，一张张试着压，太慢，还总是差一点。\n图片批量助手一次处理一大批照片：压缩、改尺寸、转格式、去掉位置和拍摄信息、批量改名。导出前先数清这一批的真实字节数，原图不会被覆盖。\n一次买断，没有订阅，不用注册账号，图片不上传。\n\n【压缩：先数清真实字节】\n• 可按质量、最长边像素或目标 KB 压缩，处理前先估算体积\n• 应用会真正编码并对比字节数，才说目标达到，你能看到估算、实际大小和差值\n• 达不到目标的图片会列出原因：PNG 已压不下去、带透明、HEIC 或 JPEG 已到编码器下限、方向挡住目标\n• 只有超标的图片会再编码，做不到的目标不会被说成成功\n• 内置「邮件 500KB」「网页上传 1600px」「私密分享」三个快捷方案，免费可用\n\n【改尺寸与格式】\n• 可按像素、百分比或常用尺寸预设改尺寸，内置电商和社媒常用的像素包\n• 可在 JPEG、PNG、HEIC、GIF、BMP 之间转换，PNG 转 JPG、HEIC 转 JPG 一步完成\n• 可按比例裁切，1:1 免费，其他比例需要 Pro\n\n【隐私与重命名】\n• 一键去掉全部 EXIF，或只去掉位置信息\n• 「安全分享」重新生成一份去掉拍摄信息的分享副本\n• 批量重命名：序号、日期、前后缀，先预览再执行，只改名不重新压缩\n\n【导入与导出】\n• 从照片、「文件」（可多选，也可打开整个文件夹）导入，也能从其他 App 的分享菜单送进来\n• 默认另存副本；可选「替换原图」，需要二次确认，失败时原件保持不变\n• 副本可导出到「文件」或相册\n• 单张失败可单独重试，结果可以筛选，每批都有摘要\n• 用「快捷指令」处理选中的照片，并另存副本\n\n【免费与 Pro】\n• 免费：一批最多 10 张；压缩、改尺寸、去 EXIF、1:1 裁切、JPEG 与 PNG 转换和内置快捷方案都能用\n• Pro 一次买断：一批张数不限，更多裁切比例、文字水印、更细的质量滑杆、多套预设、预设文件导入与分享、完整重命名规则、HEIC/GIF/BMP 输出和 PDF 批次摘要。自己保存的预设需要 Pro\n\n现在就把那一堆照片压进限制里。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/05/83/9e0583ea-32f1-f4fe-e184-0e1354ee465c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/af/ae/e4afae2a-34b5-53a6-9cb0-b7f6d85bb9c0/01_main.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/2d/7e/5c2d7e69-8dd9-47bf-66ff-045140f89886/02_operations.png/320x480bb.jpg",
@@ -814,29 +221,29 @@
       }
     },
     {
-      "id": "com-sycxiaoxue-app",
-      "name": "物有凭-家电保修发票管理",
-      "summary": "Keepfolio keeps after-sales records for the appliances and electronics you already own.…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/bc/77/aebc779d-c67a-8a81-d909-8b766d31402e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T18:15:53Z",
+      "id": "app-echoledger-ios",
+      "name": "EchoLedger: Purchase Journal",
+      "summary": "What do you hope a purchase will change? After using it, did it live up to that expecta…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/19/0f/97190fa9-32e0-c249-3b34-c49c4619a8a5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-18T13:48:59Z",
       "platforms": [
         "ios"
       ],
       "downloads": {
-        "ios": "https://apps.apple.com/us/app/keepfolio-warranty-records/id6762500286?uo=4"
+        "ios": "https://apps.apple.com/us/app/echoledger-purchase-journal/id6829639795?uo=4"
       },
       "listings": {
         "ios": {
-          "name": "物有凭-家电保修发票管理",
-          "description": "Keepfolio keeps after-sales records for the appliances and electronics you already own. Save a name, attach the receipt or product label, and add warranty or maintenance dates. When something needs repair or you hand an item over, open that record and take the originals with you. Text recognition, document scanning and barcode reading run on this device. Suggested brand, model, serial number, price, and dates are applied only after you tap them. Warranty length presets calcul",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/bc/77/aebc779d-c67a-8a81-d909-8b766d31402e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "name": "EchoLedger: Purchase Journal",
+          "description": "What do you hope a purchase will change? After using it, did it live up to that expectation?\n\nEchoLedger starts before the payment. It keeps the thinking behind a purchase connected to the experience that follows.\n\nSAVE AN EXPECTATION\nStart with the name of something you are considering. Optionally add the need it would meet, your expected experience, an alternative, a planned price and a time to reconsider. A planned price does not affect your ledger balance.\n\nWAIT OR LET IT GO\nChoose to wait and save your reason and next review date, or decide to pass. Choices that do not become purchases create neither expenses nor invented savings. Review dates are marked inside the app; they do not send system notifications.\n\nRECORD WHAT REALLY HAPPENED\nWhen you buy, enter the amount actually paid or link an existing expense. Your original expectation stays separate, and the actual expense is recorded once.\n\nCOMPARE EXPECTATIONS WITH EXPERIENCE\nRevisit the original thought alongside your experience. Mark it Worth it, Neutral or Not worth it, explain why, and leave a note for your next decision. Updating your experience does not automatically rewrite the original expectation.\n\nKEEP A SUPPORTING LEDGER\nManage accounts, categories, budgets and transactions when you need them. Manual amount and text entry, five feedback personalities, Chinese and English, CSV export and deletion of the current identity's data are supported. Skip sign-in to start locally. Private iCloud synchronization is available when iCloud is configured.\n\nTRY 30 RECORDS, THEN UNLOCK FOR LIFE\nAdd 30 records free. New decisions and direct ledger entries share the allowance; a decision and its first actual purchase count once. Voice entry, receipt detail recognition and recurring-spending analysis are available during the trial. After the allowance is used, Pro Lifetime unlocks unlimited new records and all Pro features. Existing records remain available to view, edit, reflect on, export or delete. Deleting records or switching identities does not refill the local trial. Usage is stored on this device, includes existing records and does not sync across devices. Pro Lifetime is a non-consumable, one-time purchase with no automatic renewal. Restore using the original purchasing Apple Account. The App Store confirmation sheet shows the applicable price.\n\nVoice and receipt features use Apple system services. Availability depends on the device, language resources and permissions. Local parsing and feedback do not call external generative AI services. EchoLedger does not provide banking, investment or lending services.\n\nSupport and privacy: jmjagility@gmail.com",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/19/0f/97190fa9-32e0-c249-3b34-c49c4619a8a5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/70/43/65704389-8a34-422a-4ee2-4dfcc205b163/01-library.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/5c/36/a65c36e3-dbc6-cae7-b98f-6cb05dec11ac/02-details.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/da/9a/89da9ab4-20d5-fae9-d75c-242a2c3d5ceb/03-service-history.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/76/1a/64761a2c-8f85-3090-328a-10da2a01af8d/04-document-pack.png/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/b3/53/4ab353dc-f91d-e63b-e83e-c39ad2e73d60/decision-store-01-choices-en.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/00/66/78006644-43ea-c30e-1bc5-a350e4077a1c/decision-store-02-expectation-en.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/29/8d/68298d99-daec-230d-142c-0fa47b710f7c/decision-store-03-wait-en.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/75/dd/7075ddd7-bf60-a2cd-13b5-da0122bf12a3/decision-store-04-real-purchase-en.png/320x480bb.jpg"
           ],
-          "appleId": "6762500286",
+          "appleId": "6829639795",
           "storeCountry": "us",
           "source": "App Store",
           "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
@@ -845,149 +252,32 @@
       "chinaMainland": {
         "available": false,
         "label": "App Store 中国大陆暂不可下载"
-      }
-    },
-    {
-      "id": "com-apptool-woodenfish",
-      "name": "禅音木鱼-解压放松专注神器",
-      "summary": "When your mind won't slow down, tap the wooden fish and let the noise go. Wooden Fish i…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/ca/a0/d2caa0b7-e60d-ba32-03eb-49c67b991e16/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T18:03:22Z",
-      "platforms": [
-        "ios",
-        "harmony"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/us/app/wooden-fish-relax-focus/id6762326224?uo=4",
-        "harmony": "https://appgallery.huawei.com/app/C6917611774109335319"
-      },
-      "listings": {
-        "ios": {
-          "name": "禅音木鱼-解压放松专注神器",
-          "description": "When your mind won't slow down, tap the wooden fish and let the noise go. Wooden Fish is a lightweight muyu app built for stress relief, focus, and a calmer daily ritual. Tap the wooden fish in the center for a crisp sound and gentle haptic feedback, or turn on white-noise tones to wind down before sleep. The interface stays quiet, restrained, and refined — every tap feels intentional. - Real wooden-fish sound, low latency, rapid taps that feel satisfying - 1/3/5-minute quick",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/ca/a0/d2caa0b7-e60d-ba32-03eb-49c67b991e16/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/12/55/33125541-347e-eacf-7e6a-505d74bc99d7/01_practice.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/06/a1/e106a1c7-3064-5fec-7da6-f8d33a40c308/02_library.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/f0/a5/0ff0a5b0-35d8-bd96-66da-b48313cb0c5b/03_stats.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/86/38/83863819-d1af-380f-0fb8-75f3a154bb57/04_settings.png/320x480bb.jpg"
-          ],
-          "appleId": "6762326224",
-          "storeCountry": "us",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        },
-        "harmony": {
-          "name": "禅音木鱼",
-          "description": "烦躁、焦虑、停不下来的时候，敲一敲木鱼，把杂念敲走。 禅音木鱼是一款为解压、专注与日常静心设计的轻量电子木鱼。首页提供短时静心、专注节律、睡前放松3类场景，可一键配置音色、节奏与目标并进入计时引导；也可轻敲屏幕中央的木鱼，立即获得清脆音效与轻柔震动反馈。 主要能力： - 短时静心、专注节律、睡前放松3类计时引导场景 - 真实木鱼音色，低延迟、可连击 - 12种木鱼样式、12种音色与12档节奏 - 自动模式与自定义节奏 - 单次、今日、累计计数，连续打卡、7日趋势与月历 - 自定义目标、仪式模板、完整历史及CSV/成就分享 - 跟随系统深浅色，一键清除本机数据 禅音木鱼不含广告、行为追踪、强制登录、订阅或任何购买相关界面。数据仅保存在本机，不提供云同步。",
-          "icon": "./media/com-apptool-woodenfish/harmony/icon.jpg?v=63f4c229d8",
-          "screenshots": [
-            "./media/com-apptool-woodenfish/harmony/shot-0.jpg?v=c31ae6755d",
-            "./media/com-apptool-woodenfish/harmony/shot-1.jpg?v=eb8fdc6b80",
-            "./media/com-apptool-woodenfish/harmony/shot-2.jpg?v=91e8cf8316",
-            "./media/com-apptool-woodenfish/harmony/shot-3.jpg?v=85036ae058"
-          ],
-          "source": "华为应用市场",
-          "sourceNote": "以下文案与截图来自华为应用市场"
-        }
-      },
-      "chinaMainland": {
-        "available": false,
-        "label": "App Store 中国大陆暂不可下载"
-      }
-    },
-    {
-      "id": "com-sparksapp-couplegames",
-      "name": "悸动 情侣互动游戏",
-      "summary": "Sparks 是一款专为情侣打造的互动游戏 App。无需注册账号，用一个 6 位邀请码即可和 TA 配对，两台手机的数据通过 iCloud 实时同步——同城约会、异地恋都能一…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/6e/3b/cb6e3b48-ec06-7cde-4a11-a547918c205f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T18:02:22Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/%E6%82%B8%E5%8A%A8-%E6%83%85%E4%BE%A3%E4%BA%92%E5%8A%A8%E6%B8%B8%E6%88%8F/id6774053891?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "悸动 情侣互动游戏",
-          "description": "Sparks 是一款专为情侣打造的互动游戏 App。无需注册账号，用一个 6 位邀请码即可和 TA 配对，两台手机的数据通过 iCloud 实时同步——同城约会、异地恋都能一起玩。 无论你们刚在一起，还是已经相伴多年，Sparks 都能帮你们制造惊喜、聊出新话题、越玩越懂彼此。 【丰富玩法，持续更新】 真心话大冒险 甜蜜 / 暧昧 / 火辣 三种难度，300+ 张卡片，从温馨告白到心跳加速，分寸自己把握。 每日一问 每天一个新问题，两人各自作答，都答完才能互看答案，发现对方不为人知的一面。 认识你多深？ 一方出题、一方猜答，10 题算出你们的默契分数，结果可生成精美卡片分享。 共享心愿清单 把「一起去看流星雨」「学会一起做拉面」记下来，完成后双方打卡，攒满你们的回忆。 每周挑战卡 陪伴、创意、表达、冒险……每周新挑战，双方确认完成，让爱有迹可循。 骰子约会 & 爱的语言测试 随机掷出今天的约会方案，告别「今天干嘛」的纠结；用爱的语言测试，搞懂彼此最在意的相处方式。 你更想要 & 约会策划师 快问快答的二选一小游戏，看看你们有多合拍；约会策划师按地",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/6e/3b/cb6e3b48-ec06-7cde-4a11-a547918c205f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/b4/8f/1eb48f63-98a3-a597-52eb-e6d094a99b31/01.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/01/90/73019048-f8b9-7697-922c-d111906b8393/02.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/56/ed/2956ed0e-4f85-4840-02d4-0ec8cfe231e7/03.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/33/c5/b633c59b-bf0a-d6a0-1048-ebffdb99c22a/04.png/320x480bb.jpg"
-          ],
-          "appleId": "6774053891",
-          "storeCountry": "cn",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": true,
-        "label": "App Store 中国大陆可下载"
-      }
-    },
-    {
-      "id": "com-d7w87bycpk-skillforge",
-      "name": "SkillForge 智能体技能库",
-      "summary": "SkillForge 是一款原生、隐私优先的 App，用于发现和管理开源 Agent Skills——可供 AI 编码智能体复用的 SKILL.md 积木。 适配 iOS 2…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/5a/d8/ee5ad808-1182-6a04-4f3c-1c69f8079c90/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T18:00:15Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/skillforge-%E6%99%BA%E8%83%BD%E4%BD%93%E6%8A%80%E8%83%BD%E5%BA%93/id6778345242?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "SkillForge 智能体技能库",
-          "description": "SkillForge 是一款原生、隐私优先的 App，用于发现和管理开源 Agent Skills——可供 AI 编码智能体复用的 SKILL.md 积木。 适配 iOS 27.0 和 macOS 27.0。 兼容 Claude Code、Codex、Cursor、Copilot 与 Gemini CLI。 按职业浏览 • 直接进入前端、后端、移动端、数据、设计、产品、市场、写作、安全、法务、财务、办公等技能。 • 也可按分类浏览：文档、开发、创意、企业与效率。 搜索与排序 • 关键词搜索，按相关度和仓库热度排序，可信来源的实用技能优先出现。 • 本地目录没有匹配时，会从 GitHub 实时补全结果。 完整技能详情 • 在 App 内查看作者、仓库、星标、许可、更新日期和完整 SKILL.md，无需离开。 • 一键下载 SKILL.md，或在 GitHub 打开原仓库。 连接自己的 GitHub 账号 • 通过设备授权或粘贴个人访问令牌，用更高额度实时拉取最新、最全的技能目录。 离线可用 • 目录和已打开的技能缓存在本机，GitHub 变慢或不可",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/5a/d8/ee5ad808-1182-6a04-4f3c-1c69f8079c90/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/13/6b/91136b48-bc57-e9fc-bd45-e19f0d6d6f83/iphone-01-browse.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/44/57/9e445795-e525-2ca7-8a53-1c260454520a/iphone-02-facet.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/8d/f3/848df3db-3be3-cc7f-f426-3836d9b1500b/iphone-03-detail.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/43/40/2f4340b5-bb91-3b62-b484-e51621b6a25e/iphone-04-quota.png/320x480bb.jpg"
-          ],
-          "appleId": "6778345242",
-          "storeCountry": "cn",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": true,
-        "label": "App Store 中国大陆可下载"
       }
     },
     {
       "id": "com-sycyouerqim-app",
-      "name": "Kids Learning Park: Preschool",
-      "summary": "宝宝早教乐园是一款注重隐私的 3–8 岁学前启蒙 App。孩子可以和四叶草小伙伴 Lucky 一起学习英文字母与自然拼读、启蒙数学、汉字拼音和笔顺，还能玩配对、描红、拼图等益…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/2e/04/a42e0465-e07a-e816-ae74-b9fdf9eb9dce/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-11-04T17:31:30Z",
+      "name": "幼小衔接拼音识字写字-初初学堂",
+      "summary": "每天 15 分钟，和小老虎初初一起学拼音、认汉字、写汉字、做数学、玩思维游戏。从幼儿园小班到一年级，初初每天排好今天的课，学完领星星和贴纸，学过的字到期自动复习。全部离线，没…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/f5/4a/27f54ab9-5cb4-82b2-ad2c-7d14b7390193/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-17T12:30:52Z",
       "platforms": [
         "ios",
         "harmony"
       ],
       "downloads": {
-        "ios": "https://apps.apple.com/cn/app/%E5%AE%9D%E5%AE%9D%E6%97%A9%E6%95%99%E4%B9%90%E5%9B%AD-%E5%84%BF%E7%AB%A5%E8%AF%86%E5%AD%97%E6%95%B0%E5%AD%A6%E8%8B%B1%E8%AF%AD%E5%90%AF%E8%92%99%E6%B8%B8%E6%88%8F/id6763489174?uo=4",
+        "ios": "https://apps.apple.com/cn/app/%E5%B9%BC%E5%B0%8F%E8%A1%94%E6%8E%A5%E6%8B%BC%E9%9F%B3%E8%AF%86%E5%AD%97%E5%86%99%E5%AD%97-%E5%88%9D%E5%88%9D%E5%AD%A6%E5%A0%82/id6763489174?uo=4",
         "harmony": "https://appgallery.huawei.com/app/C6917604081697145714"
       },
       "listings": {
         "ios": {
-          "name": "Kids Learning Park: Preschool",
-          "description": "宝宝早教乐园是一款注重隐私的 3–8 岁学前启蒙 App。孩子可以和四叶草小伙伴 Lucky 一起学习英文字母与自然拼读、启蒙数学、汉字拼音和笔顺，还能玩配对、描红、拼图等益智小游戏。 家长放心的理由 • 核心课程离线可用 • 无广告，无需注册账号 • 不接入第三方统计或追踪 SDK • 学习进度只保存在本机 • 外部链接、购买、文档与内容下载都在家长区，需先通过家长验证 边学边玩 • 英文字母、自然拼读、高频词与日常词汇 • 数字、数数、加减法、认识时钟与日历 • 汉字、拼音、笔顺与跟读练习 • 颜色、形状、动物、科学常识与生活技能 • 配对、记忆、拼图、描红、连点、故事排序与涂色 家长工具 • 每日任务鼓励短时、健康地学习 • 星星与徽章记录孩子的进步 • 屏幕时间限制，并支持 Apple Watch • 可选一次性购买 Learning Park Pro，解锁多个孩子档案、学习计划、本机报告与更多活动 宝宝早教乐园，为想要有益屏幕时间、不被广告和账号打扰的家庭而做。",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/2e/04/a42e0465-e07a-e816-ae74-b9fdf9eb9dce/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+          "name": "幼小衔接拼音识字写字-初初学堂",
+          "description": "每天 15 分钟，和小老虎初初一起学拼音、认汉字、写汉字、做数学、玩思维游戏。从幼儿园小班到一年级，初初每天排好今天的课，学完领星星和贴纸，学过的字到期自动复习。全部离线，没有广告，不用注册。\n\n【拼音：读得准】\n• 从单韵母 a o e 到声母、复韵母、整体认读和三拼音节，18 个单元循序渐进\n• 声母用标准呼读音朗读（b 读「玻」，不读成英文字母），四声配声调曲线\n• 每个字母一句口诀；选声母韵母 → 选声调 → 自己拼读，学完马上小测\n\n【识字写字：认得牢】\n• 700 个常用会认字，分上册、下册；300 个会写字可以手指描红\n• 田字格大字、笔顺动画，描红检查起笔、方向和收笔，写对一个字马上夸奖\n• 字形故事：日、月、山、水……看图画一步步变成汉字，听初初讲字的来历\n• 60 篇原创小短文，只用学过的字，每篇 3 道理解题；40 首经典古诗逐句跟读\n• 笔画、偏旁专项练习；按遗忘规律安排复习，学过的字不容易忘\n\n【数学：算得快】\n• 数一数、100 以内数的认识、比大小、数的分解、凑十法\n• 10 以内、20 以内和 100 以内加减法，进位、退位分开练，还有一分钟口算挑战\n• 平面与立体图形、图形拼组、分类、认识钟表、认识人民币、位置方向、看图解决问题\n• 题目每次随机生成，练不完\n\n【思维：想得巧】\n• 舒尔特方格、翻牌记忆、顺序记忆、迷宫、找规律、找不同、儿童数独、七巧板、滑块拼图、旋转镜像，关卡由易到难\n• 认车标：街上常见的汽车标志，看车标说名字，听名字找车标\n• 小学生活：认识小学、整理书包、上学路上的安全、作息时间、文明礼仪，提前适应一年级\n\n【家长放心】\n• 按孩子年龄选小班、中班、大班或幼小衔接；每天学 2、3 或 5 节课由家长定，也可把某一科设为本周重点\n• 最多 4 个孩子，进度分开记录\n• 家长中心：每周学习报告、学期测评和复习计划、可打印的练习纸\n• 护眼：默认每学 15 分钟休息 20 秒，时长可调\n• 学习记录只保存在本机；购买、外链、分享和家长中心都要先过家长验证，孩子不会误触\n• iPhone、iPad 和折叠屏都适配，浅色、深色都好看\n\n【免费与完整版】\n免费可学：拼音 6 个单元、识字前 10 课、会写前 5 课、字形故事第 1 课、短文前 6 篇、古诗前 8 首、数学 8 个单元、每个思维游戏第 1 关（数独除外）、认车标前 2 课，以及全部笔画、偏旁和小学生活。完整版一次买断，解锁全部内容，支持家人共享，没有订阅。\n\n现在下载，让孩子每天和初初学一小会儿，开开心心上小学。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/f5/4a/27f54ab9-5cb4-82b2-ad2c-7d14b7390193/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/16/e3/1f16e3f8-63a3-a387-0aed-b641db98996e/01_offline_preschool_learning.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/95/8e/b6958e6a-f4f4-9857-0d96-dff35e2c6c86/03_counting_math_time.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/3a/a8/5f3aa87c-baaa-1f88-ab0d-08b8799c34f9/02_phonics_abcs_sight_words.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/45/f8/bb45f877-b710-0c5a-2fc9-635380e75021/04_games_that_teach.png/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/3c/01/213c01bd-8c18-9064-a76a-0aa0c1fd4fc9/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/62/39/0a623966-af54-5753-df12-e5b65dec6abd/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/3a/d8/3f3ad8bb-5a02-721e-6c78-92fe7de2eb82/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/0a/f2/de0af293-de1f-d9dc-fa52-657209cd9d2a/04.png/320x480bb.jpg"
           ],
           "appleId": "6763489174",
           "storeCountry": "cn",
@@ -996,7 +286,7 @@
         },
         "harmony": {
           "name": "幼儿启蒙早教识字",
-          "description": "幼儿启蒙早教识字面向家庭启蒙场景，提供适龄学习内容、朗读、游戏和测验，帮助孩子在家长陪伴下进行基础认知练习。 核心功能： - 内置启蒙学习内容，覆盖基础认知、词汇和互动测验 - 支持 TTS 朗读，帮助孩子听读结合 - 游戏与测验练习，巩固学习内容 - 家长专区集中放置设置、隐私、协议和自定义内容 - 支持自定义学习内容，数据保存在本机 - 深浅色跟随系统，中英双语结构已预留 儿童合规说明： - 不接广告，不做用户追踪 - 当前无账号体系，不向儿童展示付费触点 - 家长专区作为设置和后续付费操作的入口屏障 - 后续提交前需补齐儿童个人信息保护规则/儿童隐私章节",
+          "description": "幼儿启蒙早教识字面向家庭启蒙场景，提供适龄学习内容、朗读、游戏和测验，帮助孩子在家长陪伴下进行基础认知练习。\n\n核心功能：\n- 内置启蒙学习内容，覆盖基础认知、词汇和互动测验\n- 支持 TTS 朗读，帮助孩子听读结合\n- 游戏与测验练习，巩固学习内容\n- 家长专区集中放置设置、隐私、协议和自定义内容\n- 支持自定义学习内容，数据保存在本机\n- 深浅色跟随系统，中英双语结构已预留\n\n儿童合规说明：\n- 不接广告，不做用户追踪\n- 当前无账号体系，不向儿童展示付费触点\n- 家长专区作为设置和后续付费操作的入口屏障\n- 后续提交前需补齐儿童个人信息保护规则/儿童隐私章节",
           "icon": "./media/com-sycyouerqim-app/harmony/icon.jpg?v=2fe2569c40",
           "screenshots": [
             "./media/com-sycyouerqim-app/harmony/shot-0.jpg?v=d74829afed",
@@ -1014,27 +304,906 @@
       }
     },
     {
-      "id": "com-macoslauncher-macos",
-      "name": "AppTidy",
-      "summary": "AppTidy 帮你整理杂乱的应用视图，让你更快找到并打开需要的工具。 不用再从冗长的应用列表里翻找。AppTidy 会扫描已安装应用，显示真实图标，支持本地化名称，并让你通…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/90/5e/f4905e6c-2cb7-16a4-ff6d-026686b5cb44/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
-      "updatedAt": "2026-11-03T15:20:21Z",
+      "id": "com-syctingzhou-app",
+      "name": "古风合成·汀州小记",
+      "summary": "回到外婆留下的汀州老宅，用一块块合成的物件，把冷清的水乡小城重新修得热热闹闹。 【修复外婆旧灯】 在旧宅寻找竹篾、旧纸与红线，按小记中的配方扎骨糊纸、缠线收口。选择「团圆」或…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/b5/9c/05b59cdf-f661-e61f-9c9c-d8c5778b285d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-10T12:30:22Z",
       "platforms": [
         "ios"
       ],
       "downloads": {
-        "ios": "https://apps.apple.com/cn/app/apptidy/id6774478341?mt=12&uo=4"
+        "ios": "https://apps.apple.com/cn/app/%E5%8F%A4%E9%A3%8E%E5%90%88%E6%88%90-%E6%B1%80%E5%B7%9E%E5%B0%8F%E8%AE%B0/id6828304690?uo=4"
       },
       "listings": {
         "ios": {
-          "name": "AppTidy",
-          "description": "AppTidy 帮你整理杂乱的应用视图，让你更快找到并打开需要的工具。 不用再从冗长的应用列表里翻找。AppTidy 会扫描已安装应用，显示真实图标，支持本地化名称，并让你通过分页、文件夹、拖拽排序、隐藏应用和即时搜索，建立一个清爽的应用工作区。 为什么值得把 AppTidy 加入工作流： - 减少寻找低频工具的时间 - 按工作、设计、工具、媒体和个人用途自由分组 - 隐藏干扰项，但不需要卸载应用 - 搜索后按回车即可打开第一个匹配结果 - 真实图标和名称本地缓存，启动更快 - 可随时从 Window 菜单重新打开主窗口 主要功能： - 扫描常见本地应用目录中的已安装应用包 - 根据系统语言、英文或简体中文显示本地化应用名称 - 显示真实应用图标，并使用本地缓存 - 清爽分页应用工作区，采用稳定的 5 x 7 网格 - 支持拖拽排序、创建文件夹、文件夹管理和隐藏应用 - 安装或移除应用后可手动刷新 AppTidy 在你的电脑本地运行，不需要账号，也不会上传你的应用列表。",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/90/5e/f4905e6c-2cb7-16a4-ff6d-026686b5cb44/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+          "name": "古风合成·汀州小记",
+          "description": "回到外婆留下的汀州老宅，用一块块合成的物件，把冷清的水乡小城重新修得热热闹闹。\n\n【修复外婆旧灯】\n在旧宅寻找竹篾、旧纸与红线，按小记中的配方扎骨糊纸、缠线收口。选择「团圆」或「归家」的题字，把灯挂到门前。灯上的字与属于你的修复小记会保存在本机。这段互动无需购买，也不消耗体力或棋盘物品。\n\n【合成】\n点一下「田」「灶」「渔」等印章产出物品，把两件相同的物品拖到一起，秧苗长成稻穗，稻穗变成饭团，河虾养成锦鲤。八条物品链、五十多种物品，越往后越有看头。\n\n【委托】\n王阿婆、阿青、柳先生、沈娘子……汀州的乡邻会托你备些东西。交付委托换铜钱，等级越高，委托越丰富。\n\n【修缮】\n用铜钱修好旧宅、书院、渡口、望汀楼、绣坊、西园，最后把多年停办的河灯节重新办起来。每次修缮都有一段对话，修完一处，就能翻开外婆小记的新一页。\n\n【慢慢玩】\n每日委托、橘猫每天送体力、图鉴收集，单机离线，打开就能玩一会儿。\n\n【关于购买】\n全部剧情与区域免费开放。体力会随时间自动恢复。商铺提供元宝、汀州月卡（自动续期订阅）和开宅礼包，用来让进度更快，不包含独占剧情。\n\n隐私政策：https://github.com/zhongaiyemaozi/app-resources/blob/main/apps/tingzhou/privacy.md\n使用条款：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/b5/9c/05b59cdf-f661-e61f-9c9c-d8c5778b285d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/5c/36/bd5c3686-dc56-5c92-820b-36e8168c4b1a/03.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/14/98/7114984b-efa1-1d73-5f87-5c49f198252e/01.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/68/ad/5268adf4-33a1-a8a0-fc51-f0b75d16f890/04.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/cb/77/8ccb779c-9065-b1ff-9743-f0a5fa4d65ef/02.png/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/52/a0/4152a094-6a68-1c41-55b6-f8a0f49d2aff/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/f4/22/fdf42287-a98e-5d44-2276-aad85b70ef71/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/de/c5/84dec523-ae15-757a-c829-77f04a7a09dd/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/3e/68/053e6843-4930-0d8f-4b09-328d56d3621d/04.png/320x480bb.jpg"
+          ],
+          "appleId": "6828304690",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-uglyavatar",
+      "name": "丑萌头像-随机怪趣头像",
+      "summary": "丑萌头像用程序在本机画出怪趣头像。点「随机生成」，脸型、眼睛、眉毛、嘴巴、头发、配色和表情会一起换掉。每一张脸都有一个种子数字，输入同一个数字会画出同一张脸。 可以拖动脸型比…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/34/f0/1734f09d-87a2-7ee5-1dfd-2c7e16d415ff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-10T11:10:46Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E4%B8%91%E8%90%8C%E5%A4%B4%E5%83%8F-%E9%9A%8F%E6%9C%BA%E6%80%AA%E8%B6%A3%E5%A4%B4%E5%83%8F/id6822122050?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "丑萌头像-随机怪趣头像",
+          "description": "丑萌头像用程序在本机画出怪趣头像。点「随机生成」，脸型、眼睛、眉毛、嘴巴、头发、配色和表情会一起换掉。每一张脸都有一个种子数字，输入同一个数字会画出同一张脸。\n\n可以拖动脸型比例、眼睛大小、眼睛间距、嘴巴大小、表情程度、疯狂指数和色彩风格。喜欢的脸可以收藏，也可以存进相册，或分享一张带人格描述的卡片。\n\n免费版每天可以新生成有限次数，并使用基础五官。Pro 一次买断后，可以不限次数生成，并解锁更多五官、动态效果和高清导出。没有订阅。\n\n头像在本机绘制。收藏只留在这台设备上。没有账号，没有广告。\n\n联系方式、隐私政策和使用条款见设置页。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/34/f0/1734f09d-87a2-7ee5-1dfd-2c7e16d415ff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/fa/92/06fa9211-0038-2408-9762-24ed898f1663/01_studio.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/5f/ea/c05feaf5-eafa-9db6-9e7d-e1cd8326ed3f/02_editor.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/fb/cf/5efbcfa3-ac31-e17b-210c-79f188cfd9ee/03_gallery.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/8d/74/8d8d742b-f5fb-c9b1-7588-31c42226d885/04_seed.png/320x480bb.jpg"
+          ],
+          "appleId": "6822122050",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-d7w87bycpk-skillforge",
+      "name": "SkillForge 智能体技能库",
+      "summary": "SkillForge 是一款原生、隐私优先的 App，用于发现和管理开源 Agent Skills——可供 AI 编码智能体复用的 SKILL.md 积木。 适配 iOS 2…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/7a/41/aa7a41d8-eab0-d4e3-e5ad-ff82de3424d8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-10T01:48:20Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/skillforge-%E6%99%BA%E8%83%BD%E4%BD%93%E6%8A%80%E8%83%BD%E5%BA%93/id6778345242?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "SkillForge 智能体技能库",
+          "description": "SkillForge 是一款原生、隐私优先的 App，用于发现和管理开源 Agent Skills——可供 AI 编码智能体复用的 SKILL.md 积木。\n\n适配 iOS 27.0 和 macOS 27.0。\n\n兼容 Claude Code、Codex、Cursor、Copilot 与 Gemini CLI。\n\n按职业浏览\n• 直接进入前端、后端、移动端、数据、设计、产品、市场、写作、安全、法务、财务、办公等技能。\n• 也可按分类浏览：文档、开发、创意、企业与效率。\n\n搜索与排序\n• 关键词搜索，按相关度和仓库热度排序，可信来源的实用技能优先出现。\n• 本地目录没有匹配时，会从 GitHub 实时补全结果。\n\n完整技能详情\n• 在 App 内查看作者、仓库、星标、许可、更新日期和完整 SKILL.md，无需离开。\n• 一键下载 SKILL.md，或在 GitHub 打开原仓库。\n\n连接自己的 GitHub 账号\n• 通过设备授权或粘贴个人访问令牌，用更高额度实时拉取最新、最全的技能目录。\n\n离线可用\n• 目录和已打开的技能缓存在本机，GitHub 变慢或不可用时仍可继续使用。\n\n一眼看清 AI 用量\n• 查看 AI 编码助手的套餐与用量；可用数据因设备而异。\n\n自定义来源\n• 粘贴任意公开 SKILL.md 的 raw 链接即可添加，抓取与分类都在本机完成。\n\n隐私优先，无自有服务器\n• App 不运行自有后端，也不跟踪你。公开数据来自 GitHub；收藏、搜索和令牌留在本机或你的私人 iCloud / 钥匙串。\n\n精准找到，并且敢用\n• 按开发阶段筛选——定义、规划、构建、验证、评审、发布——按\"你做到哪一步\"找技能，而不只是按主题。\n• 技能页首屏直接展示作者自己写的风险信号与验收证据，原文引用不改写，运行前就能判断。\n• 成熟度徽章只在来源仓库自己声明时出现，我们绝不自造评级。\n\nEnglish / 日本語 / 한국어 / 简体中文 / 繁體中文 · 浅色与深色 · 支持动态字体与 VoiceOver。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/7a/41/aa7a41d8-eab0-d4e3-e5ad-ff82de3424d8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/a4/f4/1aa4f405-f29c-d103-244f-44a50e7f0275/iphone-01-browse.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/28/bc/fa28bcea-dc3e-c66e-4bc9-887c095a3ca1/iphone-02-facet.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/2b/90/a32b901a-9ccf-4d9f-05b0-3c28d1d4a083/iphone-03-detail.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/c1/36/f9c136f2-17de-b032-4361-319b659866b9/iphone-04-quota.png/320x480bb.jpg"
+          ],
+          "appleId": "6778345242",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-textbookshelf",
+      "name": "课本书架-电子课本阅读器",
+      "summary": "课本书架帮助你整理和阅读有权使用的课本 PDF、扫描件或相册照片，保留原页上的文字、公式和图片。 【导入与整理】 导入 PDF、扫描纸质课本，或从相册多选照片合成一本。按学段…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/2b/0a/982b0af7-1625-1c11-cbcf-a02843a371f6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-10T01:43:24Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E8%AF%BE%E6%9C%AC%E4%B9%A6%E6%9E%B6-%E7%94%B5%E5%AD%90%E8%AF%BE%E6%9C%AC%E9%98%85%E8%AF%BB%E5%99%A8/id6821245633?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "课本书架-电子课本阅读器",
+          "description": "课本书架帮助你整理和阅读有权使用的课本 PDF、扫描件或相册照片，保留原页上的文字、公式和图片。\n\n【导入与整理】\n导入 PDF、扫描纸质课本，或从相册多选照片合成一本。按学段、学科和版本整理。内置书目只包含书名等信息，不提供课本正文或下载。\n\n【阅读与批注】\n• 阅读 PDF 原页，支持缩放和保存阅读位置\n• 使用 PDF 自带目录、书签，或创建自定义目录\n• 对可选文字高亮或划线，也可添加页面笔记\n• 书内搜索带文字层的 PDF\n批注与自定义目录保存在本机，不修改原始文件。扫描或照片合成的页面若无文字层，不能搜索、选字高亮或朗读，仍可添加页笔记与书签。\n\n【Pro 一次买断】\n• 不限数量导入（基础版 3 本）\n• 搜索书架中带文字层的 PDF\n• 朗读带文字层的 PDF 并调整语速\n无需订阅或账号。\n\n【版权说明】\n本 App 不提供教材正文或下载。请只导入你有权使用的文件。出版社名称仅用于标识版本，本 App 与出版社无关联。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/2b/0a/982b0af7-1625-1c11-cbcf-a02843a371f6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/85/75/b6857585-d75c-d67a-a92b-55e9d1ed43dc/01_reader.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/e3/4a/2de34a07-fc25-c707-3bf8-732b541525f2/02_import.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/80/6c/54806cbe-9859-8653-a938-57320faa6d2c/03_shelf.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/62/fc/7d62fccf-5265-2568-d2ae-43a9af0cb7af/04_catalog.png/320x480bb.jpg"
+          ],
+          "appleId": "6821245633",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-sudokuproof",
+      "name": "数独推演：每日逻辑谜题",
+      "summary": "离线数独，每一步都讲清理由。数独推演用来学经典九宫格：提示像求解器一样标出候选数和排除，你再自己把数字填上。单机就能从开局做到做完。专业版（Pro）一次买断，不是订阅。 入门…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/1b/b2/6e1bb2d3-f2da-fec0-bbbf-6db10b551c37/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-09T16:20:34Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E6%95%B0%E7%8B%AC%E6%8E%A8%E6%BC%94-%E6%AF%8F%E6%97%A5%E9%80%BB%E8%BE%91%E8%B0%9C%E9%A2%98/id6810521523?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "数独推演：每日逻辑谜题",
+          "description": "离线数独，每一步都讲清理由。数独推演用来学经典九宫格：提示像求解器一样标出候选数和排除，你再自己把数字填上。单机就能从开局做到做完。专业版（Pro）一次买断，不是订阅。\n\n入门（Easy）、中等（Medium）、困难（Hard），以及今天的每日题，不必购买就能做。每个难度有三道样题解答，所有人都能看。无广告，不必单独注册账号，没有奖励或勋章，也不卖按次消耗的提示包。\n\n按自己的节奏\n• 经典 9×9 按这道题真正要用的推理来分难度。候选笔记会在填数后自动清理，只留下还可能的数。\n• 每日挑战人人同一题，近期每日题也可以回看，用来补做错过的那一天。\n• 对角线、按笼合计的杀手数独（Killer），以及数字加字母的 16×16。一部分入门变体不必购买；进阶变体在专业版。\n• 进行中的对局可以不限次数地撤销和重做。已经完成的对局，不能靠撤销再打开。\n• 错填检查可以关掉，计时可以隐藏。\n• 主屏幕和锁屏都有每日题小组件。本机提醒可以不打开。\n• 朋友挑战码只分享题面，对方拿到的是同一道题，不是答案。结果卡不写出解答。\n\n提示讲的是这一步为什么成立\n提示会说明逻辑步骤：哪些候选还在，排除了什么。包括唯余、数对、数组、X-Wing、摩天楼（Skyscraper）、XY-Wing、剑鱼（Swordfish）和链式推理（含 X 链）。卡住时可以用较短的提示。完整逻辑证明在专业版，会标出这一步用到的候选、区域和排除依据。\n\n弱项练完，回到原来的掌握记录\n进度可以为还不稳定的技巧打开变式练习，练完回到同一条掌握记录。学习按顺序排列：前面的技巧不必购买专业版，后面的技巧留在专业版。完整课程、对局回放和进阶统计在专业版。证据不够时，不会把某种技巧安到一次错填上。没有奖励，没有勋章，也没有广告。\n\n自己的经典题\n专业版可以手输或粘贴经典 9×9，也可以拍摄纸面题目，在设备上识别。开始做题前必须逐格核对，并改正认错的数字。随后会检查是不是唯一解、估计难度，也能对支持的题目逐步推演。\n\n专业版\n专业版加入进阶难度、完整逻辑证明、完整课程、自定义题目与识别、回放、进阶统计，以及进阶变体。一次买断，不是订阅。已有购买可以在设置里恢复。\n\n先存在这台设备上\n题目和记录先写在设备里，离线可以继续。iCloud 是可选的私人同步，从不是开玩的条件。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/1b/b2/6e1bb2d3-f2da-fec0-bbbf-6db10b551c37/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/4e/d9/824ed9e1-5c22-8c67-949a-4c83156f54e6/01_today.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/e7/33/83e73369-7b0e-6656-bfdb-8c87178e3249/02_game.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/bc/11/d5bc1174-251b-90f8-710e-fce634bae837/03_learn.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/27/e9/9927e97e-4338-214d-5ce6-c30bcba016e9/04_proof.png/320x480bb.jpg"
+          ],
+          "appleId": "6810521523",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-mathbench",
+      "name": "数学实验台-解方程函数图像",
+      "summary": "拖动一个角，单位圆、正弦曲线和推导会一起变。特殊角给出精确值，其余标约等号。先看懂这一下，再去做方程、图像和作图。 在天平两边做同样的运算，直到只剩 x；调节参数让抛物线经过…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/34/ec/3634ec9d-24b5-bab4-6840-ad01cd522cad/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-09T16:16:13Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E6%95%B0%E5%AD%A6%E5%AE%9E%E9%AA%8C%E5%8F%B0-%E8%A7%A3%E6%96%B9%E7%A8%8B%E5%87%BD%E6%95%B0%E5%9B%BE%E5%83%8F/id6824338641?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "数学实验台-解方程函数图像",
+          "description": "拖动一个角，单位圆、正弦曲线和推导会一起变。特殊角给出精确值，其余标约等号。先看懂这一下，再去做方程、图像和作图。\n\n在天平两边做同样的运算，直到只剩 x；调节参数让抛物线经过指定点；只用圆规和直尺画出角平分线；也可以重复做概率实验，比较理论值和模拟频率。每一步操作都会实时检查。\n\n【亲手做，也弄懂为什么】\n从代数天平、函数图像、尺规作图和概率起步，继续练习三角与单位圆、数列、向量和多项式导数。原理卡用你这一关的实际数值讲清规律和计算过程。每日挑战可随时练习，也能回看错题与知识点。\n\n【随手验证的数学工具】\n计算精确分数、解方程和方程组、绘制函数、解三角形、做统计及排列组合；也能查看单位圆、数列、向量、切线斜率、复数和 2×2 矩阵。在长方体 3D 工具里看三视图、展开图和截面。最近的工具输入和手写草稿保存在本机。各工具有明确的题型范围，不是通用符号计算系统。\n\n【做一道自己的题】\n课堂预览只显示题面，不展示答案。Pro 可制作、验证并以离线题码分享一元方程、直线图像和两点作直线关卡；无需购买也能导入兼容题码。主屏幕小组件显示每日挑战和连续天数，不展示答案。\n\n无需购买即可体验部分关卡、每日挑战、提示、基础原理卡、样题答案和各工具的计算结果。Pro 一次买断，解锁全部内置关卡、完整推导和答案报告、工具逐步过程、可编辑的自由实验台和关卡编辑器。可在设置恢复已有购买。无订阅。\n\n核心学习与计算可离线使用，无广告、无需注册 App 账号。支持的进度与自由实验台存档可通过私人 iCloud 同步；手写草稿、错题与工具历史留在本机。\n\n界面提供简体中文和英文。题目原创，不对应特定教材，不承诺考试成绩。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/34/ec/3634ec9d-24b5-bab4-6840-ad01cd522cad/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/c1/09/4ac109b2-00ed-dd4a-b685-ce3e829a569c/01_probability.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/0f/b5/380fb578-914d-d43b-3700-72b3dc3ce4d9/02_principle.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/cf/23/54cf23f9-5990-6340-212c-b5b5d3730b65/03_statistics.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/01/da/2401da49-2f7b-fab1-4454-6862f429d7e2/04_combinatorics.png/320x480bb.jpg"
+          ],
+          "appleId": "6824338641",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-physicsbench",
+      "name": "物理实验台-电路光学力学",
+      "summary": "给想亲手看见物理的初高中学生：先猜结果，再只改一个量，马上看到电流、光线或杠杆怎么变。 原理卡把这一次的真实读数代进公式。一次买断，没有订阅，也没有广告。 【主要功能】 •…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/5a/6c/1b5a6c4c-3feb-3674-c91a-ae44fb36007b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-09T09:55:35Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%8F%B0-%E7%94%B5%E8%B7%AF%E5%85%89%E5%AD%A6%E5%8A%9B%E5%AD%A6/id6813391010?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "物理实验台-电路光学力学",
+          "description": "给想亲手看见物理的初高中学生：先猜结果，再只改一个量，马上看到电流、光线或杠杆怎么变。\n\n原理卡把这一次的真实读数代进公式。一次买断，没有订阅，也没有广告。\n\n【主要功能】\n• 接线点亮灯泡，把光线打进靶，移动配重让杠杆平衡。电路、光路和力矩都是真的算出来的。\n• 从入门练到更难的题：电路、光路、力学、动力学、电磁学、热与流体、波动与声学、近代物理。\n• 课堂演示按「预测、只改一个量、观察、复算、重置」走完。短路和开路会说明原因，不把没有意义的巨大电流甩到屏幕上。\n• 用手机自带传感器看加速度、倾角、角速度、磁场、气压和声音。这是教学读数，不是认证仪器。没有气压计时会写明不可用，不用 0 冒充。\n• 在 3D 里看单摆、斜面、碰撞、浮力、驻波和干涉。兼容设备上可以把支持的实验放到桌面；不用相机也能看 3D。\n• 每日实验、按知识点上课、重练和掌握度。谁都可以导入教师包，也可以用关卡码或 .physlab 交换自定义关卡。\n• 大学物理小集可以看点电荷的电场线，并比较常见刚体的转动惯量。它是小集，不是整本教材。\n• 近代物理里的双缝、光电效应、氢能级和半衰期是教学简化模型，不是实物测量。\n• Apple Watch 配套 App 可以独立做一道每日数值选择题。\n\n【Pro 一次买断】\n全部官方关卡、完整推导和答案都在同一次购买里，不用为答案再买一次。还可以编辑关卡、使用自由实验台、制作教师包，以及生成不含答案的练习单。导入教师包不会解锁官方 Pro 关卡。已有购买可以在 App 里恢复。\n\n【先试再买】\n部分入门关、每日实验、提示、样题答案、原理卡的一部分，以及教师包导入，不购买也能用。\n\n【隐私】\n核心内容可离线使用，无需注册 App 账号。学习进度和实验存档可以按需用 iCloud 同步。传感器读数留在本机。声音不会存成录音，也不会上传。\n\n【适用场景】\n电路实验、光学实验、杠杆、欧姆定律、初中物理、高中物理、课堂演示。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/5a/6c/1b5a6c4c-3feb-3674-c91a-ae44fb36007b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/f0/21/baf021aa-73da-911e-1a6d-ad06401661e7/01_result.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/48/cf/de48cf94-0965-baf0-133c-d0f9af4a4385/02_play.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/31/16/f9311641-f6bf-44e2-e1e0-fedcbd08d85e/03_result_numbers.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/82/3f/c6823f11-fff0-1117-09aa-ad4f35f9752f/04_optics.png/320x480bb.jpg"
+          ],
+          "appleId": "6813391010",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-englishbench",
+      "name": "英语实验台-音标语法时态练习",
+      "summary": "先听今天这一句，写完再逐词核对。核对之前不显示原句。贴一段英文，简单句会标出时态和语态，从句会标明未分析。 把词块排成英文句子，把动词转成正确形式，按整词标注句子成分，或把字…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/4a/a1/4c4aa132-652d-5976-f150-5e7d76aee8c5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-08T03:40:29Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E8%8B%B1%E8%AF%AD%E5%AE%9E%E9%AA%8C%E5%8F%B0-%E9%9F%B3%E6%A0%87%E8%AF%AD%E6%B3%95%E6%97%B6%E6%80%81%E7%BB%83%E4%B9%A0/id6824338761?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "英语实验台-音标语法时态练习",
+          "description": "先听今天这一句，写完再逐词核对。核对之前不显示原句。贴一段英文，简单句会标出时态和语态，从句会标明未分析。\n\n把词块排成英文句子，把动词转成正确形式，按整词标注句子成分，或把字母放进对应的拼读槽。英语实验台每一步都会给出反馈，完成后用规则卡讲清你刚做的这一题为什么成立。\n\n【动手练拼读、词形和句子】\n• 拼读与听辨：划音节、点重音、练常见读音规律和易混音，例如 ship 与 sheep。\n• 词形与语法：看规则如何一步步改变词形，练习规则与不规则动词、复数、比较级和构词。\n• 句子：调语序、练时态和语态、改疑问与否定，并练习定语从句、名词性从句、非谓语与基础虚拟语气。成分工具只分析支持的结构，包括部分带一个明确从句的句子。\n\n【查询、听写、阅读与每日复习】\n查音标、音节、重音与动词变化；也可以贴上词表逐词查看。听写可播放内置示例并输入检查是否匹配。阅读台用内置短文展示简单句的时态与语态，不支持分析的句子会标为未分析。错题和收藏可进入每日复习；主屏幕小组件显示待复习数量，并可打开每日一练。\n\n【课堂也能用】\n从本机教师包导入关卡和词表，导入不会解锁付费内容。Pro 可导出教师包，也能预览只展示题面、不显示进度和购买信息的课堂大屏。\n\n【按需一次买断】\n不购买也能练习部分关卡、使用提示、查看基本规则卡、查询结果和样题答案，体验部分听辨与听写示例。Pro 一次买断，解锁全部内置关卡、完整讲解与答案、更多听辨、保存词表和词表专项练习；设置中可恢复购买。无订阅。\n\n核心练习和查询在本机运行，可离线使用；无广告、无需注册 App 账号。登录 iCloud 后可同步支持的学习记录和词表。界面提供简体中文、繁体中文和英文。练习为原创，不对应特定教材，不承诺考试成绩。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/4a/a1/4c4aa132-652d-5976-f150-5e7d76aee8c5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/28/5d/e8285df6-5719-91c8-7b09-7af92fffda01/01_rule.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/06/80/2a0680da-5de9-6bed-5d80-4e3b3cac0aea/02_sentence.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/19/35/6f193530-0997-76eb-215f-5a7877c722f5/03_tense.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/5a/d7/615ad74a-f79b-95a8-2b8b-4b8219aa628c/04_double.png/320x480bb.jpg"
+          ],
+          "appleId": "6824338761",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-biobench",
+      "name": "生物实验台-遗传棋盘法计算器",
+      "summary": "今天的题会换一组数，算法还是原来那套。自己算一遍遗传、光合、种群、进化或酶，算完再看推导。 把遗传棋盘上的方格配对，比较模型性状的可能结果；调节光照，观察植物模型；沿着食物网…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/bc/aa/8ebcaa64-50e1-e127-a72e-7b278320fcd1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-08T02:10:54Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E7%94%9F%E7%89%A9%E5%AE%9E%E9%AA%8C%E5%8F%B0-%E9%81%97%E4%BC%A0%E6%A3%8B%E7%9B%98%E6%B3%95%E8%AE%A1%E7%AE%97%E5%99%A8/id6824338898?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "生物实验台-遗传棋盘法计算器",
+          "description": "今天的题会换一组数，算法还是原来那套。自己算一遍遗传、光合、种群、进化或酶，算完再看推导。\n\n把遗传棋盘上的方格配对，比较模型性状的可能结果；调节光照，观察植物模型；沿着食物网追踪能量去向。生物实验台把中学生物变成可动手的原创题。原理卡用你刚完成这题的数值，讲清规律和计算依据。\n\n【用模型练习】\n• 遗传：用虚构的非人类性状练习孟德尔遗传、连锁性状与简单系谱。\n• 植物与能量：观察光照如何改变模型植物的读数，练习光合作用与呼吸作用。\n• 种群与生态：比较种群变化、选择、遗传漂变、多样性和食物网中的能量传递。\n• 细胞与生理：在图鉴查看细胞和植物结构，练习水分移动、酶速率与膜电位的课堂简化题。\n\n【计算、每日练习与复习】\n用速算工具核对课堂模型的结果。从每日一题进入练习，或在复习清单重新打开未完成和借助提示完成的关卡。主屏幕小组件显示每日一题及完成状态；按关卡保存的手写草稿留在本机。教师包可分享一组已有练习，导入不会解锁付费关卡。\n\n【按需买断】\n无需购买即可体验部分练习、速算结果、基础原理卡、提示与样题解析。Pro 一次买断，包含全部内置关卡、完整推导与答案、支持工具的计算过程、可编辑保存的自由实验台及教师包导出。可在设置中恢复购买，无订阅。\n\n核心练习与计算可离线使用，无广告、无需注册 App 账号。支持的进度与自由实验台存档可通过私人 iCloud 同步；未完成内容和手写草稿留在本机。界面提供简体中文与英文。\n\n本应用为教学计算与推理工具，不是实验操作指南、基因检测或临床工具，不提供医疗建议。题目原创，不替代课堂教学、不承诺考试成绩。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/bc/aa/8ebcaa64-50e1-e127-a72e-7b278320fcd1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/95/e7/4995e799-8c3a-f6c0-b274-10b21122949c/01_cross.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/f4/2b/51f42bdd-4090-72e3-1fdc-22655c99391e/02_principle.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/c1/5a/62c15a9f-1745-5088-6bbf-3944d495a4e2/03_sequence.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/62/7e/d3627e4a-1ce0-aef3-6ba6-9b3d987eee5a/04_mutation.png/320x480bb.jpg"
+          ],
+          "appleId": "6824338898",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-chembench",
+      "name": "化学实验台-化学方程式配平",
+      "summary": "先配平一条方程式，调到目标 pH，再预测气体压强。也可以把两份溶液或两个元素并排比一比。打开化学实验台，第一分钟就能动手算。 八个学科，157 关 化学计量、溶液与酸碱、气体…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/18/3f/0f183f91-907e-9547-8433-d769963f4943/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-08T02:08:16Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E5%8C%96%E5%AD%A6%E5%AE%9E%E9%AA%8C%E5%8F%B0-%E5%8C%96%E5%AD%A6%E6%96%B9%E7%A8%8B%E5%BC%8F%E9%85%8D%E5%B9%B3/id6813808389?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "化学实验台-化学方程式配平",
+          "description": "先配平一条方程式，调到目标 pH，再预测气体压强。也可以把两份溶液或两个元素并排比一比。打开化学实验台，第一分钟就能动手算。\n\n八个学科，157 关\n化学计量、溶液与酸碱、气体和热化学、氧化还原与电化学、有机结构、平衡与速率、离子与沉淀、周期律与晶体。63 关免费，94 关需要 Pro。每个学科有 3 道样题答案一直可以看。\n\n马上能用\n• 免费每日一题，主屏幕小组件也能看到\n• 13 项速算，结果不限次数：摩尔质量、配平、半反应、平衡常数、溶解度曲线等\n• 两份溶液并排比较，有读数、单位、适用条件和差异，改完可以撤销\n• 两个元素并排比较。没有测定值就显示无数据，不会显示成 0\n• 反应卡使用这一关的数值。本机可以朗读结论，锁住的步骤仍然锁住\n• 9 种分子的 3D 模型；兼容设备上可交给系统 AR 查看\n• iPad 分栏和手写草稿\n\n一次买断\nPro 不是订阅。它包含全部 157 个内置关卡和答案、反应卡完整推导、速算过程、可编辑的自由实验台，以及制作教师包。导入教师包免费，而且不会解锁付费官方关卡。不用再单独买答案。\n\n还在设备上\n大学化学小集只是熵和速率的少量例题，不是完整课程。Apple Watch 应用有自己的每日理想气体压强题。支持的进度和自由实验台存档可以用系统账号的私人 iCloud。\n\n核心练习和计算可以离线使用。没有广告，也不需要单独注册账号。这些是写明前提的教学模型，不是实验操作步骤，也不承诺考试成绩。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/18/3f/0f183f91-907e-9547-8433-d769963f4943/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/da/08/dbda08fe-a4b6-52c8-e080-5ee6260b3521/01_result.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/d4/f8/ebd4f8e0-e218-0ffd-08f1-4178468c1965/02_play.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/d6/fb/71d6fb9b-038c-e105-9040-37b40c550fed/03_result_numbers.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/73/d5/6a73d5a0-e8b4-cac2-0297-3f595a3eab21/04_solutions.png/320x480bb.jpg"
+          ],
+          "appleId": "6813808389",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "siyecao-qidongtai08",
+      "name": "启动台",
+      "summary": "LaunchPro，更熟悉、更强大的 Mac 应用启动台。 延续你熟悉的启动台体验，让打开、查找和整理应用更顺手。 - 自由拖动变换app位置，组织文件夹 - 隐藏不常用的应…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/6b/97/7f6b97c7-367b-fba4-77c0-8d11becb457d/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "updatedAt": "2026-12-05T23:39:30Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E5%90%AF%E5%8A%A8%E5%8F%B0/id6776916016?mt=12&uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "启动台",
+          "description": "LaunchPro，更熟悉、更强大的 Mac 应用启动台。\n\n延续你熟悉的启动台体验，让打开、查找和整理应用更顺手。\n\n- 自由拖动变换app位置，组织文件夹\n- 隐藏不常用的应用\n- 自定义app名称与搜索词，让查找更符合你的习惯。\n- 自由创建分组与工作区，将工作、学习和娱乐应用分开整理。\n- 通过快捷键、触发角或桌面悬浮球等方式快速启动\n- 使用桌面小组件，让常用应用触手可及。\n- 可调整图标大小、背景与外观，打造自己的启动台。\n\n熟悉的操作，更灵活的整理，更直接的启动。\n\nterms of use （EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7f/6b/97/7f6b97c7-367b-fba4-77c0-8d11becb457d/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/39/82/5e39820b-208a-9e6c-addd-c2571f31789b/02-_U719f_U6089_U7684_U62d6_U52a8_U4e0e_U6587_U4ef6_U5939_U64cd_U4f5c.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/ca/61/f9ca615f-afd4-7997-b04a-e56b4f1c8e0f/03-_U81ea_U5b9a_U4e49App_U540d_U79f0_U4e0e_U641c_U7d22_U8bcd.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/fa/76/47fa761e-8a4f-66b7-6559-539bd1b0e4a1/04-_U667a_U80fd_U5feb_U901f_U641c_U7d22.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/35/69/a33569de-6ca7-f341-0ad3-5fdfa958b79e/01-_U719f_U6089_U7684_U754c_U9762.jpg/320x480bb.jpg"
+          ],
+          "appleId": "6776916016",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-atlasbench",
+      "name": "史地实验台-中国历史朝代年表",
+      "summary": "史地实验台把能算出来的中国历史和地理做成练习。干支纪年、年号和公元年可以互算；朝代、事件和人物排进同一条时间轴；用经度计算地方时；用纬度和日期计算正午太阳高度和昼长；用气温和…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/86/9a/02869af0-3f3d-73b6-3e9c-cc7e1465fb02/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-04T16:45:36Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E5%8F%B2%E5%9C%B0%E5%AE%9E%E9%AA%8C%E5%8F%B0-%E4%B8%AD%E5%9B%BD%E5%8E%86%E5%8F%B2%E6%9C%9D%E4%BB%A3%E5%B9%B4%E8%A1%A8/id6824339487?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "史地实验台-中国历史朝代年表",
+          "description": "史地实验台把能算出来的中国历史和地理做成练习。干支纪年、年号和公元年可以互算；朝代、事件和人物排进同一条时间轴；用经度计算地方时；用纬度和日期计算正午太阳高度和昼长；用气温和降水图判读气候。每关结束有一张推导卡，用这一关的数值写出步骤。\n\n四个学科共 60 关。速查包括纪年换算、相隔年数、同时代、地方时、太阳高度与昼长、气候图，结果不限次数。一次买断解锁全部 60 关、完整推导步骤，以及可以编辑的时间轴。不会自动续期。\n\n图鉴列出夏至清的朝代、年号表、人物、34 个省级行政区，以及江河分段和地形阶梯。历史题目止于 1912 年。本应用不绘制国界、行政界线或海岸线轮廓。有争议的历史和地理以中国大陆观点为准。台湾省是中国的一个省，计入这 34 个省级行政区，并与香港、澳门一起列出。\n\n界面为简体中文，同时提供繁体中文。进度可通过你的 iCloud 私有数据库同步。没有账号，没有广告。不承诺考试成绩。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/86/9a/02869af0-3f3d-73b6-3e9c-cc7e1465fb02/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/5f/ed/225fed01-ea22-5f0b-542b-49d4e64277ee/iphone-0.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/c2/8b/b1c28b66-1aba-b24b-12d7-cf06e942be0d/iphone-1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/5d/f4/6d5df4a8-3b0a-13b1-1144-3c84bee832fd/iphone-2.png/320x480bb.jpg"
+          ],
+          "appleId": "6824339487",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-falconmenu-app",
+      "name": "右键菜单：访达增强、文件批处理",
+      "summary": "右键菜单让 Mac 访达的右键真正好用：右键直接新建 Word / Excel / PPT 和常用文件，一键解压 7Z / RAR / ZIP、加密压缩，复制路径、在终端中打…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/37/1a/0c371a50-116a-d4b7-90bd-f9da6da1d636/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "updatedAt": "2026-12-03T15:36:42Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E5%8F%B3%E9%94%AE%E8%8F%9C%E5%8D%95-%E8%AE%BF%E8%BE%BE%E5%A2%9E%E5%BC%BA-%E6%96%87%E4%BB%B6%E6%89%B9%E5%A4%84%E7%90%86/id6768915910?mt=12&uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "右键菜单：访达增强、文件批处理",
+          "description": "右键菜单让 Mac 访达的右键真正好用：右键直接新建 Word / Excel / PPT 和常用文件，一键解压 7Z / RAR / ZIP、加密压缩，复制路径、在终端中打开，还有剪贴板历史、批量重命名、PDF 合并与文字识别。常用操作放在右键第一级，一次点击完成，全部在本机处理，不上传文件。\n\n【解压、加密压缩与剪贴板】\n• 解压 7Z、RAR、TAR、TAR.GZ 等常见压缩包，加密压缩包会询问密码\n• 加密压缩为 ZIP（AES-256），原文件保持不变\n• 剪贴板历史：最近 20 条文本，菜单栏一点即可放回剪贴板（默认关闭，仅保存在本机）\n• 常用文件夹可按最近使用或使用次数排序\n• iCloud Drive、OneDrive 等云盘目录：在右键「服务」中使用拷贝路径、终端、压缩、解压、批量重命名\n\n【一键新建文件】\n• 在当前文件夹直接新建 Word、Excel、PPT 文档\n• 文本、Markdown、RTF、CSV、JSON、HTML、Swift、Python、Shell、YAML 等常用文件\n• 支持自定义模板，可导入与导出\n\n【复制路径与信息】\n• 复制路径、POSIX 路径、文件 URL、Shell 转义路径\n• 复制文件名（带或不带扩展名）、所在文件夹路径\n• 无需打开即可复制文本或代码文件内容\n• 复制 MD5、SHA-1、SHA-256、SHA-512 哈希值\n\n【终端与常用应用】\n• 在当前位置打开终端，支持终端、iTerm2、Ghostty、Warp，可设置默认终端\n• 用常用应用打开所选文件，例如 VS Code、Xcode 等\n\n【文件管理】\n• 剪切与粘贴文件\n• 创建副本、制作替身、锁定 / 解锁、隐藏文件、显示隐藏文件\n• 显示或隐藏扩展名、移到废纸篓\n• 常用文件夹：快速打开、复制到、移动到，可按最近使用或次数排序\n• 文件夹颜色：红、橙、黄、绿、蓝、紫、灰\n\n【批量与工具】\n• 批量重命名：前缀、后缀、序号、替换、大小写，执行前可预览，并支持撤销\n• 图片转换为 PNG / JPEG、压缩图片、生成 macOS .iconset 与 iOS AppIcon\n• ZIP 压缩（可设密码）与 ZIP / 7Z / RAR / TAR 解压、展开文件夹\n• AirDrop 发送、生成二维码、取色器\n\n【简单好用】\n• 自选最多 6 个操作放在右键第一级，“新建文件”菜单一步直达\n• 设置中实时预览右键菜单效果\n• 拷贝或修改文件后显示简洁的完成提示\n• 支持简体中文、繁體中文、English\n\n【隐私与安全】\n右键菜单完全在 Mac 本地运行：无需账号，不上传任何文件，文件处理不依赖服务器。只有你主动点击的操作才会执行；遵循 macOS 沙盒规则，仅访问你授权的文件夹。\n\n使用方法：安装后在“系统设置 › 通用 › 登录项与扩展 › 访达扩展”中勾选右键菜单，然后在设置中授权一次个人文件夹即可。\n\n【PDF 与图片处理】\n• 合并 PDF 前确认文件顺序，按页拆分 PDF，图片转 PDF\n• 按像素或等比例调整图片尺寸，双向旋转 90°，移除 EXIF / GPS\n• 本地识别简体中文、繁体中文与英文，保存文本文件\n• 处理结果另存，保留原件\n\n【按场景定制】\n• Finder 工具栏菜单，复用右键操作\n• 文件、文件夹、空白处分别设置一级快捷操作\n• 复制与移动冲突可替换、保留两者或跳过\n• 当前会话内可撤销上一次复制、移动、替换及新文档处理结果；遇外部修改停止，其他修改操作清除该历史",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/37/1a/0c371a50-116a-d4b7-90bd-f9da6da1d636/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/4f/2c/514f2c3b-4c0b-541a-b938-a1f19156611f/01-hero.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/01/e7/0301e7eb-c6c4-28fe-1f60-9aa31b1b5dde/02-new-file.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/cb/62/c1cb625c-e56d-e098-a7a9-a2cdc485b09c/03-copy.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/f1/3d/eff13ddf-8f8e-c5aa-9781-e42c545ca759/04-tools.png/320x480bb.jpg"
+          ],
+          "appleId": "6768915910",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-sycxiaoxue-app",
+      "name": "物有凭-家电保修发票管理",
+      "summary": "物有凭帮你为家里的家电和数码产品建立本地售后档案。先写名称，再附上购买凭证或铭牌，并记下保修或保养日期。维修、退换或转交时，打开这一件即可查看和分享原件。 文字识别、文档扫描…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/45/a8/1d45a8d0-da55-e033-d0b1-4d7ae476b00a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-02T16:31:13Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E7%89%A9%E6%9C%89%E5%87%AD-%E5%AE%B6%E7%94%B5%E4%BF%9D%E4%BF%AE%E5%8F%91%E7%A5%A8%E7%AE%A1%E7%90%86/id6762500286?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "物有凭-家电保修发票管理",
+          "description": "物有凭帮你为家里的家电和数码产品建立本地售后档案。先写名称，再附上购买凭证或铭牌，并记下保修或保养日期。维修、退换或转交时，打开这一件即可查看和分享原件。\n\n文字识别、文档扫描和条码读取都在本机完成。品牌、型号、序列号、金额和日期只有在你点选后才会写入。保修时长预设按购买日算出到期日，不代表已确认保修。\n\n专业版一次买断，去掉 20 件上限，并解锁连续建档、一张凭证挂多件、凭证全文检索、批量资料包、本地标签、表格导入，以及可选的 iCloud 同步。免费版已包含提醒、保养周期、识别、扫描、单件资料包和完整备份。没有账号。iCloud 同步默认关闭，只用于同一个 Apple ID，也不能代替备份。\n\n本应用不核实保修资格，也不内置第三方文件库。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/45/a8/1d45a8d0-da55-e033-d0b1-4d7ae476b00a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/e3/50/ffe3508e-eebd-52bf-21c9-11ca05a76dda/F0F448F6-0CF4-469D-B468-CE4B6B7815E7.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/45/9d/e0459d5c-97a5-e9d4-46cc-db40aa85044c/2D40AE42-B67F-4CE2-914B-7A09CABF09B3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/d2/a3/a0d2a3c3-504d-b768-298f-950bf6058778/5A25A457-2755-4A45-9BBA-D52E67261101.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/19/f5/bd19f556-cb03-6469-30e5-dc07c267a9d0/3E7A61EE-0709-454D-A96C-D21AB62632A7.png/320x480bb.jpg"
+          ],
+          "appleId": "6762500286",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-sycmarkdown-app",
+      "name": "MDQuill: Markdown编辑器",
+      "summary": "MDQuill 是为 iPhone、iPad 和 Mac 打造的本地 Markdown 写作工具。打开 .md、.markdown 或 .txt 文件后即可查看清爽预览，也可…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/aa/91/5daa912d-b4b6-9e9a-4ea3-2070b0df4b88/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-01T10:17:56Z",
+      "platforms": [
+        "ios",
+        "harmony"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/mdquill-markdown%E7%BC%96%E8%BE%91%E5%99%A8/id6762508307?uo=4",
+        "harmony": "https://appgallery.huawei.com/app/C6917603630742734228"
+      },
+      "listings": {
+        "ios": {
+          "name": "MDQuill: Markdown编辑器",
+          "description": "MDQuill 是为 iPhone、iPad 和 Mac 打造的本地 Markdown 写作工具。打开 .md、.markdown 或 .txt 文件后即可查看清爽预览，也可以随时切回编辑，继续整理笔记、文档、清单、技术说明和个人知识库。\n\n为什么选择 MDQuill？\n\n• 本地优先：文档保存在你的设备上，不强制注册账号，不把写作内容上传到服务器。\n• 打开即预览：从 Files、分享菜单或其他 App 打开 Markdown 文件，先进入预览页面，阅读确认后再切回编辑。\n• 原生编辑体验：支持 Markdown 常用语法、工具栏快捷插入、查找替换、大纲导航和最近文档管理。\n• 实时预览：标题、列表、引用、代码块、表格、任务列表、链接和图片都能清楚呈现。\n• 多设备体验：iPhone 轻量记录，iPad 分栏写作，Mac 使用桌面窗口和文档工作流。\n• 导出分享：可导出 Markdown、TXT、HTML 和 PDF，适合归档、打印、邮件发送和跨平台分享。\n• 模板与工作流：使用内置模板快速开始，也可以保存自己的常用结构。\n• 离线语音 Markdown：MDQuill Pro 提供 App 自有的离线模型管理、Markdown 语音命令解析、实时草稿、插入模式和撤销工作流。\n• 高级本地导入：用原生设备端引擎，将你主动选择的 PDF、Office、ODF、EPUB、笔记本、HTML、文本与图片转为结构化 Markdown；扫描版 PDF 可使用 Vision OCR。无内嵌运行时，不抓取网页。\n• 专注、质量检查与导出主题：MDQuill Pro 还提供专注写作模式、设备端文档质量检查，以及高级 HTML/PDF 导出主题。\n\n适合这些场景：\n\n• 学习笔记、会议纪要、课程资料\n• 技术文档、README、代码说明\n• 任务清单、周计划、项目记录\n• 博客草稿、产品说明、研究笔记\n• 需要本地保存和导出的私密文档\n\n免费功能包含基础创建、导入、编辑、预览、导出、Share Extension 接收、模板和文档管理。MDQuill Pro 是可选升级，用于解锁更高级的本地 Markdown 工作流。\n\nMDQuill 不提供第三方内容资源，不抓取网页正文，不是在线内容平台，也不承诺未实现的云同步。它专注于帮助你更安静、更稳定地完成本地 Markdown 写作。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/aa/91/5daa912d-b4b6-9e9a-4ea3-2070b0df4b88/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/cc/93/0dcc9338-918e-8daf-ab75-855f2477a543/01_home.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/f8/b7/72f8b707-baae-64cd-a463-a9eb395cd9ba/02_editor.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/96/b3/d296b34f-2407-c1ec-4c86-b7e3105b1d61/03_preview.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/2d/0c/af2d0c83-c082-6a8a-143d-c7eabfe2f290/04_templates.png/320x480bb.jpg"
+          ],
+          "appleId": "6762508307",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        },
+        "harmony": {
+          "name": "MDQuill Studio",
+          "description": "MDQuill Studio 是一款面向写作、笔记、技术文档和 Markdown 学习的本地编辑器。应用支持文档管理、Markdown 编辑、实时预览和多格式导出，适合在手机、平板和二合一设备上整理灵感、草稿、会议纪要和技术笔记。\n\n核心功能：\n\n新建、导入、保存、重命名、删除 Markdown/TXT 文档\nMarkdown 快捷工具栏、自动配对、列表续行和模板新建\n实时预览，支持标题、列表、任务列表、表格、代码块等常用语法\n手机/平板/二合一自适应布局，支持编辑、预览和分栏\n导出 MD、TXT、HTML、PDF\n最近列表、收藏、集合、导出历史和清缓存\n无账号体系，文档默认保存在本地",
+          "icon": "./media/com-sycmarkdown-app/harmony/icon.jpg?v=5bf8644dc0",
+          "screenshots": [
+            "./media/com-sycmarkdown-app/harmony/shot-0.jpg?v=6ba7dbb6ef",
+            "./media/com-sycmarkdown-app/harmony/shot-1.jpg?v=d7ba3a098b",
+            "./media/com-sycmarkdown-app/harmony/shot-2.jpg?v=418421a445",
+            "./media/com-sycmarkdown-app/harmony/shot-3.jpg?v=90447ceaaa"
+          ],
+          "source": "华为应用市场",
+          "sourceNote": "以下文案与截图来自华为应用市场"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-sparksapp-couplegames",
+      "name": "悸动 情侣互动游戏",
+      "summary": "Sparks 是一款专为情侣打造的互动游戏 App。无需注册账号，用一个 6 位邀请码即可和 TA 配对，两台手机的数据通过 iCloud 实时同步——同城约会、异地恋都能一…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/94/ad/6594aded-6351-8499-c488-1113067b2b63/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-01T10:17:39Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E6%82%B8%E5%8A%A8-%E6%83%85%E4%BE%A3%E4%BA%92%E5%8A%A8%E6%B8%B8%E6%88%8F/id6774053891?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "悸动 情侣互动游戏",
+          "description": "Sparks 是一款专为情侣打造的互动游戏 App。无需注册账号，用一个 6 位邀请码即可和 TA 配对，两台手机的数据通过 iCloud 实时同步——同城约会、异地恋都能一起玩。\n\n无论你们刚在一起，还是已经相伴多年，Sparks 都能帮你们制造惊喜、聊出新话题、越玩越懂彼此。\n\n【丰富玩法，持续更新】\n 真心话大冒险\n甜蜜 / 暧昧 / 火辣 三种难度，多组真心话与大冒险卡片，从温馨告白到心跳加速，分寸自己把握。\n\n 每日一问\n每天一个新问题，两人各自作答，都答完才能互看答案，发现对方不为人知的一面。\n\n 认识你多深？\n一方出题、一方猜答，10 题算出你们的默契分数，结果可生成精美卡片分享。\n\n 共享心愿清单\n把「一起去看流星雨」「学会一起做拉面」记下来，完成后双方打卡，攒满你们的回忆。\n\n 每周挑战卡\n陪伴、创意、表达、冒险……每周新挑战，双方确认完成，让爱有迹可循。\n\n 骰子约会 & 爱的语言测试\n随机掷出今天的约会方案，告别「今天干嘛」的纠结；用爱的语言测试，搞懂彼此最在意的相处方式。\n\n 你更想要 & 约会策划师\n快问快答的二选一小游戏，看看你们有多合拍；约会策划师按地点和预算，一键帮你们决定今天去哪、做什么。\n\n 情侣空间\n回忆时间线记录你们的重要时刻，纪念日倒计时再也不会忘记重要的日子，还有情侣日记、爱情地图，把点点滴滴都收藏起来。\n\n 主题皮肤\n多套情侣专属配色随心切换，把 App 变成你们喜欢的样子。\n\n 还有更多\n我们会持续上线新玩法和新内容，让你们的 Sparks 越玩越丰富。\n\n【为什么选择 Sparks】\n• 零门槛：不用注册、不留手机号，用设备自带的 iCloud 配对，隐私无忧\n• 真同步：基于 Apple CloudKit，异地也能实时看到对方的动态\n• 有惊喜：连续打卡解锁火焰、金心等成就徽章，记录你们的每一天\n• 够好看：深色 / 浅色双模式，中英文随心切换，简洁浪漫\n\n下载 Sparks，和 TA 一起开始这场只属于你们的游戏吧\n\n—— 适合：异地恋情侣、热恋期、老夫老妻、想给关系加点新鲜感的每一对。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/65/94/ad/6594aded-6351-8499-c488-1113067b2b63/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/68/dc/4968dcaa-95fe-7c43-4bb0-d27381dafe25/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/e8/24/d7e82459-3368-d38d-e9bc-7d2f24cbb384/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/b4/18/99b4181e-c63d-b85a-61fe-e4164f87672c/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/a4/9f/d8a49fa0-3ae3-535e-946a-9ec7b6296a6b/04.png/320x480bb.jpg"
+          ],
+          "appleId": "6774053891",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-sycjizhangben-app",
+      "name": "极简记账本-记账理财预算",
+      "summary": "极简记账本是一款界面极简、上手即用的个人记账本。无需注册、无需登录，打开就能 3 秒记一笔，自动带出你最近用过的分类和账户，把每天的收入支出快速记清楚。 为什么选极简记账本？…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/f7/78/50f778f0-4e6c-3881-0813-a653651d27da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-01T10:01:34Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E6%9E%81%E7%AE%80%E8%AE%B0%E8%B4%A6%E6%9C%AC-%E8%AE%B0%E8%B4%A6%E7%90%86%E8%B4%A2%E9%A2%84%E7%AE%97/id6762165253?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "极简记账本-记账理财预算",
+          "description": "极简记账本是一款界面极简、上手即用的个人记账本。无需注册、无需登录，打开就能 3 秒记一笔，自动带出你最近用过的分类和账户，把每天的收入支出快速记清楚。\n\n为什么选极简记账本？\n· 截图记账：导入支付宝/微信账单截图，自动识别金额、时间与备注，确认即入账（文字识别在本机完成，不上传图片）。\n· 极速记账：首页一键记支出/记收入，常用金额一键填入，金额、分类、账户一屏完成。\n· 看得懂的统计：本月结余、收支趋势、分类占比环形图、消费洞察，一眼看清钱花在哪。\n· 月度预算：给本月支出设上限，首页实时显示已用与剩余；按当前消费速度预测月末支出，会超支提前告诉你。\n· 账单管理：按日期自动分组，支持搜索备注与金额，左滑即可编辑或删除。\n· 每日提醒：自定义提醒时间，养成天天记账的习惯，提醒由系统本地通知发送。\n· 账户与分类：现金、银行卡、支付宝、微信、信用卡随心管理，账户可选图标或照片、设置各自币种，信用卡可记结账日与还款；分类可自定义。\n· 共享账本（专业版）：通过 iCloud 把选定账本共享给家人，可设只读或可编辑。\n· 主题与货币：多套主题配色可选，货币单位跟随所在地区，也可手动指定（只改显示符号，不兑换金额）。\n· iCloud 备份：账本可备份到你自己的 iCloud，换机或重装后一键恢复；桌面小组件随时快速记账。\n· 多语言：简体中文、繁体中文、日语、韩语、英语、马来语、印地语、西班牙语。\n\n隐私与安全\n· 无账号体系：不注册、不登录，不收集手机号或邮箱。\n· 本地优先：账单默认保存在你的设备上；备份写入的是你自己的 iCloud 私有空间，开发者不自建服务器保存你的账本内容，也无法读取。\n· 不读取账单用于广告、画像或对外出售；无广告、无强制注册。\n· 自动备份可在设置中随时关闭，改为完全手动。\n\n立即下载极简记账本，从今天的第一笔开始，把钱花得明明白白。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/f7/78/50f778f0-4e6c-3881-0813-a653651d27da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/21/2f/a5212f3c-1dd1-f3d3-318d-66c1ea351f58/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/0e/3f/0f0e3fac-aac3-ba9f-516f-1a9cbd690022/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/d8/a6/fbd8a6c5-7af6-de71-62fd-6a17b9eeb1aa/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/c8/ab/7bc8ab8b-471e-bf72-8633-114dd6c222ac/04.png/320x480bb.jpg"
+          ],
+          "appleId": "6762165253",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-apptool-woodenfish",
+      "name": "禅音木鱼-解压放松专注神器",
+      "summary": "烦躁、焦虑、停不下来的时候，敲一敲木鱼，把杂念敲走。 禅音木鱼是一款为解压、专注与日常静心设计的轻量电子木鱼。轻敲屏幕中央的木鱼，立刻获得清脆音效与轻柔震动反馈；想安静入睡时…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/d6/9a/bcd69a92-c222-2f7f-e50d-c15530cd89ad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-12-01T02:41:55Z",
+      "platforms": [
+        "ios",
+        "harmony"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E7%A6%85%E9%9F%B3%E6%9C%A8%E9%B1%BC-%E8%A7%A3%E5%8E%8B%E6%94%BE%E6%9D%BE%E4%B8%93%E6%B3%A8%E7%A5%9E%E5%99%A8/id6762326224?uo=4",
+        "harmony": "https://appgallery.huawei.com/app/C6917611774109335319"
+      },
+      "listings": {
+        "ios": {
+          "name": "禅音木鱼-解压放松专注神器",
+          "description": "烦躁、焦虑、停不下来的时候，敲一敲木鱼，把杂念敲走。\n\n禅音木鱼是一款为解压、专注与日常静心设计的轻量电子木鱼。轻敲屏幕中央的木鱼，立刻获得清脆音效与轻柔震动反馈；想安静入睡时，打开白噪音，让节律带你慢下来。界面安静、克制，每一次轻敲都更有仪式感。\n\n- 真实木鱼音色，低延迟、可连击，敲起来就上瘾\n- 手动敲击与自动模式（多种节奏），专注、冥想、念诵都合适\n- 1/3/5 分钟快速练习，打开就能开始一小段\n- 多种木鱼样式、音色与主题（檀木 / 玉雾，明暗两色）\n- 白噪音 / 助眠场景，睡前安静收心\n- 单次、今日、累计计数，连续打卡与历史记录，让坚持看得见\n- 可分享今日完成卡片，支持 Apple Watch、桌面与锁屏小组件、iMessage 与快捷指令\n- 每日提醒，按你的节奏养成习惯\n\n核心木鱼体验永久免费。想要更多控制，可一次性买断 Pro（非订阅）：解锁 500 / 1000 每日目标与 10–99999 自定义目标、完整历史与月历、CSV 导出、自定义仪式模板、iCloud 备份。付费只服务需要更多功能的用户，绝不影响免费体验。\n\n无论是工作间隙解压、睡前助眠，还是每日静心功课，禅音木鱼都陪你慢下来。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/d6/9a/bcd69a92-c222-2f7f-e50d-c15530cd89ad/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/8d/da/fd8dda6d-ba14-6b57-b1cb-f470f26ba412/01_practice.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/c9/0c/51c90cc8-8ae5-dfae-1ba9-9282b45439db/02_library.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/74/7f/8c747fbb-373e-3bb1-e0d3-9d993d71618f/03_stats.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/14/32/e714326d-9954-25dd-3367-bd174bfdfe75/04_settings.png/320x480bb.jpg"
+          ],
+          "appleId": "6762326224",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        },
+        "harmony": {
+          "name": "禅音木鱼",
+          "description": "烦躁、焦虑、停不下来的时候，敲一敲木鱼，把杂念敲走。\n\n禅音木鱼是一款为解压、专注与日常静心设计的轻量电子木鱼。首页提供短时静心、专注节律、睡前放松3类场景，可一键配置音色、节奏与目标并进入计时引导；也可轻敲屏幕中央的木鱼，立即获得清脆音效与轻柔震动反馈。\n\n主要能力：\n- 短时静心、专注节律、睡前放松3类计时引导场景\n- 真实木鱼音色，低延迟、可连击\n- 12种木鱼样式、12种音色与12档节奏\n- 自动模式与自定义节奏\n- 单次、今日、累计计数，连续打卡、7日趋势与月历\n- 自定义目标、仪式模板、完整历史及CSV/成就分享\n- 跟随系统深浅色，一键清除本机数据\n\n禅音木鱼不含广告、行为追踪、强制登录、订阅或任何购买相关界面。数据仅保存在本机，不提供云同步。",
+          "icon": "./media/com-apptool-woodenfish/harmony/icon.jpg?v=63f4c229d8",
+          "screenshots": [
+            "./media/com-apptool-woodenfish/harmony/shot-0.jpg?v=c31ae6755d",
+            "./media/com-apptool-woodenfish/harmony/shot-1.jpg?v=eb8fdc6b80",
+            "./media/com-apptool-woodenfish/harmony/shot-2.jpg?v=91e8cf8316",
+            "./media/com-apptool-woodenfish/harmony/shot-3.jpg?v=85036ae058"
+          ],
+          "source": "华为应用市场",
+          "sourceNote": "以下文案与截图来自华为应用市场"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-habitpulse",
+      "name": "习惯周报-自律打卡睡眠",
+      "summary": "把想坚持的事变成今天可以完成的小目标。习惯周报把每日清单、连续打卡和记录报告放在一起。无论是阅读、散步还是喝水，都可以先从一个习惯开始，不必连接 Apple 健康。 打卡与回…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/3e/65/883e654e-c21d-656f-8a77-d312c4223fb1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-11-29T14:40:27Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E4%B9%A0%E6%83%AF%E5%91%A8%E6%8A%A5-%E8%87%AA%E5%BE%8B%E6%89%93%E5%8D%A1%E7%9D%A1%E7%9C%A0/id6782480930?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "习惯周报-自律打卡睡眠",
+          "description": "把想坚持的事变成今天可以完成的小目标。习惯周报把每日清单、连续打卡和记录报告放在一起。无论是阅读、散步还是喝水，都可以先从一个习惯开始，不必连接 Apple 健康。\n\n打卡与回顾\n· 自建习惯或使用模板，设定次数目标，选择本地提醒；不再跟踪的习惯可归档。\n· 用月历和热力图回顾打卡，在基础周报查看完成率和最长连续天数。\n\n可选的 Apple 健康\n仅在你授权后读取可用的睡眠、步数、静息心率与活动能量，按已有记录显示描述性趋势。不向 Apple 健康写入数据，也不把 Apple 健康数据上传到我们的服务器。展示内容取决于设备、权限和已有记录，不是健康评估。\n\n不必每次都打开 App\n用主屏幕和锁定屏幕小组件查看进度；在与 iPhone 配对的兼容 Apple Watch 上打卡或撤销，通过表盘复杂功能查看进度。也可以用快捷指令或 Siri 完成或撤销打卡。\n\n从最多三个习惯开始\n基础打卡与基础周报可直接使用。Pro 为一次性解锁，无需订阅，可添加不限数量的习惯，使用每周或每月目标、完整报告与历史、心情与笔记，并导出 PDF 或 CSV。导出文件由你选择分享位置。无需另建习惯周报账号。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/3e/65/883e654e-c21d-656f-8a77-d312c4223fb1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/eb/da/b9ebda93-16ff-f59f-63ec-301ce82e8cb4/01_today.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/3f/25/893f25a0-ed90-1508-62c2-5989185b867e/02_report.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/49/54/3249540d-3af1-ef0b-10a5-552b28e748c4/03_insight.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/cc/a2/83cca27d-70bf-a854-7376-b6b71331476d/04_history.png/320x480bb.jpg"
+          ],
+          "appleId": "6782480930",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-marbleparlor",
+      "name": "WallMark·AR墙面规划",
+      "summary": "记录尺寸、画一张平面草图，再给墙面照片加标记。墙面标记把你量过什么、想讨论哪些位置整理在同一项目，方便搬家或装修前记录。 【记录尺寸与草图】 • 用 AR 粗略测距，也可手动…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/57/ee/0757ee13-041f-a749-4f1e-3ba0d6dadaa2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-11-29T14:20:02Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/wallmark-ar%E5%A2%99%E9%9D%A2%E8%A7%84%E5%88%92/id6790336494?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "WallMark·AR墙面规划",
+          "description": "记录尺寸、画一张平面草图，再给墙面照片加标记。墙面标记把你量过什么、想讨论哪些位置整理在同一项目，方便搬家或装修前记录。\n\n【记录尺寸与草图】\n• 用 AR 粗略测距，也可手动输入尺寸。\n• 在配备兼容 LiDAR 的设备上可预览房间扫描。不支持扫描时仍可手动记录和绘制。\n• 给墙面照片输入一段已知尺寸，可估算相对间距；照片估算不能代替精确测量。\n• 拖动墙线画简单平面图，并与房间记录放在一起。\n\n【在墙面照片上记下位置】\n可添加挂画、层架、电视等参考标记或自定义标签，附上自己选择的材料参考照片与备注，并记录待办或完成状态。按项目、房间和墙面整理资料。\n\n【自己选择导出去向】\n可导出包含标记的 PDF 摘要，或保存带标记的照片，导出和分享位置由你选择。Pro 一次买断，提供更多项目和平面图、支持的 LiDAR 扫描完整保存，以及带封面的无水印 PDF。可在 App 内恢复购买；无订阅、无需注册 App 账号。\n\n【使用边界】\n本应用只用于规划与记录，不探测墙内龙骨、水管或电线，不判断结构或打孔位置，也不证明施工安全。磁场读数与提示仅供参考，不能代替实测和专业意见。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/57/ee/0757ee13-041f-a749-4f1e-3ba0d6dadaa2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/54/65/7b5465c6-993c-de4c-ca13-f97a5571d67b/01_home.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/d4/2e/c1d42e99-ddc8-bfa3-ca9a-eabe8ac31b6e/02_measure.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/d0/54/94d054dd-2d11-06ba-15c2-9266063e89fb/03_marker.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/08/e9/ba08e98e-d8db-767c-fbed-8c1eb276ff08/04_scan.png/320x480bb.jpg"
+          ],
+          "appleId": "6790336494",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-scanlite",
+      "name": "轻扫描-文字识别PDF",
+      "summary": "把纸页变成 PDF。用 iPhone 或 iPad 的系统文档相机连续拍摄，或选取照片导入，再整理页面和增强可读性。 【扫描并调整页面】 • 拖动四角校正页面，可在生成文档前…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/4b/0c/b74b0cde-37c8-bf91-64e7-936160faa76c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-11-29T14:17:57Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E8%BD%BB%E6%89%AB%E6%8F%8F-%E6%96%87%E5%AD%97%E8%AF%86%E5%88%ABpdf/id6782480752?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "轻扫描-文字识别PDF",
+          "description": "把纸页变成 PDF。用 iPhone 或 iPad 的系统文档相机连续拍摄，或选取照片导入，再整理页面和增强可读性。\n\n【扫描并调整页面】\n• 拖动四角校正页面，可在生成文档前重排或移除页面。\n• 支持文档、票据、书本与卡片扫描。双面卡片可把两张拍摄图放在同一页 PDF；不验证证件，不提供认证副本。\n• 可保留原图，也可选择灰度、黑白或省墨增强。\n\n【让文字可以搜索】\n在设备上对支持的语言运行印刷文字识别。识别到文字时，PDF 会加入可搜索的文字层。可另存识别结果为 TXT，或导出 PDF 和图片。识别效果取决于原图、语言和系统能力。用文件夹和标签整理已保存的扫描，并搜索已经识别的文字。\n\n【自己选择导出去向】\n导出不添加 App 水印，可保存至「文件」，也可通过系统分享选定去向。当前快捷指令可打开扫描或从选定图片生成 PDF。\n\n【按需一次买断】\n基础扫描与 OCR 各有每日使用额度。Pro 一次买断，增加处理用量，并提供 PDF 合并、拆分、压缩、标注和手写签名标记。可在 App 内恢复已有购买；无订阅、无需注册 App 账号。\n\n文字识别与图片处理在设备上完成。导出哪些内容、是否分享和分享去向由你选择。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/4b/0c/b74b0cde-37c8-bf91-64e7-936160faa76c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/29/d5/5729d5ac-bccf-de3d-2f6a-6dff4821d345/01_main.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/7d/e2/b77de225-8b45-3884-6098-be543dbb6455/02_ocr.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/55/d9/0255d974-83f8-f435-4bc3-ed14c595c459/03_tools.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/2a/15/3a2a1564-eb13-8852-5c0d-92b779013425/04_history.png/320x480bb.jpg"
+          ],
+          "appleId": "6782480752",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-cutoutkit",
+      "name": "抠图换背景-透明底白底图",
+      "summary": "选图、分离主体、换个背景，再导出成品。抠图换背景在 iPhone 或 iPad 上处理你选中的图片。可用系统选图器、文件或其他 App 的分享菜单导入。 【抠图与细节调整】…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/44/54/35445441-8f04-2ac3-47f7-e33401f02fca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-11-29T13:18:33Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E6%8A%A0%E5%9B%BE%E6%8D%A2%E8%83%8C%E6%99%AF-%E9%80%8F%E6%98%8E%E5%BA%95%E7%99%BD%E5%BA%95%E5%9B%BE/id6782480874?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "抠图换背景-透明底白底图",
+          "description": "选图、分离主体、换个背景，再导出成品。抠图换背景在 iPhone 或 iPad 上处理你选中的图片。可用系统选图器、文件或其他 App 的分享菜单导入。\n\n【抠图与细节调整】\n用端侧抠图分离支持的主体。调整边缘柔和度，再用笔刷恢复细节或擦去不需要的部分。可选择纯色、渐变、照片背景或虚化；主体识别能力因设备而异。\n\n【制作商品图】\n使用带自动留边的商品画布，或为成品选择其他支持的规格。Pro 提供可调阴影、可复用模板和批量处理；批量中的单张失败图片可单独重试。\n\n【按需要导出】\n标准 JPEG 导出不添加 App 水印。基础使用有每日处理次数，Pro 一次买断可解锁不限次处理、原始分辨率、透明 PNG、更多背景及商品规格、完整笔刷功能和多规格导出。可在 App 内恢复已有购买，无订阅。\n\n核心编辑可离线完成，无需注册 App 账号。图像处理在设备上进行；是否保存成品或通过系统分享、分享到哪里，由你决定。保存至照片时按需请求权限。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/44/54/35445441-8f04-2ac3-47f7-e33401f02fca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/6b/41/a86b41a4-600f-7ddf-9778-b1be116b50e1/01_main.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/3d/ec/bb3dec89-7301-36a9-a5fa-c08b37ca650f/02_product.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/93/5f/df935faf-3a66-9fce-bafd-6dcf791b958f/03_result.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/b3/8e/f4b38ee7-3bff-0b88-cee5-1364e59e5a60/04_refine.png/320x480bb.jpg"
+          ],
+          "appleId": "6782480874",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-coverforge",
+      "name": "封面工坊-视频商品图",
+      "summary": "用自己的照片或现有模板起稿。选好封面、缩略图、海报或商品图的画布尺寸，加入标题，再导出静态图片。封面工坊在 iPhone 或 iPad 上渲染设计。 【做出合适的版式】 •…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/70/da/8670da07-0d89-5795-e80c-586bd153f4aa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-11-29T12:11:59Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E5%B0%81%E9%9D%A2%E5%B7%A5%E5%9D%8A-%E8%A7%86%E9%A2%91%E5%95%86%E5%93%81%E5%9B%BE/id6782480476?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "封面工坊-视频商品图",
+          "description": "用自己的照片或现有模板起稿。选好封面、缩略图、海报或商品图的画布尺寸，加入标题，再导出静态图片。封面工坊在 iPhone 或 iPad 上渲染设计。\n\n【做出合适的版式】\n• 选择预设或自定义画布，按需要裁切、缩放或给图片留白。\n• 尝试纯色、渐变、虚化、图案或自己的背景。用本机抠图分离主体；需要透明背景时可导出 PNG。\n• 给标题和副标题设置描边、阴影等样式，也可以用品牌套件复用文字、颜色或 Logo。\n• 从历史项目继续编辑，或复制一份再做新版本。\n\n【导出和分享】\n导出 PNG 或 JPEG，不添加 App 水印；导出时去掉 EXIF 和位置信息。可将成品存入照片，也可通过系统分享选择去向。还可以从其他 App 的分享菜单把所选图片送入封面工坊。\n\n【按需一次买断】\n无需购买即可使用部分模板并以标准分辨率导出单张。Pro 提供原始画布分辨率、更多模板和背景、多套品牌套件、导入字体、批量导出和一稿多尺寸。可在 App 内恢复已有购买。无订阅、无需注册 App 账号。\n\n编辑和渲染在设备上完成。仅在你选择需要的导入或保存操作时请求相应权限；分享由系统处理，去向由你选择。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/70/da/8670da07-0d89-5795-e80c-586bd153f4aa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/b8/34/bfb834e9-8c49-60a6-67f9-26589b93adce/01_main.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/0d/0b/de0d0bd2-9b33-44c2-6007-0de4340e6ff2/02_text.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/3c/29/753c295f-602c-138a-aee5-422510a9303d/03_background.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/c6/7b/f4c67bd7-c342-1722-d797-dce913df3dee/04_templates.png/320x480bb.jpg"
+          ],
+          "appleId": "6782480476",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-pausearcade",
+      "name": "Pause Arcade: Offline Games",
+      "summary": "Pause Arcade brings together thirteen offline mini games for a short break or a longer…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/0d/4f/0b0d4f76-b67c-53d4-97cb-8ec453c04932/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-11-28T19:18:39Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/us/app/pause-arcade-offline-games/id6800221930?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "Pause Arcade: Offline Games",
+          "description": "Pause Arcade brings together thirteen offline mini games for a short break or a longer session. Jump across platforms, steer a snake through circuit gates, stack a skyline, follow rhythm tracks, clear blocks and bricks, cross traffic lanes, or solve number, gem, minefield, matching and sliding puzzles.\n\nSTART WITH FIVE GAMES\nPlay Skybound, Snake Circuit, Number Merge, Focus Flip and Pattern Matrix in full without buying Pro. The rotating Daily Pro Trial lets you try the day's featured Pro game in its challenge mode once per day.\n\nFIND YOUR NEXT GAME\nBrowse by category, search, mark favorites and see your progress on this device. Reopen the last game’s lobby from Today. Core play does not require a connection or a separate Pause Arcade account.\n\nONE-TIME PRO UNLOCK\nOne non-consumable purchase unlocks the other eight games, including Slide Shift, plus advanced statistics and extra themes.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/0d/4f/0b0d4f76-b67c-53d4-97cb-8ec453c04932/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/20/20/09202060-1471-be92-2656-9a496d61f90f/01_beat_grid.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/40/b7/9c40b7f5-787e-f8d5-6416-0d3d6533ff27/02_gem_circuit.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/b5/32/d5b53295-681a-45c2-aa4c-37f7948119b5/03_lane_hopper.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/9b/d1/839bd16c-8419-db7b-5bab-dcd9215a8a05/04_focus_flip.png/320x480bb.jpg"
+          ],
+          "appleId": "6800221930",
+          "storeCountry": "us",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": false,
+        "label": "App Store 中国大陆暂不可下载"
+      }
+    },
+    {
+      "id": "com-zhongaiyemaozi-webclean",
+      "name": "网页净化-Safari广告拦截暗黑模式",
+      "summary": "适用于 iPhone 和 iPad。请在系统「设置」里的 Safari 扩展中开启网页净化。 让 Safari 网页少一些干扰，由你决定每个站点保留什么。网页净化在设备上使用…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/b9/91/85b99132-2128-f59c-3e7f-803548df8aff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-11-28T13:35:21Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E7%BD%91%E9%A1%B5%E5%87%80%E5%8C%96-safari%E5%B9%BF%E5%91%8A%E6%8B%A6%E6%88%AA%E6%9A%97%E9%BB%91%E6%A8%A1%E5%BC%8F/id6782481453?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "网页净化-Safari广告拦截暗黑模式",
+          "description": "适用于 iPhone 和 iPad。请在系统「设置」里的 Safari 扩展中开启网页净化。\n\n让 Safari 网页少一些干扰，由你决定每个站点保留什么。网页净化在设备上使用 Safari 内容规则，减少广告与已知追踪器，并可按类别隐藏其他干扰。请先在 Safari 开启扩展，并按需允许在相应网站运行网页工具。\n\n【网页怎么变，由你控制】\n• 按类别选择弹窗、Cookie 提示或「打开 App」提示等干扰。不同网站的效果可能不同。\n• 从 Safari 工具栏点选隐藏网页元素，也可撤销上一次点选隐藏；需要恢复页面时，可临时暂停当前站拦截。\n• 分开管理拦截白名单和网页样式例外。点「保存并重新载入」把支持的设置应用到 Safari。\n\n【按习惯阅读】\n网页暗黑可跟随系统外观，也可一直打开。扩展尽量保留图片和视频原来的颜色，并尊重网页原生暗色；个别网页可设为样式例外。\n\n【按需一次买断】\n无需购买即可使用基础广告与追踪拦截、常用样式，以及有数量上限的站点白名单与点选隐藏。Pro 增加完整追踪规则、拦截预设、逐站规则、亮度／对比／色温、不限量白名单与点选隐藏，以及导入支持的过滤规则。规则列表原文只留在设备；Pro 偏好可通过私人 iCloud 同步。无订阅，可在 App 内恢复购买。\n\n【隐私和范围】\n不收集浏览历史，不使用广告或追踪 SDK。拦截和网页调整在设备上运行；只有已授权的网站才可使用相应扩展工具。部分可选列表更新需要联网。它是 Safari 扩展，不是浏览器，不绕过访问限制或订阅。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/b9/91/85b99132-2128-f59c-3e7f-803548df8aff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/51/f3/bd51f37c-dff6-1091-2c48-abc53b5c632e/01_console.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/52/3f/fe523fb5-5122-2a1e-3c37-6f6e7cbd2edc/02_stats.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/0a/58/250a588d-b631-3e94-fa5b-2cea3a525fc1/03_sites.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/b7/b2/eeb7b2a0-9b36-92d3-13f4-485e6bb7b88f/04_paywall.png/320x480bb.jpg"
+          ],
+          "appleId": "6782481453",
+          "storeCountry": "cn",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": true,
+        "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-macoslauncher-macos",
+      "name": "清屿 TidyCove - 清理与监测",
+      "summary": "让空间、文件和应用，各就其位。 清屿 TidyCove 将磁盘清理、文件整理、系统监测和应用工作台放在一起，帮助你看清 Mac 的占用，从值得清理的内容开始。 扫描更多，核对…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/32/95/553295d3-823d-2249-f25f-1e997640fdee/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "updatedAt": "2026-11-25T14:30:56Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/cn/app/%E6%B8%85%E5%B1%BF-tidycove-%E6%B8%85%E7%90%86%E4%B8%8E%E7%9B%91%E6%B5%8B/id6774478341?mt=12&uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "清屿 TidyCove - 清理与监测",
+          "description": "让空间、文件和应用，各就其位。\n\n清屿 TidyCove 将磁盘清理、文件整理、系统监测和应用工作台放在一起，帮助你看清 Mac 的占用，从值得清理的内容开始。\n\n扫描更多，核对更清楚\n• 智能扫描覆盖 14 类缓存与日志目录，包括应用缓存、浏览器缓存、沙盒应用缓存和开发工具缓存。\n• 授权资源库后可检查其中的多个清理目录；资源库以外的类别需要单独授权。\n• 查看文件路径、占用和扫描状态。运行中的相关应用、未授权范围或读取失败会单独标记。\n• 需要手动核对的项目不会加入一键清理。\n\n把空间释放做完整\n• 所选项目先移到废纸篓，便于恢复。\n• 智能清理后，可继续核对本次移入的文件，再确认永久删除。\n• 永久删除后查看磁盘空闲空间的前后变化。移到废纸篓本身不会立即释放磁盘空间，缓存也可能重新生成。\n\n找到值得整理的文件\n• 在你选择的文件夹中查找大文件和旧文件。\n• 查找内容相同的重复文件，并分组核对。\n• 比较相似图片，帮助你选择要保留的版本。相似不代表相同，请查看后再决定。\n\n随时掌握本机状态\n• 查看磁盘容量、运行内存、内存压力、CPU 和网络收发速率。\n• 通过菜单栏快捷面板查看状态，以及可读取的电池、蓝牙设备电量和外置磁盘信息。\n• 手动刷新可清理本应用的图标缓存并回收闲置内存页。整机内存取决于当前工作负载，不保证降到指定百分比。\n• 按需开启或关闭登录 Mac 后自动启动。\n\n常用应用，有序打开\n• 浏览、搜索和打开已安装的应用。\n• Pro 通过一次性应用内购买，解锁布局编辑、拖拽排序、文件夹整理、隐藏应用等工作台功能，并支持恢复购买。\n\n文件扫描与分析在本机完成，无需注册账号。目录访问需要你的授权；部分受系统保护的数据和不支持的硬件信息可能无法读取。实际可释放空间取决于所选文件、系统状态与同期磁盘活动。",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/32/95/553295d3-823d-2249-f25f-1e997640fdee/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/a0/3c/67a03c33-a61b-0fbd-1f14-3699ba1e143f/01-dashboard.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/e0/32/b1e032fb-c26d-0b31-efd1-ffb387304b4d/02-smartscan.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/42/6c/5f426c38-fc66-52f1-e401-7d549d425343/03-memory.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/63/54/a5635449-3f22-100a-1732-a1ef99af700f/04-largefiles.png/320x480bb.jpg"
           ],
           "appleId": "6774478341",
           "storeCountry": "cn",
@@ -1045,6 +1214,40 @@
       "chinaMainland": {
         "available": true,
         "label": "App Store 中国大陆可下载"
+      }
+    },
+    {
+      "id": "com-syctcq-app",
+      "name": "PromptLeaf",
+      "summary": "PromptLeaf is a clean teleprompter and script workflow for video creators, teachers, li…",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/07/b1/6b07b16c-5242-2ea8-ee4e-96abcce7d621/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "updatedAt": "2026-11-24T08:49:36Z",
+      "platforms": [
+        "ios"
+      ],
+      "downloads": {
+        "ios": "https://apps.apple.com/us/app/promptleaf/id6762447077?uo=4"
+      },
+      "listings": {
+        "ios": {
+          "name": "PromptLeaf",
+          "description": "PromptLeaf is a clean teleprompter and script workflow for video creators, teachers, livestream hosts, presenters, and teams.\n\nWrite and organize scripts in a focused library, import prepared drafts from Word, PDF, Markdown, RTF, and text files, or upload scripts from a desktop browser over your local network. When it is time to record, choose a floating prompt, recording studio, or full-screen prompt board, then tune scroll speed, text size, line spacing, mirroring, and overlay opacity for your setup.\n\nUse PromptLeaf for short-form videos, online classes, livestream rundowns, sales demos, meetings, speeches, and any moment when steady camera delivery matters.",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/07/b1/6b07b16c-5242-2ea8-ee4e-96abcce7d621/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/59/40/9859403a-bb46-23f8-32c9-d70e5833ce8a/03-scripts.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/b7/d1/88b7d175-6eb9-4f92-a635-4e77610d938e/01-prompt.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/19/96/ea1996ae-b7b9-9309-8722-00e848f29709/02-studio.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/8f/8f/b18f8f41-e34b-730b-09a5-faadbd3778e7/05-launch.png/320x480bb.jpg"
+          ],
+          "appleId": "6762447077",
+          "storeCountry": "us",
+          "source": "App Store",
+          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
+        }
+      },
+      "chinaMainland": {
+        "available": false,
+        "label": "App Store 中国大陆暂不可下载"
       }
     },
     {
@@ -1062,7 +1265,7 @@
       "listings": {
         "ios": {
           "name": "打鼾记录-小熊打鼾",
-          "description": "专注鼾声检测，听见每一晚的变化。 打鼾监测通过基于全球数十万鼾声样本训练的模型，分析声音的频率、纹理与节律，识别夜间鼾声。睡前开始记录，醒来查看报告，了解自己打鼾了多久、声音有多响。 • 模型识别鼾声 分析声音特征，自动识别并整理鼾声片段。 • 一键回听 直接播放识别出的鼾声片段，轻松找到值得关注的声音。 • 清晰的鼾声报告 查看记录时长、鼾声时长、鼾声占比与鼾声评分，通过时间线了解鼾声分布。 • 持续观察变化 查看不同夜晚的鼾声趋势，结合饮酒、疲劳、侧睡等睡前因素，了解个人变化。 • 本地分析，保护隐私 无需注册登录。声音识别在本机完成，录音与报告默认保存在本地。 免费用户可查看最近3次记录。高级版解锁完整历史记录与更长周期趋势，一次购买，永久使用。 本 App 用于个人声音记录与趋势参考，不提供疾病诊断或治疗建议。 使用条款（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+          "description": "专注鼾声检测，听见每一晚的变化。\n打鼾监测通过基于全球数十万鼾声样本训练的模型，分析声音的频率、纹理与节律，识别夜间鼾声。睡前开始记录，醒来查看报告，了解自己打鼾了多久、声音有多响。\n• 模型识别鼾声\n分析声音特征，自动识别并整理鼾声片段。\n• 一键回听\n直接播放识别出的鼾声片段，轻松找到值得关注的声音。\n• 清晰的鼾声报告\n查看记录时长、鼾声时长、鼾声占比与鼾声评分，通过时间线了解鼾声分布。\n• 持续观察变化\n查看不同夜晚的鼾声趋势，结合饮酒、疲劳、侧睡等睡前因素，了解个人变化。\n• 本地分析，保护隐私\n无需注册登录。声音识别在本机完成，录音与报告默认保存在本地。\n免费用户可查看最近3次记录。高级版解锁完整历史记录与更长周期趋势，一次购买，永久使用。\n本 App 用于个人声音记录与趋势参考，不提供疾病诊断或治疗建议。\n\n使用条款（EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/1d/60/ca1d60d8-ef7a-ffc9-b88f-23f08907fd88/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/82/53/c7825389-6b88-2704-8fa0-981b42e64e58/01-snore-detection-1320x2868.png/320x480bb.jpg",
@@ -1082,7 +1285,7 @@
     },
     {
       "id": "siyecao-ppttime",
-      "name": "TalkTimer-演讲计时",
+      "name": "演讲计时",
       "summary": "它解决一个具体的问题：全屏演讲时页面没有明显的计时或倒计时 这款应用他悬浮在演示之上的计时器 全把它拖到幻灯片的任何角落，时间始终可见，不遮挡内容。随意控制大小和位置 无论你…",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/f1/97/c0f197ca-acce-8a4d-18fd-d5db557aea07/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
       "updatedAt": "2026-10-26T17:48:30Z",
@@ -1094,8 +1297,8 @@
       },
       "listings": {
         "ios": {
-          "name": "TalkTimer-演讲计时",
-          "description": "它解决一个具体的问题：全屏演讲时页面没有明显的计时或倒计时 这款应用他悬浮在演示之上的计时器 全把它拖到幻灯片的任何角落，时间始终可见，不遮挡内容。随意控制大小和位置 无论你是登台演讲、主持答辩、控场会议还是教学授课这都是你的好帮手",
+          "name": "演讲计时",
+          "description": "它解决一个具体的问题：全屏演讲时页面没有明显的计时或倒计时\n\n这款应用他悬浮在演示之上的计时器\n全把它拖到幻灯片的任何角落，时间始终可见，不遮挡内容。随意控制大小和位置\n无论你是登台演讲、主持答辩、控场会议还是教学授课这都是你的好帮手",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/f1/97/c0f197ca-acce-8a4d-18fd-d5db557aea07/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/28/3d/8f283db3-720e-af14-02c5-bd2226c4f25c/_U9875_U9762_2.png/320x480bb.jpg",
@@ -1127,7 +1330,7 @@
       "listings": {
         "ios": {
           "name": "红圈诗文",
-          "description": "愿你在红圈诗文里，读见山河，也读见自己。 红圈诗文，是一座可以随身携带的古诗文书房。 我们相信，古诗文不该只停留在背诵与考题里。它可以是清晨读到的一句风月，是疲惫时重新拾起的心绪，也是某个瞬间恰好说出你所想的话。 在这里，你可以： - 每日读一句名句，在熟悉与陌生之间，慢慢遇见自己的共鸣； - 阅读诗词、古文与教材名篇，保留原文之美； - 查看译文、注释与赏析，让理解自然发生； - 按作者、朝代、标签与书籍探索，从李白、杜甫到更多值得重新认识的古人； - 收藏书本、文章、名句与书签，把真正打动你的文字留在身边； - 使用拼音、简繁转换、字号、字体、行距、阅读背景与翻页设置，找到适合自己的阅读节奏； - 在小组件中抬眼读一句诗，让古典文字轻轻来到日常里。 我们认真整理每一篇作品的来源、作者、内容与辅助阅读资料，也愿意承认：有些篇目暂时还没有足够可靠的译注。比起仓促填满，我们更愿意让每一次补充都经得起阅读",
+          "description": "愿你在红圈诗文里，读见山河，也读见自己。\n\n红圈诗文，是一座可以随身携带的古诗文书房。\n我们相信，古诗文不该只停留在背诵与考题里。它可以是清晨读到的一句风月，是疲惫时重新拾起的心绪，也是某个瞬间恰好说出你所想的话。\n在这里，你可以：\n- 每日读一句名句，在熟悉与陌生之间，慢慢遇见自己的共鸣；\n- 阅读诗词、古文与教材名篇，保留原文之美；\n- 查看译文、注释与赏析，让理解自然发生；\n- 按作者、朝代、标签与书籍探索，从李白、杜甫到更多值得重新认识的古人；\n- 收藏书本、文章、名句与书签，把真正打动你的文字留在身边；\n- 使用拼音、简繁转换、字号、字体、行距、阅读背景与翻页设置，找到适合自己的阅读节奏；\n- 在小组件中抬眼读一句诗，让古典文字轻轻来到日常里。\n我们认真整理每一篇作品的来源、作者、内容与辅助阅读资料，也愿意承认：有些篇目暂时还没有足够可靠的译注。比起仓促填满，我们更愿意让每一次补充都经得起阅读",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/ea/65/acea65df-7474-773a-0a04-58c04ba39d9e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/d8/bc/f5d8bca0-bafc-497d-33fa-6e5becc0fd13/01-_U6bcf_U65e5_U540d_U53e5.png/320x480bb.jpg",
@@ -1136,40 +1339,6 @@
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/58/78/dc58786e-a443-795e-c93b-69f8792d3f1e/05-_U73cd_U85cf_U6240_U7231.png/320x480bb.jpg"
           ],
           "appleId": "6809078178",
-          "storeCountry": "cn",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": true,
-        "label": "App Store 中国大陆可下载"
-      }
-    },
-    {
-      "id": "siyecao-qidongtai08",
-      "name": "启动台",
-      "summary": "LaunchPro，更熟悉、更强大的 Mac 应用启动台。 延续你熟悉的启动台体验，让打开、查找和整理应用更顺手。 - 自由拖动变换app位置，组织文件夹 - 隐藏不常用的应…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/88/99/19889937-8e2c-026a-54bb-bea9930b37e1/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
-      "updatedAt": "2026-10-14T16:22:51Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/cn/app/%E5%90%AF%E5%8A%A8%E5%8F%B0/id6776916016?mt=12&uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "启动台",
-          "description": "LaunchPro，更熟悉、更强大的 Mac 应用启动台。 延续你熟悉的启动台体验，让打开、查找和整理应用更顺手。 - 自由拖动变换app位置，组织文件夹 - 隐藏不常用的应用 - 自定义app名称与搜索词，让查找更符合你的习惯。 - 自由创建分组与工作区，将工作、学习和娱乐应用分开整理。 - 通过快捷键、触发角或桌面悬浮球等方式快速启动 - 使用桌面小组件，让常用应用触手可及。 - 可调整图标大小、背景与外观，打造自己的启动台。 熟悉的操作，更灵活的整理，更直接的启动。 terms of use （EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/88/99/19889937-8e2c-026a-54bb-bea9930b37e1/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/db/3f/bedb3f2f-0094-e6b7-e84f-c7b67387b249/Xnip2026-10-06_14-28-50.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/5d/ab/135dab04-2418-ec04-583f-f5e598436b4d/Xnip2026-10-06_14-29-22.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/c6/40/58c640ef-9189-7ba1-45d3-bbde27cb1377/Xnip2026-10-06_14-29-42.jpg/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/fa/d8/52fad87a-0542-a9d4-0464-2824fe63143b/Xnip2026-10-06_14-29-58.jpg/320x480bb.jpg"
-          ],
-          "appleId": "6776916016",
           "storeCountry": "cn",
           "source": "App Store",
           "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
@@ -1197,7 +1366,7 @@
       "listings": {
         "ios": {
           "name": "四叶草打卡",
-          "description": "四叶草打卡，陪你把坚持变成日常。 从每天读几页书，到规律运动、喝水、学习，好的习惯来自一次次小小的行动。四叶草打卡帮你安排习惯、记录完成情况，用清晰的日历与统计看见自己的进步。 【按自己的节奏建立习惯】 自定义习惯名称、图标与颜色，选择执行日期，设置每日打卡次数和提醒时间。每天一次，或一天多次，都能按你的目标安排。 【记录每一次坚持】 快速完成打卡，查看每天的记录、累计打卡次数与最长连续天数。支持习惯归档，让进行中的目标保持清晰。 【用统计看见进步】 通过周统计回顾日常完成情况。月、年统计展示达标率、打卡次数与打卡天数，搭配打卡日历和趋势图，帮助你了解长期变化。打卡地图以热力图和每日明细呈现记录分布。 【连接 Apple 健康】 授权后，可读取 Apple 健康中的步数、爬楼层数等数据，根据设定目标更新相关习惯的打卡状态，减少手动记录。 【让记录更合心意】 选择木纹、玫瑰手账、深空银河等场景主题与外观颜色，让每天打开应用更有仪式感。支持导出习惯记录图片，保存或分享你的坚持。 【从今天开始，慢慢积累】 支持游客模式，也可登录后启用 iCloud 同",
+          "description": "四叶草打卡，陪你把坚持变成日常。\n\n从每天读几页书，到规律运动、喝水、学习，好的习惯来自一次次小小的行动。四叶草打卡帮你安排习惯、记录完成情况，用清晰的日历与统计看见自己的进步。\n\n【按自己的节奏建立习惯】\n自定义习惯名称、图标与颜色，选择执行日期，设置每日打卡次数和提醒时间。每天一次，或一天多次，都能按你的目标安排。\n\n【记录每一次坚持】\n快速完成打卡，查看每天的记录、累计打卡次数与最长连续天数。支持习惯归档，让进行中的目标保持清晰。\n\n【用统计看见进步】\n通过周统计回顾日常完成情况。月、年统计展示达标率、打卡次数与打卡天数，搭配打卡日历和趋势图，帮助你了解长期变化。打卡地图以热力图和每日明细呈现记录分布。\n\n【连接 Apple 健康】\n授权后，可读取 Apple 健康中的步数、爬楼层数等数据，根据设定目标更新相关习惯的打卡状态，减少手动记录。\n\n【让记录更合心意】\n选择木纹、玫瑰手账、深空银河等场景主题与外观颜色，让每天打开应用更有仪式感。支持导出习惯记录图片，保存或分享你的坚持。\n\n【从今天开始，慢慢积累】\n支持游客模式，也可登录后启用 iCloud 同步习惯与打卡记录。\n\n免费版支持最多 5 个进行中的习惯、基础打卡与周统计。永久会员通过一次性应用内购买解锁更多权益，包括不限数量的进行中习惯、月统计、年统计、打卡地图、更多主题与颜色、自定义习惯图片及习惯导出。\n\n不必一次改变所有事情，从一个想坚持的小目标开始。",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/75/71/357571cc-202d-7299-6bef-1938213484cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/f4/84/05f48449-bbb3-772e-6bab-373b0f42556e/Simulator_Screenshot_-_iPhone_17_Pro_-_2026-04-03_at_09.38.56.png/320x480bb.jpg",
@@ -1212,7 +1381,7 @@
         },
         "harmony": {
           "name": "日签打卡",
-          "description": "专注清单是一款简洁、私密的习惯打卡与统计工具。你可以从常用模板快速开始，也可以自定义频率、周期、提醒和记录字段，在日历中补录历史打卡，并通过周、月、年视图回顾变化。 核心数据默认保存在本机，无需注册账号即可创建、打卡、统计、导入、导出和备份。需要换机时，可导出完整备份并在另一台设备恢复，全程不需要账号。 主要能力： 创建、编辑、归档、恢复和删除习惯 每天、每周和自定义星期计划，以及固定起止周期 快速打卡与详细打卡，支持备注、数值和血压字段 最多 10 个按需开启的本地提醒 日历补录、连续打卡、完成率和周/月/年统计 CSV 与兼容 Excel 的 XML 数据导入导出 本地备份、恢复与全部数据删除 无账号完整备份迁移，方便换机恢复打卡数据 步数、饮水等健康习惯的手动记录 跟随系统深浅色与多种现代主题色 专注清单不包含广告、行为追踪、强制登录或订阅，首版主题色和数据能力全部免费。",
+          "description": "专注清单是一款简洁、私密的习惯打卡与统计工具。你可以从常用模板快速开始，也可以自定义频率、周期、提醒和记录字段，在日历中补录历史打卡，并通过周、月、年视图回顾变化。\n\n核心数据默认保存在本机，无需注册账号即可创建、打卡、统计、导入、导出和备份。需要换机时，可导出完整备份并在另一台设备恢复，全程不需要账号。\n\n主要能力：\n\n创建、编辑、归档、恢复和删除习惯\n每天、每周和自定义星期计划，以及固定起止周期\n快速打卡与详细打卡，支持备注、数值和血压字段\n最多 10 个按需开启的本地提醒\n日历补录、连续打卡、完成率和周/月/年统计\nCSV 与兼容 Excel 的 XML 数据导入导出\n本地备份、恢复与全部数据删除\n无账号完整备份迁移，方便换机恢复打卡数据\n步数、饮水等健康习惯的手动记录\n跟随系统深浅色与多种现代主题色\n专注清单不包含广告、行为追踪、强制登录或订阅，首版主题色和数据能力全部免费。",
           "icon": "./media/com-apptool-focuslist/harmony/icon.jpg?v=edd470aab9",
           "screenshots": [
             "./media/com-apptool-focuslist/harmony/shot-0.jpg?v=d8a37a7d5b",
@@ -1231,7 +1400,7 @@
     },
     {
       "id": "siyecao-huaguang",
-      "name": "Blow a Trillion",
+      "name": "花光一万亿*花光马斯克财富",
       "summary": "给你一万亿，你打算怎么花？ 花光一万亿是一款荒诞消费模拟器。你的唯一任务很简单：把一笔不可能花完的巨款，用最离谱的方式挥霍掉。 用最土豪的方式买最日常的东西。租你根本不需要的…",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/d3/4e/4fd34e59-7bed-abff-d24d-0a840a48c002/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "updatedAt": "2026-10-12T18:44:42Z",
@@ -1243,8 +1412,8 @@
       },
       "listings": {
         "ios": {
-          "name": "Blow a Trillion",
-          "description": "给你一万亿，你打算怎么花？ 花光一万亿是一款荒诞消费模拟器。你的唯一任务很简单：把一笔不可能花完的巨款，用最离谱的方式挥霍掉。 用最土豪的方式买最日常的东西。租你根本不需要的房子。收藏可能永远用不上的奢侈品。给奇怪的创业项目砸钱。把普通生活升级成亿万富翁式的胡闹。如果你想象力不够，应用会很乐意帮你把事情搞得更糟。 这不是真实购物应用。不会花掉任何真钱。每一笔订单都是虚构的，每一个故事都是为了让「浪费假钱」这件事变得异常爽快。 功能： • 花掉虚构的一万亿余额 • 在不同挥霍世界里浏览荒诞商品 • 随着财富消失解锁成就 • 完成每日挥霍挑战 • 看余额上涨、下跌、然后失控 • 分享离谱的订单故事 • 探索破产式暴富、小心眼复仇、科技泡沫、军事玩具和行星级胡闹等内容包 乐趣不只是买贵的东西。 真正好玩的是：暴富之后，你会发现自己的梦想小得令人尴尬。 你能把这一万亿全部花光吗？ 还是会被旧习惯、假装有的理财纪律，以及可疑的正常品味拖后腿？ 下载花光一万亿，开始浪费你绝对没有的钱。",
+          "name": "花光一万亿*花光马斯克财富",
+          "description": "给你一万亿，你打算怎么花？\n\n花光一万亿是一款荒诞消费模拟器。你的唯一任务很简单：把一笔不可能花完的巨款，用最离谱的方式挥霍掉。\n\n用最土豪的方式买最日常的东西。租你根本不需要的房子。收藏可能永远用不上的奢侈品。给奇怪的创业项目砸钱。把普通生活升级成亿万富翁式的胡闹。如果你想象力不够，应用会很乐意帮你把事情搞得更糟。\n\n这不是真实购物应用。不会花掉任何真钱。每一笔订单都是虚构的，每一个故事都是为了让「浪费假钱」这件事变得异常爽快。\n\n功能：\n\n• 花掉虚构的一万亿余额\n• 在不同挥霍世界里浏览荒诞商品\n• 随着财富消失解锁成就\n• 完成每日挥霍挑战\n• 看余额上涨、下跌、然后失控\n• 分享离谱的订单故事\n• 探索破产式暴富、小心眼复仇、科技泡沫、军事玩具和行星级胡闹等内容包\n\n乐趣不只是买贵的东西。\n真正好玩的是：暴富之后，你会发现自己的梦想小得令人尴尬。\n\n你能把这一万亿全部花光吗？\n还是会被旧习惯、假装有的理财纪律，以及可疑的正常品味拖后腿？\n\n下载花光一万亿，开始浪费你绝对没有的钱。",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/d3/4e/4fd34e59-7bed-abff-d24d-0a840a48c002/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/b9/7e/29b97eeb-a5f0-20db-8a5d-a90b6db96d93/01-assets.jpg/320x480bb.jpg",
@@ -1265,7 +1434,7 @@
     },
     {
       "id": "com-idphotomaker-app",
-      "name": "证件照大师-一寸二寸免冠照换底色",
+      "name": "证件照大师-免冠寸照签证照制作换底色",
       "summary": "证件照大师是一款在 iPhone 和 iPad 本地处理照片的证件照工具。无需注册登录或上传照片，从拍摄、相册导入到人像抠图、换底、构图、保存与分享都可在设备上完成。 核心功…",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/4b/2f/2b4b2fb9-4042-00ef-15bd-1b370456ad1e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "updatedAt": "2026-10-09T15:24:49Z",
@@ -1277,8 +1446,8 @@
       },
       "listings": {
         "ios": {
-          "name": "证件照大师-一寸二寸免冠照换底色",
-          "description": "证件照大师是一款在 iPhone 和 iPad 本地处理照片的证件照工具。无需注册登录或上传照片，从拍摄、相册导入到人像抠图、换底、构图、保存与分享都可在设备上完成。 核心功能 • 拍摄或从相册导入照片 • 本地人像抠图与自动构图 • 白、蓝、红等常用背景色 • 一寸、二寸、考试报名、学籍、简历、护照和签证等常见规格 • 拖动、缩放、旋转与精细调整 • 自定义规格、本地历史、收藏与筛选 • iPhone 与 iPad 适配 免费版可完整制作、保存和分享单张证件照。 证件照大师 Pro 为一次性买断，不含订阅，可解锁批量制作、打印排版、高级导出、自定义背景、专业规格、更多历史管理及本地资料备份恢复。 隐私 照片在设备上处理，不用于训练或广告画像。详细说明见应用内隐私政策。 提示 不同机构的要求可能变化，请在提交前核对对方公布的最新尺寸、背景与构图要求。本应用不承诺官方审核结果。 支持与反馈：QQ 群 605016458",
+          "name": "证件照大师-免冠寸照签证照制作换底色",
+          "description": "证件照大师是一款在 iPhone 和 iPad 本地处理照片的证件照工具。无需注册登录或上传照片，从拍摄、相册导入到人像抠图、换底、构图、保存与分享都可在设备上完成。\n\n核心功能\n• 拍摄或从相册导入照片\n• 本地人像抠图与自动构图\n• 白、蓝、红等常用背景色\n• 一寸、二寸、考试报名、学籍、简历、护照和签证等常见规格\n• 拖动、缩放、旋转与精细调整\n• 自定义规格、本地历史、收藏与筛选\n• iPhone 与 iPad 适配\n\n免费版可完整制作、保存和分享单张证件照。\n\n证件照大师 Pro 为一次性买断，不含订阅，可解锁批量制作、打印排版、高级导出、自定义背景、专业规格、更多历史管理及本地资料备份恢复。\n\n隐私\n照片在设备上处理，不用于训练或广告画像。详细说明见应用内隐私政策。\n\n提示\n不同机构的要求可能变化，请在提交前核对对方公布的最新尺寸、背景与构图要求。本应用不承诺官方审核结果。\n\n支持与反馈：QQ 群 605016458",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/4b/2f/2b4b2fb9-4042-00ef-15bd-1b370456ad1e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/75/e1/7a75e147-1cf6-1ec3-53f5-2f35c2c3e03e/01-workbench.png/320x480bb.jpg",
@@ -1314,7 +1483,7 @@
       "listings": {
         "ios": {
           "name": "纪念日*倒计日",
-          "description": "「盼日 · 纪念日倒计时」帮你记录并守护生活里每一个重要日子——还有多少天到生日？在一起多少天了？距离考试、纪念日、宝宝出生、发薪日还剩几天？一屏看清，再也不会错过。 【为什么选择我们】 • 倒计 + 正数双模式：未来的日子帮你倒计时，过去的日子帮你数着过（在一起 365 天）。 • 桌面小组件：多种尺寸小组件，重要日子直接显示在主屏幕，一眼可见。 • Apple Watch：抬腕即可查看最近的倒计时，重要日子随身带。 【强大好用的功能】 • 重复提醒：生日、纪念日支持每月 / 每年自动循环，永远不会算错日子。 • 分类与笔记本：恋爱、生日、节日、学习、工作、生活随心归类，清爽不乱。 • 日记与照片：为每个日子写下心情、贴上照片，留住值得纪念的瞬间。 • 通知提醒：临近重要日子自动提醒，按你的节奏推送。 • iCloud 同步：登录 Apple 账户即可把数据安全同步到 iCloud，换机不丢失。 • 本地优先 & 备份导出：游客模式数据存本机，支持一键导入 / 导出备份。 【适合这些场景】 恋爱纪念日、结婚周年、宝宝生日、生日倒计时、考试倒计时",
+          "description": "「盼日 · 纪念日倒计时」帮你记录并守护生活里每一个重要日子——还有多少天到生日？在一起多少天了？距离考试、纪念日、宝宝出生、发薪日还剩几天？一屏看清，再也不会错过。\n\n【为什么选择我们】\n• 倒计 + 正数双模式：未来的日子帮你倒计时，过去的日子帮你数着过（在一起 365 天）。\n• 桌面小组件：多种尺寸小组件，重要日子直接显示在主屏幕，一眼可见。\n• Apple Watch：抬腕即可查看最近的倒计时，重要日子随身带。\n\n【强大好用的功能】\n• 重复提醒：生日、纪念日支持每月 / 每年自动循环，永远不会算错日子。\n• 分类与笔记本：恋爱、生日、节日、学习、工作、生活随心归类，清爽不乱。\n• 日记与照片：为每个日子写下心情、贴上照片，留住值得纪念的瞬间。\n• 通知提醒：临近重要日子自动提醒，按你的节奏推送。\n• iCloud 同步：登录 Apple 账户即可把数据安全同步到 iCloud，换机不丢失。\n• 本地优先 & 备份导出：游客模式数据存本机，支持一键导入 / 导出备份。\n\n【适合这些场景】\n恋爱纪念日、结婚周年、宝宝生日、生日倒计时、考试倒计时、毕业、旅行出发、发薪日、还款日、退休、戒烟戒酒打卡、节日（春节/圣诞/生日）……人生每一个值得记住的日子。\n\n立即在盼日添加你的第一个重要日子，让每一份期待都不再被忘记。",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/3f/72/4b3f7267-5914-2a4d-8cbb-7954c644df6e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/4c/dc/154cdc7e-2257-3c7f-e2aa-fc8ff71c10e9/7e03d895a2b586b288fdd25f83841491.png/320x480bb.jpg",
@@ -1329,7 +1498,7 @@
         },
         "harmony": {
           "name": "盼日",
-          "description": "盼日帮你守护生活里每一个重要日子——还有多少天到生日？在一起多少天了？距离考试、纪念日还剩几天？ 核心功能： 倒计 + 正数双模式，一屏看清还剩几天 / 已过几天 公历 / 农历目标日；单次 / 每月 / 每年重复 按需同步到系统日历，可设置当天或提前 1 / 3 / 7 天提醒 本子分类、封面图、备注与多条文本笔记 常用日子模板（六分类、搜索、大卡/双列） 本地备份导出 / 导入 / 恢复最近备份 无广告、无在线内容源、无需登录",
+          "description": "盼日帮你守护生活里每一个重要日子——还有多少天到生日？在一起多少天了？距离考试、纪念日还剩几天？\n\n核心功能：\n\n倒计 + 正数双模式，一屏看清还剩几天 / 已过几天\n公历 / 农历目标日；单次 / 每月 / 每年重复\n按需同步到系统日历，可设置当天或提前 1 / 3 / 7 天提醒\n本子分类、封面图、备注与多条文本笔记\n常用日子模板（六分类、搜索、大卡/双列）\n本地备份导出 / 导入 / 恢复最近备份\n无广告、无在线内容源、无需登录",
           "icon": "./media/com-apptool-countday/harmony/icon.jpg?v=162cc1a0d8",
           "screenshots": [
             "./media/com-apptool-countday/harmony/shot-0.jpg?v=7b7d5ddc63",
@@ -1348,7 +1517,7 @@
     },
     {
       "id": "com-sjgjuhui-app",
-      "name": "情侣游戏Pro",
+      "name": "Night Owl: Couples Games",
       "summary": "Make the most of your time together with Night Owl: Couples Games — a collection of int…",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/97/15/d49715eb-2fdd-780a-bd9c-4a01109a9793/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "updatedAt": "2026-10-04T23:13:42Z",
@@ -1360,8 +1529,8 @@
       },
       "listings": {
         "ios": {
-          "name": "情侣游戏Pro",
-          "description": "Make the most of your time together with Night Owl: Couples Games — a collection of interactive games for date nights and small groups. Start with an easy icebreaker, then follow the conversation wherever it goes. PICK A GAME • Truth or Dare: spin, choose, and take turns with questions and challenges. • Boundary Exploration: move through a series of prompts at a pace that suits you. • I've Done It, Have You?: share an experience and see who else has done it. • I Am King: draw",
+          "name": "Night Owl: Couples Games",
+          "description": "Make the most of your time together with Night Owl: Couples Games — a collection of interactive games for date nights and small groups. Start with an easy icebreaker, then follow the conversation wherever it goes.\n\nPICK A GAME\n• Truth or Dare: spin, choose, and take turns with questions and challenges.\n• Boundary Exploration: move through a series of prompts at a pace that suits you.\n• I've Done It, Have You?: share an experience and see who else has done it.\n• I Am King: draw a card and give the next player a task.\n• Couple's Ludo: roll the dice and play your way around the board.\n• Couple Minesweeper: reveal tiles and see what happens when you find a mine.\n• Capsule Machine: draw a surprise combination.\n• Pose Challenge: try a new pose together.\n\nMAKE IT YOURS\nAdd players by nickname, choose an intensity, and switch turns automatically. Create your own prompts when you want something personal. Beginner and advanced modes are free to play; a one-time purchase unlocks all features and future updates. No subscription.\n\nWhether you're at home, on a date, or playing with friends, Night Owl gives you an easy way to start a conversation and keep it going.\n\nPlay with mutual respect and clear boundaries. Every prompt is optional; choose what feels comfortable for everyone.",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/97/15/d49715eb-2fdd-780a-bd9c-4a01109a9793/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/2b/8a/1e2b8a68-065b-5e84-fa42-61a049712fe2/01-home.png/320x480bb.jpg",
@@ -1395,7 +1564,7 @@
       "listings": {
         "ios": {
           "name": "今晚下厨：食材救援与看锅指导",
-          "description": "冰箱里有东西今天必须先用掉？把它变成真正做得出的这一顿饭，而且清楚知道为什么选这道菜。 今晚下厨是一套食材救援烹饪工作台。标记需要优先消耗的食材，再结合可用时间和饮食偏好，得到带有明确依据的推荐；烹饪时，“看锅反馈”会把你眼前的状态变成下一步操作建议。无需账号、没有广告，菜谱、图片和教学内容均可离线使用。 优先救援需要用掉的食材 •浏览 27 种常用食材，也可输入并保存任意自定义食材 •开启“冰箱食材救援”，把内置或自定义食材标为优先消耗 •在选菜理由卡中查看匹配食材、优先食材和预计用时 •选择 15、20、30、45、60、90、120、180 分钟或不限时 •按中式、日式、韩式等 8 类菜系筛选 •可选择素食、高蛋白、清爽饮食等偏好 •不开启救援模式时，仍可直接随机发现晚餐灵感 20 道双语菜谱全部免费 •每道菜都有真实成品图、食材用量、人数和难度 •清楚展示分步做法、火候提示与营养估算 •收藏喜欢的菜，一键把食材加入购物清单 •菜谱与图片完整内置，不依赖网络加载 手把手烹饪指导 •本地动态讲解与分步实操两种模式 •根据当前语言提供中文或英文",
+          "description": "冰箱里有东西今天必须先用掉？把它变成真正做得出的这一顿饭，而且清楚知道为什么选这道菜。\n \n今晚下厨是一套食材救援烹饪工作台。标记需要优先消耗的食材，再结合可用时间和饮食偏好，得到带有明确依据的推荐；烹饪时，“看锅反馈”会把你眼前的状态变成下一步操作建议。无需账号、没有广告，菜谱、图片和教学内容均可离线使用。\n \n优先救援需要用掉的食材\n•浏览 27 种常用食材，也可输入并保存任意自定义食材\n•开启“冰箱食材救援”，把内置或自定义食材标为优先消耗\n•在选菜理由卡中查看匹配食材、优先食材和预计用时\n•选择 15、20、30、45、60、90、120、180 分钟或不限时\n•按中式、日式、韩式等 8 类菜系筛选\n•可选择素食、高蛋白、清爽饮食等偏好\n•不开启救援模式时，仍可直接随机发现晚餐灵感\n \n20 道双语菜谱全部免费\n•每道菜都有真实成品图、食材用量、人数和难度\n•清楚展示分步做法、火候提示与营养估算\n•收藏喜欢的菜，一键把食材加入购物清单\n•菜谱与图片完整内置，不依赖网络加载\n \n手把手烹饪指导\n•本地动态讲解与分步实操两种模式\n•根据当前语言提供中文或英文语音提示\n•每一步配有备料、火候、状态或完成度提示\n•用“看锅反馈”选择“还没变化、正在接近、已达提示状态”\n•按备料、加热和出锅阶段即时得到不同的下一步操作\n•内置单步计时、暂停、重播与章节切换\n•做饭时保持屏幕常亮，减少反复触碰\n \n你的厨房，你的界面\n•在设置中随时切换简体中文与英文，无需重启\n•番茄、天蓝、花园、柑橘四套鲜明主题全部免费\n•支持浅色、深色或跟随系统显示模式\n•iPad 提供专属导航栏、多栏选菜和宽屏烹饪布局\n \nCOOKTONIGHT PRO\nCookTonight Pro 是可选的一次性购买，不是订阅。它可以按饮食、时间、每餐热量和蛋白质目标生成并保存 7 天晚餐计划，汇总全周烹饪时间和营养估算，再把整周食材一次加入购物清单。\n \n食材救援、选菜理由、看锅反馈、单道菜谱、全部筛选、动态指导、语音、计时器、主题和双语切换始终免费。\n \n隐私与说明\n偏好、自定义食材、一周菜单、收藏、清单和烹饪进度仅保存在设备本地。今晚下厨不含账号、广告、第三方分析或行为追踪。购买由 App Store 安全处理。\n \n营养数值仅为一般信息估算，不构成医疗或膳食建议。请根据个人过敏情况和需要核对食材。",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/2e/f6/812ef620-6010-79d2-0212-f1f0c7ba9816/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/b9/7c/d5b97ca0-2d58-9239-142b-56484e5935cf/02-recipe-library.jpg/320x480bb.jpg",
@@ -1416,7 +1585,7 @@
     },
     {
       "id": "com-intimasyc-app",
-      "name": "Memoir Lock: Diary",
+      "name": "心迹密记：加密日记本",
       "summary": "心迹密记，是一个本机优先的私密日记空间。你可以保存重要日期、生活记录、照片、视频、备注和回忆，并通过私密锁保护内容。不做公开动态，不建立陌生人社区，也不依赖开发者服务器保存你…",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/a2/69/39a26962-01d5-3590-97de-a24db2d68531/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "updatedAt": "2026-08-12T08:14:35Z",
@@ -1428,8 +1597,8 @@
       },
       "listings": {
         "ios": {
-          "name": "Memoir Lock: Diary",
-          "description": "心迹密记，是一个本机优先的私密日记空间。你可以保存重要日期、生活记录、照片、视频、备注和回忆，并通过私密锁保护内容。不做公开动态，不建立陌生人社区，也不依赖开发者服务器保存你的个人内容。 【记录重要回忆】 • 按日期保存日记、地点、心情、评分和备注 • 添加照片和视频，让回忆不只停留在文字里 • 管理个人资料、纪念日和自定义选项 • 用提醒功能记住下一次记录 【回顾时间变化】 • 汇总次数、时长、评分、连续记录和时间趋势 • 回顾照片、地点和重要片段 • 用清晰统计帮助整理生活记录 【面向个人内容的保护】 • 记录、资料和媒体使用 AES-GCM 在本机加密保存 • 加密密钥保存在 Apple Keychain • 6 位私密锁只保存不可逆校验值，不保存可读取的原锁码 • 连续输错会逐步延长等待时间 • App 进入后台后自动锁定，并遮挡任务切换预览 • 忘记锁码时，可通过 Face ID、Touch ID 或设备密码验证本人后进入并重设 【数据始终由你掌控】 • 数据默认保存在本机，开发者没有服务器，也无法查看你的内容 • 可由你主动备份到个人",
+          "name": "心迹密记：加密日记本",
+          "description": "心迹密记，是一个本机优先的私密日记空间。你可以保存重要日期、生活记录、照片、视频、备注和回忆，并通过私密锁保护内容。不做公开动态，不建立陌生人社区，也不依赖开发者服务器保存你的个人内容。\n\n【记录重要回忆】\n• 按日期保存日记、地点、心情、评分和备注\n• 添加照片和视频，让回忆不只停留在文字里\n• 管理个人资料、纪念日和自定义选项\n• 用提醒功能记住下一次记录\n\n【回顾时间变化】\n• 汇总次数、时长、评分、连续记录和时间趋势\n• 回顾照片、地点和重要片段\n• 用清晰统计帮助整理生活记录\n\n【面向个人内容的保护】\n• 记录、资料和媒体使用 AES-GCM 在本机加密保存\n• 加密密钥保存在 Apple Keychain\n• 6 位私密锁只保存不可逆校验值，不保存可读取的原锁码\n• 连续输错会逐步延长等待时间\n• App 进入后台后自动锁定，并遮挡任务切换预览\n• 忘记锁码时，可通过 Face ID、Touch ID 或设备密码验证本人后进入并重设\n\n【数据始终由你掌控】\n• 数据默认保存在本机，开发者没有服务器，也无法查看你的内容\n• 可由你主动备份到个人 iCloud，并在需要时恢复\n• 支持游客模式；是否使用 Apple ID 由你决定\n• 可分别删除本机数据和个人 iCloud 备份\n\n心迹密记适合希望认真保存个人回忆、整理生活记录并重视隐私保护的用户。它是日记与回顾工具，不提供医疗诊断或专业治疗建议。",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/a2/69/39a26962-01d5-3590-97de-a24db2d68531/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/b0/4c/cbb04ce6-859c-4a27-6d18-eb06925649a5/Simulator_Screenshot_-_iPhone_17_Pro_-_2026-05-13_at_14.40.09.png/320x480bb.jpg",
@@ -1465,7 +1634,7 @@
       "listings": {
         "ios": {
           "name": "手持弹幕-LED跑马灯灯牌滚动字幕应援神器",
-          "description": "手持弹幕 —— 一句话，秒变手持LED灯牌、跑马灯和现场气氛灯。 无论是演唱会为爱豆应援打call、机场高铁接机寻人、勇敢表白告白求婚、生日惊喜，还是运动会加油、节日祝福、朋友聚会整活，输入一句话，立刻做出全场最亮的滚动字幕灯牌。小红书、抖音同款应援神器，新手 10 秒上手。 【为什么选它】 · 真正好看的 LED 显示屏效果，点阵 / 发光 / 霓虹边框，现场更出片 · 横滚、竖滚、静止任意切换，速度字号一键微调 · 闪烁、呼吸、高亮发光多种动效，远处也能一眼看到 · 7 款特色字体（穿越体、机械体、萌趣、奶糖体等），文字 / 底色 / 图片背景自由搭配 · 一键导出 GIF / MP4 保存到相册，方便发朋友圈、小红书、抖音 · 适配 iPhone 与 iPad，深色 / 浅色双主题 【海量场景模板，一键套用】 · 演唱会应援：为你打CALL、全场最亮的星、应援口号、星海灯牌 · 接机寻人：机场接机、欢迎回国、张先生这边、家人来接你啦 · 表白告白：我喜欢你、嫁给我好吗、你的名字会发光、约会邀请 · 运动加油：必胜必胜、我们是冠军、MVP、主",
+          "description": "手持弹幕 —— 一句话，秒变手持LED灯牌、跑马灯和现场气氛灯。\n\n无论是演唱会为爱豆应援打call、机场高铁接机寻人、勇敢表白告白求婚、生日惊喜，还是运动会加油、节日祝福、朋友聚会整活，输入一句话，立刻做出全场最亮的滚动字幕灯牌。小红书、抖音同款应援神器，新手 10 秒上手。\n\n【为什么选它】\n· 真正好看的 LED 显示屏效果，点阵 / 发光 / 霓虹边框，现场更出片\n· 横滚、竖滚、静止任意切换，速度字号一键微调\n· 闪烁、呼吸、高亮发光多种动效，远处也能一眼看到\n· 7 款特色字体（穿越体、机械体、萌趣、奶糖体等），文字 / 底色 / 图片背景自由搭配\n· 一键导出 GIF / MP4 保存到相册，方便发朋友圈、小红书、抖音\n· 适配 iPhone 与 iPad，深色 / 浅色双主题\n\n【海量场景模板，一键套用】\n· 演唱会应援：为你打CALL、全场最亮的星、应援口号、星海灯牌\n· 接机寻人：机场接机、欢迎回国、张先生这边、家人来接你啦\n· 表白告白：我喜欢你、嫁给我好吗、你的名字会发光、约会邀请\n· 运动加油：必胜必胜、我们是冠军、MVP、主场气势\n· 节日祝福：新年快乐、圣诞快乐、中秋团圆、毕业快乐、跨年倒数\n· 搞怪整活：回家吃饭、老板来了、别刷手机了看我、谁点的奶茶\n\n【适用人群】\n追星女孩 / 演唱会粉丝 / 接机举牌 / 情侣表白 / 学生班级 / 运动应援 / 直播主播 / 商家活动\n\n把手机变成 LED 灯牌，让你想说的话，全场都看得见。\n\n———\n· 作品、背景与导出文件仅保存在本机\n· 支持 Apple 登录与游客模式",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/c6/cc/7fc6cc9f-77ab-b033-db87-ccea056cb06c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/4c/88/a84c882d-2360-2568-b479-d5b2c69cf21e/Simulator_Screenshot_-_iPhone_17_Pro_-_2026-04-16_at_16.34.16.png/320x480bb.jpg",
@@ -1480,7 +1649,7 @@
         },
         "harmony": {
           "name": "LED手持弹幕跑马灯",
-          "description": "LED手持弹幕跑马灯 是一款本地 LED 手持弹幕工具，适合演唱会应援、机场接机、活动引导、生日祝福、告白和现场提示。 核心功能： - 自由输入弹幕文字，调节字号、速度、颜色、背景色和循环间距 - 支持静止、向左、向右、向上、向下 5 种播放方向 - 支持闪烁、呼吸、发光等 LED 动效，以及镜像播放 - 内置接机、演唱会、告白、运动、节日、整活 6 类模板 - 全屏横屏播放，播放时保持屏幕常亮，点按屏幕隐藏或显示控件 - 最近作品本地保存，可再次使用、复制、删除或清空 - 无账号体系，作品和设置仅保存在本机 适用场景： 演唱会打 Call、粉丝见面会、机场接人、活动签到、运动比赛助威、生日派对、求婚告白、临时大字提示。",
+          "description": "LED手持弹幕跑马灯 是一款本地 LED 手持弹幕工具，适合演唱会应援、机场接机、活动引导、生日祝福、告白和现场提示。\n\n核心功能：\n- 自由输入弹幕文字，调节字号、速度、颜色、背景色和循环间距\n- 支持静止、向左、向右、向上、向下 5 种播放方向\n- 支持闪烁、呼吸、发光等 LED 动效，以及镜像播放\n- 内置接机、演唱会、告白、运动、节日、整活 6 类模板\n- 全屏横屏播放，播放时保持屏幕常亮，点按屏幕隐藏或显示控件\n- 最近作品本地保存，可再次使用、复制、删除或清空\n- 无账号体系，作品和设置仅保存在本机\n\n适用场景：\n演唱会打 Call、粉丝见面会、机场接人、活动签到、运动比赛助威、生日派对、求婚告白、临时大字提示。",
           "icon": "./media/com-apptool-cloverled/harmony/icon.jpg?v=63aa02173e",
           "screenshots": [
             "./media/com-apptool-cloverled/harmony/shot-0.jpg?v=640398af1e",
@@ -1511,7 +1680,7 @@
       "listings": {
         "ios": {
           "name": "奇趣启蒙岛",
-          "description": "奇趣启蒙岛是一款面向低龄儿童的原创启蒙学习游戏。孩子可以在数字岛、字母岛、阅读岛和拼词岛之间自由切换，通过拖动圆点、字母、短句和单词块完成互动挑战，在轻松的动画、声音反馈和奖励中练习早期认知能力。 游戏包含清晰的大按钮、明亮的色彩、适合小朋友识别的图形节奏，以及 iPhone 和 iPad 分别优化的界面。孩子可以从数字、字母、短句排序和拼词任务开始，逐步解锁奖励徽章和伙伴装扮。 家长中心提供语言切换、声音控制、舒缓动画开关、Game Center 可选登录、使用时长设置和家长验证锁。核心学习内容可离线使用，无需创建账号，没有广告，也不包含第三方分析或追踪 SDK。 Wonder Plus 永久版是一次性非消耗型内购，用于解锁更多创意奖励、伙伴装扮、奖励花园扩展和后续 Plus 内容。免费学习内容不会因为未购买而被阻断，购买入口放在家长区域，适合由家长或监护人操作。",
+          "description": "奇趣启蒙岛是一款面向低龄儿童的原创启蒙学习游戏。孩子可以在数字岛、字母岛、阅读岛和拼词岛之间自由切换，通过拖动圆点、字母、短句和单词块完成互动挑战，在轻松的动画、声音反馈和奖励中练习早期认知能力。\n\n游戏包含清晰的大按钮、明亮的色彩、适合小朋友识别的图形节奏，以及 iPhone 和 iPad 分别优化的界面。孩子可以从数字、字母、短句排序和拼词任务开始，逐步解锁奖励徽章和伙伴装扮。\n\n家长中心提供语言切换、声音控制、舒缓动画开关、Game Center 可选登录、使用时长设置和家长验证锁。核心学习内容可离线使用，无需创建账号，没有广告，也不包含第三方分析或追踪 SDK。\n\nWonder Plus 永久版是一次性非消耗型内购，用于解锁更多创意奖励、伙伴装扮、奖励花园扩展和后续 Plus 内容。免费学习内容不会因为未购买而被阻断，购买入口放在家长区域，适合由家长或监护人操作。",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/67/38/216738cf-4721-841c-3ab5-15620f4c7895/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/10/b9/dd10b933-93a0-8727-5d1c-5c98c0e4d5a2/02_learning_map.png/320x480bb.jpg",
@@ -1531,40 +1700,6 @@
       }
     },
     {
-      "id": "com-syctcq-app",
-      "name": "映词提词器",
-      "summary": "PromptLeaf is a clean teleprompter and script workflow for video creators, teachers, li…",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/a0/6c/fba06cfd-f090-ba65-d0a1-9b59035196a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "updatedAt": "2026-06-16T07:32:46Z",
-      "platforms": [
-        "ios"
-      ],
-      "downloads": {
-        "ios": "https://apps.apple.com/us/app/promptleaf/id6762447077?uo=4"
-      },
-      "listings": {
-        "ios": {
-          "name": "映词提词器",
-          "description": "PromptLeaf is a clean teleprompter and script workflow for video creators, teachers, livestream hosts, presenters, and teams. Write and organize scripts in a focused library, import prepared drafts from Word, PDF, Markdown, RTF, and text files, or upload scripts from a desktop browser over your local network. When it is time to record, choose a floating prompt, recording studio, or full-screen prompt board, then tune scroll speed, text size, line spacing, mirroring, and overl",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/a0/6c/fba06cfd-f090-ba65-d0a1-9b59035196a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-          "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/59/40/9859403a-bb46-23f8-32c9-d70e5833ce8a/03-scripts.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/b7/d1/88b7d175-6eb9-4f92-a635-4e77610d938e/01-prompt.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/19/96/ea1996ae-b7b9-9309-8722-00e848f29709/02-studio.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/8f/8f/b18f8f41-e34b-730b-09a5-faadbd3778e7/05-launch.png/320x480bb.jpg"
-          ],
-          "appleId": "6762447077",
-          "storeCountry": "us",
-          "source": "App Store",
-          "sourceNote": "以下文案与截图来自 App Store（打开页面时拉取最新图）"
-        }
-      },
-      "chinaMainland": {
-        "available": false,
-        "label": "App Store 中国大陆暂不可下载"
-      }
-    },
-    {
       "id": "com-clover-painting",
       "name": "四叶草绘画",
       "summary": "四叶草绘画是一款为 iPhone 和 iPad 打造的移动绘画创作 APP，适合插画、素描、漫画草稿、涂鸦、灵感记录与日常数字绘画。 应用采用鲜明的微软 Fluent 风格界…",
@@ -1579,7 +1714,7 @@
       "listings": {
         "ios": {
           "name": "四叶草绘画",
-          "description": "四叶草绘画是一款为 iPhone 和 iPad 打造的移动绘画创作 APP，适合插画、素描、漫画草稿、涂鸦、灵感记录与日常数字绘画。 应用采用鲜明的微软 Fluent 风格界面，按钮清晰、图标丰富、色彩明快，让你打开后就能快速进入创作状态。 核心功能： 多尺寸画布 支持常用画布预设与自定义尺寸，适合从日常涂鸦到高清作品草稿的不同创作场景。 全屏绘画体验 作画时可以沉浸式查看画布，减少界面干扰，更适合手机和平板上的专注创作。 丰富笔刷与颜色 提供多种笔刷预设、笔刷参数调节与颜色选择，帮助你快速找到适合当前作品的笔触效果。 资源与预设管理 可管理笔刷资源、自定义预设和创作参数，让常用工具更容易复用。 作品导出 支持多种常见导出格式入口，方便保存、分享和继续编辑作品。 iCloud 草稿 Apple ID 登录用户可使用 iCloud 草稿相关能力，便于备份和恢复作品。游客模式也可以在本机快速体验绘画功能。 双语界面 支持中文与英文切换，适配不同语言用户。 个性化外观 支持跟随系统、浅色、深色三种外观模式，适配不同使用环境。 适合人群： 插画爱好者 漫",
+          "description": "四叶草绘画是一款为 iPhone 和 iPad 打造的移动绘画创作 APP，适合插画、素描、漫画草稿、涂鸦、灵感记录与日常数字绘画。\n\n应用采用鲜明的微软 Fluent 风格界面，按钮清晰、图标丰富、色彩明快，让你打开后就能快速进入创作状态。\n\n核心功能：\n\n多尺寸画布\n支持常用画布预设与自定义尺寸，适合从日常涂鸦到高清作品草稿的不同创作场景。\n\n全屏绘画体验\n作画时可以沉浸式查看画布，减少界面干扰，更适合手机和平板上的专注创作。\n\n丰富笔刷与颜色\n提供多种笔刷预设、笔刷参数调节与颜色选择，帮助你快速找到适合当前作品的笔触效果。\n\n资源与预设管理\n可管理笔刷资源、自定义预设和创作参数，让常用工具更容易复用。\n\n作品导出\n支持多种常见导出格式入口，方便保存、分享和继续编辑作品。\n\niCloud 草稿\nApple ID 登录用户可使用 iCloud 草稿相关能力，便于备份和恢复作品。游客模式也可以在本机快速体验绘画功能。\n\n双语界面\n支持中文与英文切换，适配不同语言用户。\n\n个性化外观\n支持跟随系统、浅色、深色三种外观模式，适配不同使用环境。\n\n适合人群：\n\n插画爱好者\n漫画与分镜创作者\niPad 手绘用户\n想随时记录灵感的创作者\n需要轻量绘画工具的设计与美术学习者\n\n四叶草绘画希望让创作变得更轻快、更自由。无论是快速草稿，还是认真完成一幅作品，你都可以从一块画布、一支笔刷开始。",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/fe/82/1efe826e-b9da-ab38-921d-3acc4560392a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/3c/19/903c1956-e79e-417a-e359-14a793b49d9e/Simulator_Screenshot_-_iPhone_17_Pro_-_2026-05-16_at_20.30.45.png/320x480bb.jpg",
@@ -1600,7 +1735,7 @@
     },
     {
       "id": "com-cloverblocks-swift",
-      "name": "四叶草方块",
+      "name": "Clover Blocks",
       "summary": "Clover Blocks is a classic falling-block stage game built for players who want pure Tet…",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/d6/97/efd6975e-7816-5789-b3b4-08f0315a32db/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "updatedAt": "2026-05-15T03:12:33Z",
@@ -1612,8 +1747,8 @@
       },
       "listings": {
         "ios": {
-          "name": "四叶草方块",
-          "description": "Clover Blocks is a classic falling-block stage game built for players who want pure Tetris-style gameplay with a modern arcade presentation. Move, rotate, soft drop, and hard drop your pieces with intuitive touch controls. Clear lines, push through stages, improve your score, and climb the rankings at your own pace. Features: • Classic falling-block gameplay focused on one core mode • Stage-based progression with clear challenge goals • Smooth touch controls for move, rotate,",
+          "name": "Clover Blocks",
+          "description": "Clover Blocks is a classic falling-block stage game built for players who want pure Tetris-style gameplay with a modern arcade presentation.\n\nMove, rotate, soft drop, and hard drop your pieces with intuitive touch controls. Clear lines, push through stages, improve your score, and climb the rankings at your own pace.\n\nFeatures:\n• Classic falling-block gameplay focused on one core mode\n• Stage-based progression with clear challenge goals\n• Smooth touch controls for move, rotate, soft drop, and hard drop\n• Game Center sign in and guest mode support\n• Rank points, local records, and leaderboard competition\n• Bold Microsoft-inspired visuals with a retro handheld feel\n• Optimized for both iPhone and iPad\n• Supports Light, Dark, and System appearance\n• English and Simplified Chinese localization\n\nWhether you enjoy nostalgic block puzzles or score-chasing arcade sessions, Clover Blocks lets you jump in fast and keep pushing for a better run.",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/d6/97/efd6975e-7816-5789-b3b4-08f0315a32db/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/c6/ff/39c6ffd9-1db0-8a4c-f0d2-2d51ad68961f/debug-auth-6s.png/320x480bb.jpg",
